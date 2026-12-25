@@ -19,7 +19,7 @@ LESSONS.push(`
 ~ 注意和 fifty 的重音與拼法不同。
 ? 回答 Nice to meet you. => Nice to meet you, too.
 ~ 回禮加 too。
-## Who's That Young Man? | 康軒七上 L1
+## Who's That Young Man? | 康軒七上 L1｜翰林（114學年度）七上第1單元（文法相近）
 - be 動詞單數：I am、you are、he/she/it is。
 - Yes/No 問句把 be 動詞移到主詞前。
 - Who is...? 詢問人。
@@ -55,7 +55,7 @@ LESSONS.push(`
 ~ these 是複數。
 ? baby 的複數？ => babies
 ~ 子音加 y 去 y 加 ies。
-## Let's Get Some Ideas from RoomGPT | 康軒七上 L3
+## Let's Get Some Ideas from RoomGPT | 康軒七上 L3｜翰林（114學年度）七上第2單元（文法相近）
 - Where is/are...? 問位置。
 - in, on, under, next to, behind, in front of, between, near。
 - 祈使句用原形動詞開頭。
@@ -109,7 +109,7 @@ LESSONS.push(`
 ~ 中間的 d 不發音。
 ? What time is it? 3:30 => It's three thirty.
 ~ 也可說 half past three。
-## Are There Any Shelves Outside the Door? | 康軒七上 L6
+## Are There Any Shelves Outside the Door? | 康軒七上 L6｜翰林（114學年度）七上第6單元（文法相近）
 - There is + 單數；There are + 複數。
 - 否定 There isn't / aren't any...。
 - 問句 Is there...? Are there...?
@@ -128,7 +128,7 @@ LESSONS.push(`
 ? 改否定 There is a clock. => There isn't a clock.
 ~ is 後加 n't。
 @七年級/英語/下
-## Alan Plays Basketball Every Day | 康軒七下 L1
+## Alan Plays Basketball Every Day | 康軒七下 L1｜翰林（114學年度）七下第1單元（文法相近）
 - 現在簡單式表示習慣或事實。
 - 第三人稱單數動詞加 s/es。
 - 否定 don't/doesn't + 原形。
@@ -146,7 +146,7 @@ LESSONS.push(`
 ~ they 用 Do。
 ? study 的第三人稱單數？ => studies
 ~ 去 y 加 ies。
-## How Often Do You Clean Your Room? | 康軒七下 L2
+## How Often Do You Clean Your Room? | 康軒七下 L2｜翰林（114學年度）七下第2單元（文法相近）
 - 頻率副詞：always, usually, often, sometimes, never。
 - 位置：一般動詞前、be 動詞後。
 - How often...? 問頻率。
@@ -164,7 +164,7 @@ LESSONS.push(`
 ~ 兩次用 twice。
 ? How often do you exercise? 回答每天 => I exercise every day.
 ~ 時間片語放句尾。
-## What's the Date Today? | 康軒七下 L3
+## What's the Date Today? | 康軒七下 L3｜翰林（114學年度）七上第5單元（文法相近）
 - 序數：first, second, third, fifth, ninth, twelfth。
 - What's the date today? It's May 5th.
 - 特定日期用 on，月份用 in。
@@ -182,7 +182,7 @@ LESSONS.push(`
 ~ 只有月份用 in。
 ? This pen is ___.（她的） => hers
 ~ 不接名詞。
-## How Much Cake Do You Want? | 康軒七下 L4
+## How Much Cake Do You Want? | 康軒七下 L4｜翰林（114學年度）七下第4單元（文法相近）
 - How many + 複數可數名詞。
 - How much + 不可數名詞或價錢。
 - 不可數用容器單位：a cup of、two slices of。
@@ -200,7 +200,7 @@ LESSONS.push(`
 ~ 問價錢。
 ? 三片披薩 => three slices of pizza
 ~ 單位加 s。
-## You Helped Me a Lot | 康軒七下 L5
+## You Helped Me a Lot | 康軒七下 L5｜翰林（114學年度）七下第5單元（文法相近）
 - be 過去式：was、were。
 - 規則動詞過去式加 ed。
 - 否定 didn't + 原形。
@@ -218,7 +218,7 @@ LESSONS.push(`
 ~ 重複字尾。
 ? Did she cook? 否定簡答 => No, she didn't.
 ~ 用 didn't。
-## They Got Lots of People Together and Cleaned Up Bali's Beaches | 康軒七下 L6
+## They Got Lots of People Together and Cleaned Up Bali's Beaches | 康軒七下 L6｜翰林（114學年度）七下第6單元（文法相近）
 - 不規則過去式要背：go→went、get→got、take→took。
 - see→saw、buy→bought、make→made。
 - 否定與問句仍用原形。
@@ -237,7 +237,7 @@ LESSONS.push(`
 ? What did you ___ (make)? => make
 ~ did 後用原形。
 @八年級/英語/上
-## It Rained a Lot Yesterday | 康軒八上 L1
+## It Rained a Lot Yesterday | 康軒八上 L1｜翰林（114學年度）八上第1單元（文法相近）
 - How's the weather? = What's the weather like?
 - sunny, rainy, cloudy, windy, snowy。
 - rain、snow 可當名詞或動詞。
@@ -273,7 +273,7 @@ LESSONS.push(`
 ~ ache 表痛。
 ? He showed a photo ___ us. => to
 ~ show 搭 to。
-## Tina and Billy Were Looking for Water | 康軒八上 L3
+## Tina and Billy Were Looking for Water | 康軒八上 L3｜翰林（114學年度）八上第3單元（文法相近）
 - 過去進行式：was/were + V-ing。
 - when 常接短動作。
 - while 常接持續動作。
@@ -291,7 +291,7 @@ LESSONS.push(`
 ~ 先洗再吃。
 ? While I ___ (read), Dad came home. => was reading
 ~ 持續中。
-## I Want to Be a YouTuber | 康軒八上 L4
+## I Want to Be a YouTuber | 康軒八上 L4｜翰林（114學年度）八上第4單元（文法相近）
 - want, hope, decide 後接 to V。
 - enjoy, finish, practice 後接 V-ing。
 - like 兩者皆可。
@@ -309,7 +309,7 @@ LESSONS.push(`
 ~ 當主詞。
 ? We finished ___ (clean). => cleaning
 ~ finish 接 V-ing。
-## How Long Will We Stay in Bangkok? | 康軒八上 L5
+## How Long Will We Stay in Bangkok? | 康軒八上 L5｜翰林（114學年度）八上第6單元（文法相近）
 - 未來式：will + 原形。
 - 或 be going to + 原形。
 - 否定 won't。
@@ -327,7 +327,7 @@ LESSONS.push(`
 ~ 問未來。
 ? I spend ten dollars ___ this.（選 on / to） => on
 ~ spend 錢 on 名詞。
-## How Do We Get to Joe's House? | 康軒八上 L6
+## How Do We Get to Joe's House? | 康軒八上 L6｜翰林（114學年度）八上第5單元（文法相近）
 - 問路：Excuse me, how do I get to...?
 - Go straight. Turn left/right.
 - across from、next to、on the corner of。
@@ -364,7 +364,7 @@ LESSONS.push(`
 ~ as 中間用原級。
 ? I don't like this shirt. Show me another ___. => one
 ~ 同類的另一件。
-## He's the Best Singer in the World | 康軒八下 L2
+## He's the Best Singer in the World | 康軒八下 L2｜翰林（114學年度）八下第2單元（文法相近）
 - 最高級：the + -est / the most。
 - 範圍用 in（地方）或 of（群體）。
 - good→best、many→most。
@@ -382,7 +382,7 @@ LESSONS.push(`
 ~ 接原形。
 ? one of the biggest ___（city） => cities
 ~ 用複數。
-## Our Food Smells Good | 康軒八下 L3
+## Our Food Smells Good | 康軒八下 L3｜翰林（114學年度）八下第1單元（文法相近）
 - 連綴動詞：look, smell, taste, sound, feel。
 - 後面接形容詞。
 - look like + 名詞。
@@ -400,7 +400,7 @@ LESSONS.push(`
 ~ 形容詞。
 ? That cloud looks ___ a rabbit. => like
 ~ 接名詞。
-## Let's Set Up Camp Quickly | 康軒八下 L4
+## Let's Set Up Camp Quickly | 康軒八下 L4｜翰林（114學年度）八下第3單元（文法相近）
 - 情態副詞多為形容詞 + ly。
 - happy→happily、good→well。
 - fast、hard 形副同形。
@@ -418,7 +418,7 @@ LESSONS.push(`
 ~ good 的副詞。
 ? Ken runs ___ than me.（快） => faster
 ~ 加 er。
-## I Felt the Floor Shaking | 康軒八下 L5
+## I Felt the Floor Shaking | 康軒八下 L5｜翰林（114學年度）八下第4單元（文法相近）
 - 感官動詞 see/hear/feel + 受詞 + 原形或 V-ing。
 - V-ing 強調正在進行。
 - 反身代名詞：myself, yourself, himself, ourselves。
@@ -455,7 +455,7 @@ LESSONS.push(`
 ? I have two pens. One is red; ___ is blue. => the other
 ~ 只剩一個。
 @九年級/英語/上
-## Have You Ever Tried These Dishes? | 康軒九上 L1
+## Have You Ever Tried These Dishes? | 康軒九上 L1｜翰林（114學年度）九上第1單元（文法相近）
 - 現在完成式：have/has + 過去分詞。
 - 表經驗、持續、完成。
 - ever、never 表經驗。
@@ -473,7 +473,7 @@ LESSONS.push(`
 ~ 起點。
 ? He ___（go） to Japan last year. => went
 ~ 明確過去時間。
-## Are You Interested in Trying Food Delivery Apps? | 康軒九上 L2
+## Are You Interested in Trying Food Delivery Apps? | 康軒九上 L2｜翰林（114學年度）九上第2單元（文法相近）
 - -ed 形容詞描述感受；-ing 描述令人如何。
 - interested in + V-ing。
 - 名詞子句用 that 引導。
@@ -491,7 +491,7 @@ LESSONS.push(`
 ~ 名詞子句。
 ? She is interested ___ music. => in
 ~ 固定搭配。
-## Men and Women Can Do the Same Jobs, Can't They? | 康軒九上 L3
+## Men and Women Can Do the Same Jobs, Can't They? | 康軒九上 L3｜翰林（114學年度）九上第3單元（文法相近）
 - 被動：be + 過去分詞。
 - 做的人用 by。
 - 時態看 be 動詞。
@@ -509,7 +509,7 @@ LESSONS.push(`
 ~ 前肯定後否定。
 ? She didn't call, ___? => did she
 ~ 前否定後肯定。
-## Do You Know What These Words Mean? | 康軒九上 L4
+## Do You Know What These Words Mean? | 康軒九上 L4｜翰林（114學年度）九上第4單元（文法相近）
 - 間接問句用陳述句語序。
 - Yes/No 問句用 if / whether。
 - 疑問詞問句保留疑問詞。
@@ -527,7 +527,7 @@ LESSONS.push(`
 ~ 簡化。
 ? Can you tell me who ___（he, is 排序） => he is
 ~ 主詞在前。
-## The Amazing Candy That Cleans Your Teeth | 康軒九上 L5
+## The Amazing Candy That Cleans Your Teeth | 康軒九上 L5｜翰林（114學年度）九上第5單元（文法相近）
 - 關係子句修飾前面的名詞。
 - 人用 who/that。
 - 物用 which/that。
@@ -545,7 +545,7 @@ LESSONS.push(`
 ~ 先行詞複數。
 ? the girl ___ long hair（有） => with
 ~ 介系詞片語。
-## Are You One of the Customers Who Companies Trick? | 康軒九上 L6
+## Are You One of the Customers Who Companies Trick? | 康軒九上 L6｜翰林（114學年度）九上第5單元、九上第6單元（文法相近）
 - 關代當受詞用 whom/who/that/which。
 - 受詞關代常可省略。
 - whose 表所有格。
@@ -582,7 +582,7 @@ LESSONS.push(`
 ~ 現在式。
 ? While I was cooking, the phone ___（ring）. => rang
 ~ 短動作。
-## Curry Fights Stress, and So Do Mud Baths | 康軒九下 L2
+## Curry Fights Stress, and So Do Mud Baths | 康軒九下 L2｜翰林（114學年度）九下第1單元、九下第2單元（文法相近）
 - 肯定附和：So + 助動詞 + 主詞。
 - 否定附和：Neither + 助動詞 + 主詞。
 - too... to...：太…以致不能。
