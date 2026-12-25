@@ -27,6 +27,7 @@ li{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;borde
 li label{flex:1;display:flex;gap:10px;align-items:center}
 li input{width:20px;height:20px;accent-color:#146c55;flex:none}
 details{flex-basis:100%;font-size:15px}
+.warn{flex-basis:100%;background:#ffe3e0;border-left:5px solid #c0392b;border-radius:8px;padding:6px 10px;color:#8e2418;font-weight:700;font-size:14px}
 h4{margin:12px 0 4px;color:#146c55}
 details p{margin:6px 0;line-height:1.8}
 .key ul li{background:none;box-shadow:none}
@@ -57,6 +58,7 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <div id="detail" hidden>
 <p><button id="back">← 回科目</button></p>
 <h2 id="name"></h2>
+<p><small>重點為整理版，未逐條對照課綱；考試範圍以學校課本和老師公告為準。練習題為自編，不是考古題。</small></p>
 <div id="units"></div>
 </div>
 <p><small>標有版本和課次的單元是對照康軒、翰林公開的課程計畫分課（內容自行撰寫）；其他單元是依課綱方向整理的大綱。以學校課本為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
@@ -64,14 +66,14 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=1"></script>
 <script>const LESSONS = [];</script>
-<script src="lessons-social-7.js?v=1"></script>
-<script src="lessons-social-8.js?v=1"></script>
+<script src="lessons-social-7.js?v=2"></script>
+<script src="lessons-social-8.js?v=2"></script>
 <script src="lessons-math.js?v=1"></script>
 <script src="lessons-bio.js?v=1"></script>
 <script src="lessons-science.js?v=1"></script>
 <script src="lessons-english.js?v=1"></script>
-<script src="lessons-social-9.js?v=1"></script>
-<script src="lessons-chinese.js?v=1"></script>
+<script src="lessons-social-9.js?v=2"></script>
+<script src="lessons-chinese.js?v=2"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -142,6 +144,7 @@ const BOOK = {};
       list.push({unit, ver});
       n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[]};
     }
+    else if (line.startsWith('& ')) n.warn = t;
     else if (line.startsWith('- ')) n.points.push(t);
     else if (line.startsWith('! ')) n.examples.push({title:t, steps:[], why:''});
     else if (line.startsWith('+ ')) n.examples.at(-1).steps.push(t);
@@ -174,6 +177,8 @@ function marked(tag, text){
 function addNote(li, key){
   const n = NOTES[key];
   if (!n) return;
+  if (n.warn){ const w = el('div', '⚠️ ' + n.warn); w.className = 'warn'; li.append(w); }
+  if (!n.points.length) return;
   const box = el('details'), list = el('ul');
   box.append(el('summary', '看講解和練習'));
   for (const p of n.points) list.append(marked('li', p));
