@@ -47,6 +47,10 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 .tx p small{font-size:14px;color:#5f5a4f}
 .tx ul{list-style:disc;padding-left:20px}
 .tx ul li{display:list-item;border:0;background:none;padding:0;margin-top:4px}
+.test{background:#fff;border:2px solid #146c55;border-radius:12px;padding:10px 12px;margin-top:8px}
+.test>button{width:100%}
+.test>p{margin:6px 0}
+.jump{display:block;width:100%;text-align:left;margin-top:8px;background:#fff;color:#146c55;border:1px solid #146c55}
 .q{background:#f3f8f6;border-radius:10px;padding:8px 10px;margin-top:8px}
 .q details summary{font-weight:400}
 </style>
@@ -71,7 +75,7 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=1"></script>
-<script src="quiz.js?v=2"></script>
+<script src="quiz.js?v=3"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-social-7.js?v=5"></script>
 <script src="lessons-social-8.js?v=5"></script>
@@ -246,11 +250,65 @@ function show(){
     $('subjects').append(b);
   }
 }
+// 先考再讀：從這一科每個單元抽一題（最多 10 題），做完列出答錯的單元
+function diagnose(subject, box){
+  const pool = [];
+  for (const [grade, text] of Object.entries(BY_GRADE[stage][subject]))
+    for (const [, units] of groupsOf(grade, subject, text))
+      for (const {unit} of units){
+        const key = `${grade}/${subject.split(' ')[1]}/${unit}`, n = NOTES[key];
+        const qs = (n?.questions || []).map((x, i) => [x, n.reasons?.[i]]).filter(([[, a]]) => a?.includes(' || '));
+        if (qs.length) pool.push({key, unit, qs});
+      }
+  const picked = Quiz.shuffle(pool).slice(0, 10).map(u => ({u, q: u.qs[Math.floor(Math.random() * u.qs.length)]}));
+  box.textContent = '';
+  box.append(el('b', '🎯 先考再讀'), el('p', `從${stage}${subject.split(' ')[1]}的 ${picked.length} 個單元各抽一題。不會就照直覺選，做完會告訴你先讀哪幾個單元。答錯的題目也會收進錯題本。`));
+  const missed = [];
+  let done = 0;
+  const result = el('div');
+  picked.forEach(({u, q: [[q, answer], why]}, i) => {
+    const [a, ...others] = answer.split(' || ');
+    box.append(Quiz.item({id: `國中/${u.key}|${q}`, q, a, others, why, from: `第 ${i + 1} 題｜${u.unit}`}, ok => {
+      done++; if (!ok) missed.push(u);
+      if (done === picked.length) finish();
+    }));
+  });
+  box.append(result);
+  function finish(){
+    result.textContent = '';
+    result.className = 'key';
+    if (!missed.length){
+      result.append(el('b', `⭐ ${picked.length} 題全對！`), el('p', '這幾個單元你大致會了。可以挑還沒打勾的單元往下讀，或再測一次換別的單元。'));
+    } else {
+      result.append(el('b', `⭐ 答對 ${picked.length - missed.length}／${picked.length} 題，先讀這 ${missed.length} 個單元：`));
+      for (const u of missed){
+        const b = el('button', '📖 ' + u.unit); b.type = 'button'; b.className = 'jump';
+        b.onclick = () => {
+          const li = [...document.querySelectorAll('#units li')].find(x => x.dataset.key === u.key);
+          if (!li) return;
+          const d = li.querySelector('details'); if (d) d.open = true;
+          li.scrollIntoView({behavior: 'smooth', block: 'start'});
+        };
+        result.append(b);
+      }
+      result.append(el('p', '每個單元先看「⭐ 重點」和舉例，再做下面的練習題。'));
+    }
+    const again = el('button', '再測一次（換別的題目）'); again.type = 'button'; again.className = 'jump';
+    again.onclick = () => diagnose(subject, box);
+    result.append(again);
+  }
+  box.scrollIntoView({block: 'start'});
+}
 function openSubject(subject){
   current = subject;
   $('list').hidden = true; $('detail').hidden = false;
   $('name').textContent = `${stage}｜${subject}`;
   $('units').textContent = '';
+  const test = document.createElement('div'); test.className = 'test';
+  const go = el('button', '🎯 先考再讀：做 10 題，找出要先讀的單元'); go.type = 'button';
+  go.onclick = () => diagnose(subject, test);
+  test.append(go);
+  $('units').append(test);
   for (const [grade, text] of Object.entries(BY_GRADE[stage][subject])){
     for (const [title, units] of groupsOf(grade, subject, text)){
     const h = document.createElement('h3'); h.textContent = title;
@@ -264,7 +322,8 @@ function openSubject(subject){
         done[key] = box.checked;
         try { localStorage.setItem('study-done', JSON.stringify(done)); } catch {}
       };
-      addNote(li, `${grade}/${subject.split(' ')[1]}/${unit}`);
+      li.dataset.key = `${grade}/${subject.split(' ')[1]}/${unit}`;
+      addNote(li, li.dataset.key);
       ul.append(li);
     }
     $('units').append(h, ul);
