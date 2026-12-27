@@ -41,6 +41,12 @@ details ul li{display:list-item;border:0;padding:0;margin-top:4px}
 .eg>b{color:#1f4f99}
 details .eg ol{margin:4px 0;padding-left:22px}
 details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-top:6px}
+.tx{background:#f4efe6;border-left:5px solid #8a6d3b;border-radius:8px;padding:8px 12px;margin-top:10px}
+.tx>b{color:#6b4f1d}
+.tx p{margin:8px 0;line-height:1.9}
+.tx p small{font-size:14px;color:#5f5a4f}
+.tx ul{list-style:disc;padding-left:20px}
+.tx ul li{display:list-item;border:0;background:none;padding:0;margin-top:4px}
 .q{background:#f3f8f6;border-radius:10px;padding:8px 10px;margin-top:8px}
 .q details summary{font-weight:400}
 </style>
@@ -58,23 +64,23 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 <div id="detail" hidden>
 <p><button id="back">← 回科目</button></p>
 <h2 id="name"></h2>
-<p><small>重點為整理版，未逐條對照課綱；考試範圍以學校課本和老師公告為準。練習題為自編，不是考古題。</small></p>
+<p><small>重點為整理版，未逐條對照課綱；考試範圍以學校課本和老師公告為準。練習題為自編，不是考古題；英語閱讀短文也是自編，不是課文。</small></p>
 <div id="units"></div>
 </div>
 <p><small>單元是對照康軒、翰林公開的課程計畫分課（內容自行撰寫）。翰林課次是依同一篇課文或相近主題對照的，範圍和順序可能和課本不同；沒標的代表找不到對應。以學校課本和老師公告為準。勾選的進度只存在這支手機的瀏覽器裡。</small></p>
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=1"></script>
-<script src="quiz.js?v=1"></script>
+<script src="quiz.js?v=2"></script>
 <script>const LESSONS = [];</script>
-<script src="lessons-social-7.js?v=3"></script>
-<script src="lessons-social-8.js?v=3"></script>
-<script src="lessons-math.js?v=3"></script>
-<script src="lessons-bio.js?v=3"></script>
-<script src="lessons-science.js?v=3"></script>
-<script src="lessons-english.js?v=3"></script>
-<script src="lessons-social-9.js?v=4"></script>
-<script src="lessons-chinese.js?v=4"></script>
+<script src="lessons-social-7.js?v=5"></script>
+<script src="lessons-social-8.js?v=5"></script>
+<script src="lessons-math.js?v=5"></script>
+<script src="lessons-bio.js?v=5"></script>
+<script src="lessons-science.js?v=5"></script>
+<script src="lessons-english.js?v=5"></script>
+<script src="lessons-social-9.js?v=5"></script>
+<script src="lessons-chinese.js?v=5"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -143,7 +149,7 @@ const BOOK = {};
     else if (line.startsWith('## ')){
       const [unit, ver] = t.length ? line.slice(3).split(' | ') : [];
       list.push({unit, ver});
-      n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[]};
+      n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[], text:[], words:[], reading:[]};
     }
     else if (line.startsWith('& ')) n.warn = t;
     else if (line.startsWith('- ')) n.points.push(t);
@@ -152,6 +158,9 @@ const BOOK = {};
     else if (line.startsWith('* ')) n.examples.at(-1).why = t;
     else if (line.startsWith('? ')) n.questions.push(t.split(' => '));
     else if (line.startsWith('~ ')) n.reasons.push(t);
+    else if (line.startsWith('% ')) n.text.push(t.split('｜'));
+    else if (line.startsWith(': ')) n.words.push(t.split('｜'));
+    else if (line.startsWith('$ ')) n.reading.push(t);
   }
 }
 const bookOf = (grade, subject) => BOOK[`${grade}/${subject.split(' ')[1]}`];
@@ -189,6 +198,30 @@ function addNote(li, key){
   if (n.details.length){
     box.append(el('h4', '詳細講解'));
     for (const d of n.details) box.append(marked('p', d));
+  }
+  if (n.text?.length){
+    const tx = el('div'); tx.className = 'tx';
+    tx.append(el('b', '📜 原文與白話翻譯'));
+    for (const [o, tr] of n.text){
+      const p = el('p'); p.append(el('span', o));
+      if (tr) p.append(el('br'), el('small', '白話：' + tr));
+      tx.append(p);
+    }
+    tx.append(el('small', '原文依公版古籍整理，課本選的段落和用字可能不同，以課本為準。'));
+    box.append(tx);
+  }
+  if (n.words?.length){
+    const wd = el('div'), ul = el('ul'); wd.className = 'tx';
+    for (const [w, m] of n.words){ const li_ = el('li'); li_.append(el('b', w), '：' + (m || '')); ul.append(li_); }
+    wd.append(el('b', '🔍 字詞解釋'), ul);
+    box.append(wd);
+  }
+  if (n.reading?.length){
+    const rd = el('div'); rd.className = 'tx'; rd.lang = 'en';
+    rd.append(el('b', '📖 閱讀短文'));
+    for (const r of n.reading) rd.append(el('p', r));
+    rd.append(el('small', '短文是自編的練習，不是課本課文。下面標「閱讀」的題目考這篇。'));
+    box.append(rd);
   }
   for (const x of n.examples || []){
     const eg = el('div'), steps = el('ol'); eg.className = 'eg';

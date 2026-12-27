@@ -35,7 +35,7 @@ const Quiz = (() => {
         for (const x of buttons){ x.disabled = true; if (x.textContent === d.a) x.classList.add('ok'); }
         if (!ok) b.classList.add('no');
         if (ok) delete wrong[d.id];
-        else wrong[d.id] = {q: d.q, a: d.a, others: d.others, why: d.why};
+        else wrong[d.id] = {q: d.q, a: d.a, others: d.others, why: d.why, n: (wrong[d.id]?.n || 0) + 1};
         save(); refresh();
         result.textContent = ok ? '✅ 答對了' : '❌ 答錯了，已收進錯題本';
         if (why) result.append(why);
@@ -75,8 +75,9 @@ const Quiz = (() => {
     document.getElementById('name').textContent = '錯題本';
     const box = document.getElementById('units'); box.textContent = '';
     const list = mine();
-    box.append(el('p', '', list.length ? '答對的題目下次打開就會移出。紀錄只存在這台裝置。' : '目前沒有錯題。'));
-    for (const [id, d] of list) box.append(item({...d, id, from: id.split('|')[0].split('/').join('｜')}));
+    box.append(el('p', '', list.length ? '錯最多次的排前面。答對的題目下次打開就會移出。紀錄只存在這台裝置。' : '目前沒有錯題。'));
+    list.sort((x, y) => (y[1].n || 1) - (x[1].n || 1));
+    for (const [id, d] of list) box.append(item({...d, id, from: id.split('|')[0].split('/').join('｜') + `（錯過 ${d.n || 1} 次）`}));
     scrollTo(0, 0);
   }
 
