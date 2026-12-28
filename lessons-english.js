@@ -56,7 +56,7 @@ $ This is my friend Yu-ting. "Good morning, Kevin!" she says. "Good morning! How
 * 句首和人名一定大寫；名詞前面用所有格，主詞的位置才用主格。
 = name｜[nem]｜名字
 = friend｜[frɛnd]｜朋友
-= student｜[ˋstjudnt]｜學生
+= student｜[ˋstjudṇt]｜學生
 = morning｜[ˋmɔrnɪŋ]｜早上
 = meet｜[mit]｜遇見；認識
 = family｜[ˋfæməlɪ]｜家人；家庭
@@ -224,8 +224,8 @@ $ "And what is this?" "It's a fish tank. Look at the fish in it. They're goldfis
 ~ quiet 是形容詞，祈使句要用原形 Be 開頭：Be quiet, please.。Is、Are 要有主詞才能用；Do 後面不能直接接形容詞。
 ? Where is Ken? He is ___ the kitchen. => in || on || to || of
 ~ 在一個房間或空間「裡面」用 in：in the kitchen。on 是在表面上；to 表示方向，要配 go 之類的動詞；of 是「…的」。
-? The ball is ___ the two chairs. => between || under || on || in
-~ the two chairs 是兩張椅子，球在兩者「之間」用 between。under、on、in 都只描述和一個東西的關係，和 two 的意思不合。
+? The ball is ___ the two chairs.（在兩張椅子之間） => between || under || on || in
+~ 提示是「在兩張椅子之間」，兩者之間用 between：between the two chairs。under 是在下面、on 是在上面、in 是在裡面，都不是「之間」。
 ? 「請坐下」？ => Sit down, please. || Sits down, please. || Sitting down. || You sits down.
 ~ 祈使句用原形動詞開頭：Sit down, please.。Sits 多了 s；Sitting down. 不是完整的祈使句；You sits 主詞和動詞也不一致。
 $ Ivy's room is a mess. "Where is my English book? Where are my glasses?" she asks. Her mother comes in. "Your book is under the bed, and your glasses are on the desk, next to the lamp."
@@ -615,8 +615,8 @@ $ Our mother is never angry. She always says, "Clean rooms make happy people." S
 ~ 只有月份 June，沒有說哪一天，用 in：in June。on 用在星期或特定日期（如 on June 5th）；at 用在時刻。
 ? This pen is ___.（她的） => hers || her || she || she's
 ~ This pen is ___. 後面沒有名詞，要用所有格代名詞 hers（她的東西）。her 後面一定要接名詞；she 是主格；she's 是 she is 的縮寫。
-? 第一的序數？ => first || oneth || one || firth
-~ 第一的序數是不規則的 first，縮寫 1st。oneth 是誤加 th；one 是基數；firth 是拼錯的字。
+? 第一的序數？ => first || oneth || one || frist
+~ 第一的序數是不規則的 first，縮寫 1st。oneth 是誤加 th；one 是基數；frist 是把 i 和 r 的順序拼反了。
 ? The test is ___ Monday. => on || in || at || for
 ~ 星期 Monday 前面用 on：on Monday。in 用在月份、年份；at 用在時刻；for 表示「為了」或「持續多久」。
 ? We get up ___ six o'clock. => at || in || on || of
@@ -680,7 +680,7 @@ $ Tommy's birthday is in October. It's on October 12th. "Your party is next!" Je
 * 不可數名詞本身不加 s。
 ? How ___ eggs do you need? => many || much || long || old
 ~ egg（蛋）可以一顆一顆數，是可數名詞，後面又是複數 eggs，所以用 How many。much 用在不可數名詞；How long 問時間長短；How old 問年齡。
-? How ___ is the shirt? => much || many || big || old
+? How ___ is the shirt?（問價錢） => much || many || big || old
 ~ How much is the shirt? 是問價錢的固定說法。How many 後面要接複數名詞，不能直接接 is；big、old 問的是大小和年紀。
 ? 三片披薩 => three slices of pizza || three slice of pizzas || three slices pizzas of || three pizza slice
 ~ 披薩用 slice（片）當單位，三片要在單位詞加 s：three slices of pizza。three slice of pizzas 把 s 加錯地方。
@@ -692,8 +692,8 @@ $ Tommy's birthday is in October. It's on October 12th. "Your party is next!" Je
 ~ apples 是複數可數名詞，肯定句用 some：I have some apples.。much 配不可數；a 後面要接單數；any milk 接不上 apples。
 ? 下列何者不可數？ => bread || egg || apple || banana
 ~ bread（麵包）是不可數名詞，要用單位詞 a piece of bread、a loaf of bread。egg、apple、banana 都可以一個一個數，是可數名詞。
-? Would you like ___ coffee? => some || a || many || an
-~ Would you like…? 是邀請的問句，雖然是問句也用 some。coffee 不可數，不能用 a、an 或 many。
+? Would you like ___ coffee? => some || a few || many || an
+~ Would you like…? 是邀請的問句，雖然是問句也用 some。coffee 在這裡當不可數名詞，不能用 an；a few、many 只能接可數的複數名詞。
 $ It's Sunday afternoon. Grace and her dad are at a bakery. "How much cake do you want?" asks Dad. "Two slices of chocolate cake, please," says Grace. "And how many cookies do you want?" "Six cookies, please. My friends are coming to our home."
 $ Dad also wants a cup of coffee and a bottle of milk. "How much is it?" he asks. "It's 350 dollars," says the clerk. Dad doesn't have much paper money in his wallet, but he has a lot of coins. He pays with coins.
 $ At home, Grace's friends eat a lot of cookies, but they don't eat much cake. "How many cookies are left?" asks Grace. "Only one!" says her friend Amber.
@@ -826,8 +826,8 @@ $ In the evening, Grandma smiled at him. "Thank you, Andy. You helped me a lot,"
 ~ take 的過去式是不規則的 took。taked 是誤加 ed；taken 是過去分詞；takes 是現在式。
 ? They ___ up the beach yesterday. => cleaned || clean || cleans || cleaning
 ~ yesterday 是過去，clean 是規則動詞，加 ed：cleaned up。clean、cleans 是現在式；cleaning 前面缺 be 動詞。
-? I met him three days ___. => ago || before now on || later || since
-~ 「三天前」是 three days ago，ago 放在一段時間後面，表示從現在往回算。later 是「之後」；since 要和完成式一起用，九年級才會學。
+? I met him three days ___.（三天前） => ago || before now on || later || since
+~ 「三天前」是 three days ago，ago 放在一段時間後面，表示從現在往回算。later 是「之後」；since 要和完成式一起用，之後才會學。
 $ Two weeks ago, Ming and his classmates went to a beach in Keelung. They saw a lot of trash on the sand. There were plastic bottles, bags, and even old shoes. "Let's clean up this beach!" said their teacher, Ms. Huang.
 $ Last Saturday, they got many people together. Ming's parents came, and some people from the town came, too. Everyone took a big bag. They picked up trash for three hours. Ming's older sister made sandwiches for everyone, and his father bought some drinks.
 $ At the end of the day, the beach was clean again. Did they feel tired? Yes, they did. But they felt proud, too. Ming took a lot of photos and put them on the class website.
@@ -857,7 +857,7 @@ $ At the end of the day, the beach was clean again. Did they feel tired? Yes, th
 = sand｜[sænd]｜沙子
 = plastic｜[ˋplæstɪk]｜塑膠的
 = bag｜[bæg]｜袋子
-= turtle｜[ˋtɝtḷ]｜海龜
+= turtle｜[ˋtɝtḷ]｜烏龜；海龜
 = proud｜[praʊd]｜驕傲的
 = ago｜[əˋgo]｜…以前
 = went｜[wɛnt]｜去（go 的過去式）
@@ -956,8 +956,8 @@ $ This morning, I called my cousin in Canada. "How's the weather there?" I asked
 ~ sore 是「疼痛的」，throat 是喉嚨，合起來是喉嚨痛。headache 是頭痛，runny nose 是流鼻水，backache 是背痛。
 ? Why didn't you go? ___ I was tired. => Because || So || But || And
 ~ Why 問原因，回答通常以 Because 開頭說明原因。So 是接結果，But、And 都不能用來回答 why 問句。
-? She gave the book ___ me. => to || for of || at || in
-~ give 是把東西交給某人，句型是 give＋物＋to＋人，所以填 to。for 用在 buy、make 類動詞，for of 更是錯誤的組合。
+? She gave the book ___ me. => to || for || at || in
+~ give 是把東西交給某人，句型是 give＋物＋to＋人，所以填 to。for 用在 buy、make 類動詞；at、in 也不能表示「交給某人」。
 ? You should ___ a rest. => take || takes || took || taking
 ~ should 是助動詞，後面一定接原形動詞，take a rest 是休息一下。takes、took、taking 都不是原形，should 後面的動詞不能變化。
 $ Last Friday, Joyce had a bad cold. She coughed all day, but she didn't see a doctor. Why? Because she had a big test that afternoon. After the test, she felt worse, so her mother took her to a clinic.
@@ -1215,10 +1215,10 @@ $ The family will spend about 60,000 dollars on this trip. It is not cheap, but 
 ~ 「步行」固定說 on foot，也可以直接用動詞 walk。by 後面接交通工具，所以 by foot 是常見錯誤；on feet、with foot 都不是英文說法。
 ? The bank is across ___ the park. => from || in || to || at
 ~ 「在…對面」是 across from，from 不可省略。in、to、at 都不能和 across 組成「對面」的意思。
-? Turn right ___ the second corner. => at || in || on the at || to
-~ 在某一個地點轉彎用 at，例如 at the corner、at the traffic light。on the at 是兩個介系詞疊在一起，to 表示方向，不用在這裡。
-? 搭公車？ => by bus || on a foot bus || with the bus by || in bus by
-~ by＋交通工具中間不加冠詞，所以是 by bus。其他選項把 on、with、in 和 by 混在一起，都是錯誤寫法；若要用冠詞，要改說 take a bus。
+? Turn right ___ the second corner. => at || in || of || to
+~ 在某一個地點轉彎用 at，例如 at the corner、at the traffic light。in 指在某範圍裡面，of 表示「…的」，to 表示方向，都不用在這裡。
+? 搭公車？ => by bus || by a bus || with bus || in bus
+~ by＋交通工具中間不加冠詞，所以是 by bus。by a bus 多了冠詞，with bus、in bus 都不是交通方式的說法；若要用冠詞，要改說 take a bus。
 ? Turn ___ at the traffic light. => left || leave || lift || loft
 ~ Turn left 是左轉。leave 是離開，lift 是舉起，loft 是閣樓，拼字和 left 很像，要看清楚。
 ? Go straight ___ two blocks. => for || at || on || of
@@ -1335,7 +1335,7 @@ $ Then Cindy sees some gloves. "These blue ones are nicer than those gray ones,"
 = thin｜[θɪn]｜薄的；瘦的
 ## He's the Best Singer in the World | 康軒八下 L2｜翰林（114學年度）八下第2單元（文法相近）
 - 最高級：the + -est / the most。
-- 範圍用 in（地方）或 of（群體）。
+- 範圍用 in（地方、團體）或 of（同類的人或物）。
 - good→best、many→most。
 - used to + 原形：過去常常。
 - one of the + 最高級 + 複數名詞。
@@ -1417,14 +1417,14 @@ $ When Grandpa sang his song, everyone was quiet. His voice was the most beautif
 ~ make＋受詞＋形容詞，表示「讓某人變得…」，所以用形容詞 happy。happily 是副詞，不能描述 her 的狀態；happiness 是名詞。
 ? That cloud looks ___ a rabbit. => like || likes || as if to || alike
 ~ 連綴動詞後面要接名詞 a rabbit 時，要加 like，look like 是「看起來像」。likes 是動詞變化，alike 不能直接接名詞。
-? The soup tastes ___. => good || well-cooked way || goodly || nicely
-~ taste 是連綴動詞，後面接形容詞描述湯，所以是 good。nicely 是副詞；goodly 不是正確用法；換成 is 測試，The soup is good. 最通順。
+? The soup tastes ___. => good || well || nicely || badly
+~ taste 是連綴動詞，後面接形容詞描述湯，所以是 good。well、nicely、badly 都是副詞，連綴動詞後面不接副詞；換成 is 測試，The soup is good. 最通順。
 ? His voice sounds ___. => strange || strangely || strangeness || to strange
 ~ sound 是連綴動詞，接形容詞 strange（奇怪的）。strangely 是副詞，最容易誤選；strangeness 是名詞，to strange 不合文法。
 ? Mom made me ___ my room. => clean || to clean || cleaning || cleaned
 ~ 使役動詞 make＋受詞＋原形動詞，所以是 clean。to clean 是最常見的陷阱，make 在這個句型裡不加 to；cleaning、cleaned 也不對。
-? The music makes me ___. => sleepy || sleep well-ly || sleepily || to sleep
-~ make＋受詞＋形容詞，sleepy（想睡的）描述我的狀態。sleepily 是副詞，不能放在這裡；to sleep 多了 to，sleep well-ly 不是英文。
+? The music makes me ___. => sleepy || sleepiness || sleepily || to sleep
+~ make＋受詞＋形容詞，sleepy（想睡的）描述我的狀態。sleepily 是副詞，不能放在這裡；to sleep 多了 to；sleepiness 是名詞，不能描述我的狀態。
 ? You look ___ a movie star. => like || as of || alike to || same
 ~ look 後面接名詞 a movie star，要用 look like 表示「看起來像」。alike to、as of 都是錯誤搭配；same 前面要有 the，意思也不合。
 $ Last Saturday, our class had a cooking day at school. Our teacher, Mr. Lee, let us cook anything we wanted. My group decided to make beef noodles. Mr. Lee had us wash our hands first. Then we cut the vegetables and cooked the beef.
@@ -1489,8 +1489,8 @@ $ At the end of the day, I felt tired but happy. Cooking together made our class
 ~ careful 直接加 ly，變成 carefully，中間有兩個 l。carefuly 少了一個 l，最容易拼錯；care 是動詞或名詞。
 ? He speaks English ___. => fluently || fluent || fluency || more fluent
 ~ speaks 是動詞，修飾動詞要用副詞 fluently（流利地），放在受詞 English 後面。fluent 是形容詞，fluency 是名詞。
-? hard 當副詞是？ => hard || hardly（努力地） || hardy || hardness
-~ hard 當副詞「努力地」，形容詞和副詞同形，還是 hard。hardly 的意思是「幾乎不」，加了 ly 意思完全不同，是本題陷阱。
+? hard 當副詞是？ => hard || hardly || hardy || hardness
+~ hard 當副詞「努力地」，形容詞和副詞同形，還是 hard。hardly 的意思是「幾乎不」，加了 ly 意思完全不同，是本題陷阱；hardy 是「強壯的、耐寒的」，hardness 是名詞。
 ? She is a ___ driver. => careful || carefully || care || cares
 ~ 空格修飾名詞 driver，要用形容詞 careful。carefully 是副詞，只能修飾動詞，最容易誤選；care、cares 是動詞或名詞。
 ? late 當副詞「遲到地」？ => late || lately || latest || lateness
@@ -1506,7 +1506,7 @@ $ The next morning, the rain stopped, and the sun shone brightly. Max got up ear
 > 形容詞修飾名詞，告訴你「是什麼樣的人或物」；副詞修飾動詞，告訴你「動作怎麼做」。比較 She is a careful driver.（形容詞修飾 driver）和 She drives carefully.（副詞修飾 drives），意思差不多，但詞性和位置都不同。
 > 大部分的情態副詞是形容詞加 ly：quick→quickly、careful→carefully、slow→slowly。字尾是子音＋y 要去 y 加 ily：happy→happily、easy→easily。不規則的要特別記：good 的副詞是 well，不是 goodly。
 > 有些字的形容詞和副詞長得一樣：fast、hard、late、early。He runs fast. 不可寫 fastly；He works hard. 是「努力地」，但 hardly 是「幾乎不」，lately 是「最近」，加了 ly 意思完全改變，是考試最愛的陷阱。
-> 情態副詞通常放在動詞後面；如果動詞有受詞，就放在受詞後面：He put up the tent carefully.。副詞也有比較級：短字加 er（fast→faster、hard→harder），ly 結尾的用 more（more carefully）；well 的比較級是 better。
+> 情態副詞通常放在動詞後面；如果動詞有受詞，就放在受詞後面：He put up the tent carefully.。副詞也有比較級：短字加 er（fast→faster、hard→harder），由形容詞加 ly 變成的副詞用 more（more carefully），early 本來就不是形容詞加 ly，比較級是 earlier；well 的比較級是 better。
 ^ 形容詞修飾名詞，副詞修飾動詞｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210"><defs><marker id="e8-arrow4-u154" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#146c55"/></marker></defs><defs><marker id="e8-arrow5-u154" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><text x="10" y="18" font-size="13" fill="#146c55" text-anchor="start" font-weight="bold">a careful driver：形容詞修飾名詞</text><rect x="100" y="50" width="90" height="30" rx="4" fill="#ffffff" stroke="#146c55" stroke-width="1.5"/><text x="145.0" y="69.68" font-size="13" fill="#146c55" text-anchor="middle">careful</text><rect x="220" y="50" width="90" height="30" rx="4" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="265.0" y="69.68" font-size="13" fill="#17332b" text-anchor="middle">driver</text><path d="M145,50 Q205,14 262,48" fill="none" stroke="#146c55" stroke-width="1.8" marker-end="url(#e8-arrow4-u154)"/><text x="145" y="98" font-size="12" fill="#146c55" text-anchor="middle">形容詞</text><text x="265" y="98" font-size="12" fill="#17332b" text-anchor="middle">名詞</text><text x="10" y="124" font-size="13" fill="#3b7ddd" text-anchor="start" font-weight="bold">drives carefully：副詞修飾動詞</text><rect x="100" y="156" width="90" height="30" rx="4" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="145.0" y="175.68" font-size="13" fill="#17332b" text-anchor="middle">drives</text><rect x="220" y="156" width="90" height="30" rx="4" fill="#ffffff" stroke="#3b7ddd" stroke-width="1.5"/><text x="265.0" y="175.68" font-size="13" fill="#3b7ddd" text-anchor="middle">carefully</text><path d="M265,156 Q205,120 148,154" fill="none" stroke="#3b7ddd" stroke-width="1.8" marker-end="url(#e8-arrow5-u154)"/><text x="145" y="204" font-size="12" fill="#17332b" text-anchor="middle">動詞</text><text x="265" y="204" font-size="12" fill="#3b7ddd" text-anchor="middle">副詞</text></svg>
 ! 用括號字的正確形式填空：Lily is a ___ (quiet) girl. She speaks ___ (quiet) in class.
 + 第一格修飾名詞 girl，用形容詞 quiet。
@@ -1571,7 +1571,7 @@ $ Today, our teacher asked us to share our stories. I learned that we should not
 ? 閱讀：這次地震大約持續多久？ => 大約四十秒 || 大約四秒 || 大約十四秒 || 大約四分鐘
 ~ 文中說 It lasted about forty seconds.，forty 是四十。fourteen 才是十四，四秒和四分鐘也不對。
 > see、watch、hear、listen to、feel 是「感官動詞」，句型是「感官動詞＋受詞＋原形動詞或 V-ing」。I saw her dance. 用原形，表示看到整個動作從頭到尾；I saw her dancing. 用 V-ing，表示看到動作正在進行中的那一段。
-> 感官動詞後面的動詞不可以加 to，也不用跟著改成過去式：I heard my mom call my name.（不是 called、不是 to call）。句子的時態只表現在感官動詞本身，例如 heard、felt。這和上一課的使役動詞 make、let 很像。
+> 感官動詞後面的動詞不可以加 to，也不用跟著改成過去式：I heard my mom call my name.（不是 called、不是 to call）。句子的時態只表現在感官動詞本身，例如 heard、felt。這和前面學過的使役動詞 make、let 很像。
 > 主詞和受詞是同一個人時，受詞用反身代名詞：He hurt himself.。單數加 self：myself、yourself、himself、herself、itself；複數加 selves：ourselves、yourselves、themselves。enjoy oneself 是玩得愉快。
 > not only A but also B 表示「不但 A 而且 B」，A、B 詞性要相同：not only strong but also long。類似的還有 both A and B（兩者都）、either A or B（兩者之一）、neither A nor B（兩者都不），要成對記。
 ^ 感官動詞後接原形是看到全程，接 V-ing 是看到進行中的片段｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><text x="10" y="18" font-size="13" fill="#17332b" text-anchor="start" font-weight="bold">I saw her dance.（原形：看到整個過程）</text><line x1="30" y1="50" x2="370" y2="50" stroke="#17332b" stroke-width="1"/><rect x="100" y="42" width="200" height="16" rx="3" fill="#3b7ddd" fill-opacity="0.25" stroke="#3b7ddd" stroke-width="1.5"/><text x="100" y="38" font-size="11" fill="#3b7ddd" text-anchor="middle">開始跳</text><text x="300" y="38" font-size="11" fill="#3b7ddd" text-anchor="middle">跳完</text><line x1="100" y1="70" x2="300" y2="70" stroke="#c0392b" stroke-width="2.5"/><line x1="100" y1="64" x2="100" y2="76" stroke="#c0392b" stroke-width="2"/><line x1="300" y1="64" x2="300" y2="76" stroke="#c0392b" stroke-width="2"/><text x="200.0" y="90" font-size="12" fill="#c0392b" text-anchor="middle">我看到的部分</text><text x="10" y="118" font-size="13" fill="#17332b" text-anchor="start" font-weight="bold">I saw her dancing.（V-ing：看到進行中的一段）</text><line x1="30" y1="150" x2="370" y2="150" stroke="#17332b" stroke-width="1"/><rect x="100" y="142" width="200" height="16" rx="3" fill="#3b7ddd" fill-opacity="0.25" stroke="#3b7ddd" stroke-width="1.5"/><text x="100" y="138" font-size="11" fill="#3b7ddd" text-anchor="middle">開始跳</text><text x="300" y="138" font-size="11" fill="#3b7ddd" text-anchor="middle">跳完</text><line x1="170" y1="170" x2="240" y2="170" stroke="#c0392b" stroke-width="2.5"/><line x1="170" y1="164" x2="170" y2="176" stroke="#c0392b" stroke-width="2"/><line x1="240" y1="164" x2="240" y2="176" stroke="#c0392b" stroke-width="2"/><text x="205.0" y="190" font-size="12" fill="#c0392b" text-anchor="middle">我看到的部分</text></svg>
@@ -1684,8 +1684,8 @@ $ Small changes can make a big difference. If you start today, the ocean will th
 * 完成式連接過去和現在。
 ? Have you ever ___（eat） sushi? => eaten || ate || eat || eating
 ~ Have you ever 是完成式問句，have 後面接過去分詞，eat 三態是 eat-ate-eaten，填 eaten。ate 是過去式，不能接在 have 後面。
-? since 2020 還是 for 2020？ => since || for 2020 || in 2020 ago || during since
-~ 2020 是一個時間起點，要用 since 2020（自從 2020 年）。for 後面要接一段時間，例如 for six years，不能直接接年份。
+? I have lived here ___ 2020. => since || for || ago || at
+~ 2020 是一個時間起點，要用 since 2020（自從 2020 年）。for 後面要接一段時間，例如 for six years；ago 要放在一段時間後面並配過去式；at 不能表示「從…到現在」。
 ? He ___（go） to Japan last year. => went || has gone || goes || gone
 ~ last year 是明確的過去時間，只能用過去式 went。has gone 是現在完成式，不能和 last year 這種過去時間連用。
 ? I have ___ to Japan twice. => been || went || go || being
@@ -2047,7 +2047,7 @@ $ In conclusion, we should think carefully about the things we buy. Ask yourself
 > 受格關代的選擇：人用 whom、who 或 that；物用 which 或 that。最重要的規則是，關代已經代表原本的受詞，子句裡就不能再寫一次 it 或 him，例如 the cake that I made it 是錯的，要刪掉 it。
 > 受格關代通常可以省略：the bag (which) I bought、the woman (whom) we met。判斷方法看關代後面：緊接著另一個主詞（I、we、she），關代就是受格，可以省；緊接著動詞（the man who lives there），關代是主格，不能省。
 > whose 是所有格關代，意思是「…的」，後面一定接名詞：a boy whose father is a pilot（爸爸是機師的男孩）、a girl whose hair is long。whose 可以指人也可以指物，等於把 his、her、its、their 換成 whose。
-> 先行詞前面有最高級、the only、all 時，習慣用 that：the best film that I have ever seen。本課課文是論說文，結構是「主張→理由→例子→結論」，常用 First...、For example...、In conclusion...。
+> 先行詞前面有最高級、the only、all 時，習慣用 that：the best film that I have ever seen。上面的短文是論說文，結構是「主張→理由→例子→結論」，常用 First...、For example...、In conclusion...。
 ^ 受格關代：原本的受詞 it 換成 which 搬到前面，子句裡不能再寫 it｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190"><defs><marker id="e9-arr-u161" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><text x="15" y="64" font-size="13" fill="#17332b" text-anchor="start">This is the bag</text><rect x="128" y="46" width="66" height="26" rx="5" stroke="#3b7ddd" stroke-width="1.5" fill="none" stroke-dasharray="5 3"/><text x="161.0" y="64.0" font-size="13" fill="#17332b" text-anchor="middle">(which)</text><text x="204" y="64" font-size="13" fill="#17332b" text-anchor="start">I bought</text><text x="278" y="64" font-size="13" fill="#c0392b" text-anchor="start">it</text><line x1="274" y1="59" x2="292" y2="59" stroke="#c0392b" stroke-width="2"/><path d="M284 48 Q225 10 166 44" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#e9-arr-u161)"/><text x="225" y="22" font-size="12" fill="#c0392b" text-anchor="middle">it 換成 which 搬到前面，原本的 it 刪掉</text><text x="15" y="110" font-size="13" fill="#17332b" text-anchor="start">關代＋動詞 → 主格，不可省：the man who lives there</text><text x="15" y="138" font-size="13" fill="#146c55" text-anchor="start">關代＋主詞 → 受格，可省：the bag (which) I bought</text><text x="15" y="166" font-size="13" fill="#3b7ddd" text-anchor="start">表示「…的」→ whose：a boy whose father is a pilot</text></svg>
 ! 用關係代名詞合併：The woman is my teacher. We met her at the bookstore.
 + 兩句共同的人是 the woman，第二句的 her 是 met 的受詞。
@@ -2247,11 +2247,11 @@ $ AI has made many things easier, but we should still think for ourselves. Befor
 ~ 第二段說 Tony 拉小提琴，AI app tells him which notes are wrong（指出拉錯的音）。設鬧鐘的是媽媽用的 AI 音箱。
 ? 閱讀：作者問 AI 聊天機器人家鄉的歷史後，發生了什麼事？ => 有些日期是錯的，作者查圖書館的書找到正確答案 || 答案完全正確，作者很滿意 || 聊天機器人拒絕回答 || 作者直接把答案抄進報告
 ~ 第三段說 some of the dates were wrong，作者查了圖書館的書找到正確答案。所以「答案完全正確」「直接抄進報告」都錯。
-> 標題 The Age of AI Has Begun 是現在完成式，has begun 表示「AI 時代已經開始，影響延續到現在」。begin 三態是 begin-began-begun。課文還有 has changed、has used...for two years，可以複習九上第一課的完成式。
-> AI 是 Artificial Intelligence（人工智慧）的縮寫。課文介紹 AI 音箱、聊天機器人、練琴 app 等工具。描述功能常用「help＋人＋原形動詞」：AI can help us save time.（help 後面也可以接 to V）。
+> 標題 The Age of AI Has Begun 是現在完成式，has begun 表示「AI 時代已經開始，影響延續到現在」。begin 三態是 begin-began-begun。短文裡還有 has changed、has used...for two years，可以複習九上第一課的完成式。
+> AI 是 Artificial Intelligence（人工智慧）的縮寫。短文介紹 AI 音箱、聊天機器人、練琴 app 等工具。描述功能常用「help＋人＋原形動詞」：AI can help us save time.（help 後面也可以接 to V）。
 > 樂器前面要加 the：play the piano、play the violin、play the guitar；球類運動則不加 the：play basketball、play baseball。這是很常考的對比，記住「樂器加 the、球類不加 the」。
 > 寫論說文時，轉折詞讓論點清楚：however（然而）帶出相反意見，常放句首並加逗號：However, it can make mistakes.；therefore、so（因此）帶出結果；for example（例如）帶出例子；first、second 列出理由。
-> 課文提醒我們 AI 不是完美的，答案聽起來很聰明，卻可能有錯。使用 AI 工具前先問：它擅長什麼？不擅長什麼？資訊是真的嗎？再用書本或可靠的網站查證。另外 people 是複數，所以要說 More and more people are using AI.
+> 短文提醒我們 AI 不是完美的，答案聽起來很聰明，卻可能有錯。使用 AI 工具前先問：它擅長什麼？不擅長什麼？資訊是真的嗎？再用書本或可靠的網站查證。另外 people 是複數，所以要說 More and more people are using AI.
 ^ 論說文的四個部分和常用轉折詞｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 195"><defs><marker id="e9-arr-u164" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><rect x="30" y="8" width="340" height="32" rx="5" stroke="#146c55" stroke-width="1.5" fill="none"/><text x="200.0" y="29.0" font-size="13" fill="#17332b" text-anchor="middle">主張：I think that AI is useful.</text><line x1="200" y1="40" x2="200" y2="53" stroke="#17332b" stroke-width="1.5" marker-end="url(#e9-arr-u164)"/><rect x="30" y="55" width="340" height="32" rx="5" stroke="#3b7ddd" stroke-width="1.5" fill="none"/><text x="200.0" y="76.0" font-size="13" fill="#17332b" text-anchor="middle">優點：First, it helps us save time.</text><line x1="200" y1="87" x2="200" y2="100" stroke="#17332b" stroke-width="1.5" marker-end="url(#e9-arr-u164)"/><rect x="30" y="102" width="340" height="32" rx="5" stroke="#c0392b" stroke-width="1.5" fill="none"/><text x="200.0" y="123.0" font-size="13" fill="#17332b" text-anchor="middle">缺點：However, it can make mistakes.</text><line x1="200" y1="134" x2="200" y2="147" stroke="#17332b" stroke-width="1.5" marker-end="url(#e9-arr-u164)"/><rect x="30" y="149" width="340" height="32" rx="5" stroke="#146c55" stroke-width="1.5" fill="none"/><text x="200.0" y="170.0" font-size="13" fill="#17332b" text-anchor="middle">結論：Therefore, we should check the facts.</text></svg>
 ! 需要 the 的填 the，不需要的打 ×：（1）My sister plays ___ violin.（2）They play ___ basketball after school.
 + （1）violin 是樂器，前面要加 the：plays the violin。
@@ -2316,7 +2316,7 @@ $ In my message to Kai, I wrote, "Thank you for always being there for me. I'll 
 ~ 第二段說 our class was chosen to sing at the school concert.（被選去音樂會唱歌）。籃球隊是 Kai 找作者參加，墾丁是去年暑假。
 > 使役動詞 make、let、have 表示「叫、讓某人做某事」，句型是「make/let/have＋受詞＋原形」：He made me laugh.、Our teacher had us write messages. 但 get 要接 to V：He got me to help.
 > 感官動詞 see、watch、hear、feel 後面接「受詞＋原形」或「受詞＋V-ing」。原形表示整個動作從頭到尾：We watched the sun go down.；V-ing 表示動作正在進行：I heard someone calling my name.（有人正在叫我）。
-> 連綴動詞 look、sound、feel、smell、taste 後面接形容詞描述感覺：The sky looked beautiful.、The wind felt cool. 不能接副詞，所以不能說 looked beautifully。課文的 was chosen 則是被動語態。
+> 連綴動詞 look、sound、feel、smell、taste 後面接形容詞描述感覺：The sky looked beautiful.、The wind felt cool. 不能接副詞，所以不能說 looked beautifully。短文的 was chosen 則是被動語態。
 > 有些動詞接 to V 和 V-ing 意思不同：remember／forget＋V-ing 是「記得／忘記做過」，＋to V 是「記得／忘記要去做」：Don't forget to lock the door. miss、enjoy、finish 只接 V-ing。
 > 畢業留言常用：Thank you for＋V-ing（for 是介系詞）、I'll miss...、Let's keep in touch.、I'm looking forward to＋V-ing（to 也是介系詞）。used to＋原形是「過去常常」：We used to go there.
 ^ 本課四種動詞句型整理：使役動詞、get、感官動詞、連綴動詞｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210"><defs><marker id="e9-arr-u165" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><rect x="10" y="6" width="380" height="44" rx="5" stroke="#146c55" stroke-width="1.5" fill="none"/><text x="22" y="24" font-size="13" fill="#146c55" text-anchor="start">make／let／have＋受詞＋原形</text><text x="22" y="42" font-size="13" fill="#17332b" text-anchor="start">He made me laugh.</text><rect x="10" y="57" width="380" height="44" rx="5" stroke="#c0392b" stroke-width="1.5" fill="none"/><text x="22" y="75" font-size="13" fill="#c0392b" text-anchor="start">get＋受詞＋to V</text><text x="22" y="93" font-size="13" fill="#17332b" text-anchor="start">He got me to join the team.</text><rect x="10" y="108" width="380" height="44" rx="5" stroke="#3b7ddd" stroke-width="1.5" fill="none"/><text x="22" y="126" font-size="13" fill="#3b7ddd" text-anchor="start">see／hear／watch＋受詞＋原形或 V-ing</text><text x="22" y="144" font-size="13" fill="#17332b" text-anchor="start">I heard someone calling my name.</text><rect x="10" y="159" width="380" height="44" rx="5" stroke="#17332b" stroke-width="1.5" fill="none"/><text x="22" y="177" font-size="13" fill="#17332b" text-anchor="start">look／sound／feel＋形容詞</text><text x="22" y="195" font-size="13" fill="#17332b" text-anchor="start">The sky looked beautiful.</text></svg>

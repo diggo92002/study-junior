@@ -13,7 +13,7 @@ LESSONS.push(`
 + 所以西高東低。
 + 河流大多向東注入海洋。
 * 顏色讀法要以圖例為準，再推河流方向。
-? 世界最高的高原、位在中國西南部？ => 青藏高原 || 帕米爾以外的德干高原 || 巴西高原 || 蒙古高原
+? 世界最高的高原、位在中國西南部？ => 青藏高原 || 德干高原 || 巴西高原 || 蒙古高原
 ~ 青藏高原平均海拔 4000 公尺以上，是第一階梯，號稱世界屋脊。德干高原在印度、巴西高原在南美，都不在中國。
 ? 三峽大壩建在哪條河上？ => 長江 || 黃河 || 珠江 || 淮河
 ~ 三峽大壩建在長江，位在第二、三階梯交界附近，落差大可發電。黃河也有水壩，但三峽在長江，不要搞混。
@@ -66,8 +66,8 @@ LESSONS.push(`
 + 降雨少、蒸發強。
 + 形成乾燥氣候和沙漠。
 * 水氣來自海洋，越遠越難到達。
-? 南稻北麥的分界大約是哪條線？ => 秦嶺—淮河線 || 長城 || 北回歸線 || 四百毫米等雨線以西的天山
-~ 秦嶺—淮河線兩側雨量和氣溫不同，以南溫暖多雨種水稻，以北冷乾種小麥。長城大致是農牧交界，北回歸線經過華南。
+? 南稻北麥的分界大約是哪條線？ => 秦嶺—淮河線 || 長城 || 北回歸線 || 400 毫米等雨量線
+~ 秦嶺—淮河線兩側雨量和氣溫不同，以南溫暖多雨種水稻，以北冷乾種小麥。長城和 400 毫米等雨量線大致是農牧交界，北回歸線經過華南。
 ? 黃河泥沙主要來自哪裡？ => 黃土高原 || 青藏高原冰川 || 山東丘陵 || 四川盆地
 ~ 黃土高原土質鬆散、植被少，夏季暴雨沖刷大量泥沙進入黃河，河水才呈黃色。青藏高原是源頭，不是泥沙主要來源。
 ? 冬季影響中國北方的季風方向？ => 西北或北風（來自內陸） || 東南風（來自海洋） || 西南風 || 正南風
@@ -175,8 +175,8 @@ LESSONS.push(`
 + 日照長、日夜溫差大。
 + 有水的地方就能形成綠洲農業。
 * 乾燥地區的農業關鍵是水。
-? 青藏高原的代表性牲畜？ => 犛牛 || 水牛 || 駱駝以外的馴鹿 || 袋鼠
-~ 青藏高原寒冷缺氧，犛牛毛長、耐寒，是當地代表性牲畜。水牛在南方稻作區，袋鼠在澳洲。
+? 青藏高原的代表性牲畜？ => 犛牛 || 水牛 || 馴鹿 || 袋鼠
+~ 青藏高原寒冷缺氧，犛牛毛長、耐寒，是當地代表性牲畜。水牛在南方稻作區，馴鹿在寒冷的高緯度地區，袋鼠在澳洲。
 ? 產米最多的地區在秦嶺—淮河線以南還是以北？ => 以南 || 以北 || 在青藏高原 || 在蒙古高原
 ~ 秦嶺—淮河線以南高溫多雨，適合種水稻，是主要產米區。以北較乾冷，以小麥等旱作為主。
 ? 過度放牧容易造成什麼？ => 沙漠化 || 地層抬升 || 海水倒灌 || 降雨增加
@@ -291,13 +291,13 @@ LESSONS.push(`
 ~ 韓國現行通用的是 15 世紀世宗創制的韓文（諺文）。平假名是日本文字，越南文是越南使用的文字。
 ? 日本多火山地震，主要因為？ => 位在板塊交界帶 || 緯度太高 || 面積太大 || 沒有河川
 ~ 日本位在多個板塊交界，屬環太平洋火山地震帶，所以多火山、地震。緯度和面積都不是地震多的原因。
-? 朝鮮半島地勢大致？ => 北高東高、西南較低 || 西高東低 || 全是平原 || 全是高原
+? 朝鮮半島地勢大致？ => 東北高、西南低 || 西高東低 || 全是平原 || 全是高原
 ~ 朝鮮半島東側有山脈靠海，地勢東北高、西南較低，河川多往西流。「西高東低」方向說反，全是平原也不對。
 ? 日本的傳統服飾是？ => 和服 || 韓服 || 旗袍 || 紗麗
 ~ 和服是日本的傳統服飾。韓服是韓國的，旗袍是中國的，紗麗是印度女性的傳統服裝。
 ? 東北亞國家過去深受哪一種文化影響？ => 漢字與儒家文化 || 瑪雅文化 || 阿拉伯文化 || 班圖文化
 ~ 東北亞長期和中國往來，深受漢字與儒家文化影響。瑪雅、阿拉伯、班圖文化分別在中美洲、西亞、非洲。
-? 流經日本東岸的暖流是？ => 黑潮 || 親潮 || 寒流加利福尼亞 || 本格拉涼流
+? 流經日本東岸的暖流是？ => 黑潮 || 親潮 || 加利福尼亞涼流 || 本格拉涼流
 ~ 黑潮是暖流，由南往北流經日本太平洋側，帶來溫暖水氣。親潮是寒流，由北往南流，兩者很容易搞混。
 ? 日本冬季日本海側多雪，主要原因是？ => 西北季風越過日本海帶來水氣，受山地阻擋 || 夏季颱風經過 || 黑潮帶來暖濕空氣 || 位在赤道附近
 ~ 冬季西北季風越過日本海吸收水氣，遇到山地抬升降下大雪，所以日本海側多雪。颱風、黑潮都不是冬季降雪原因。
@@ -308,7 +308,7 @@ LESSONS.push(`
 > 日本屬季風氣候。冬季西北季風從亞洲大陸吹出，越過日本海吸收水氣，遇到日本中央山地抬升，在日本海側降下大雪；越過山後空氣變乾，太平洋側冬季多晴朗乾燥。夏季吹東南季風，6～7 月有梅雨，夏秋有颱風。
 > 洋流方面，暖流黑潮由南向北流經日本太平洋側，寒流親潮由北向南流，兩者在日本東北外海交會，形成良好漁場。日本南北狹長，南部沖繩溫暖，北海道冬季寒冷多雪，南北氣候差異很大。
 > 文化方面，日本和韓國都曾深受漢字和儒家文化影響，但各有發展：日本發展出平假名和片假名，韓國在 15 世紀由世宗創制韓文（諺文）。學這單元要分清「相同的根源」和「各自的特色」。
-^ 日本冬季的西北季風與降雪，示意圖，非實際比例｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="d8m7-u48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#17332b"/></marker><marker id="d8m8-u48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker></defs><rect x="0" y="130" width="55" height="70" fill="#146c55" fill-opacity="0.2"/><rect x="55" y="150" width="110" height="50" fill="#3b7ddd" fill-opacity="0.2"/><polygon points="165,200 165,160 235,60 255,75 275,55 345,160 345,200" fill="#146c55" fill-opacity="0.2" stroke="#17332b" stroke-width="2"/><rect x="345" y="160" width="55" height="40" fill="#3b7ddd" fill-opacity="0.2"/><ellipse cx="200" cy="45" rx="30" ry="13" fill="#ffffff" stroke="#3b7ddd" stroke-width="2"/><line x1="8" y1="112" x2="150" y2="112" stroke="#17332b" stroke-width="3" marker-end="url(#d8m7-u48)"/><line x1="160" y1="118" x2="212" y2="72" stroke="#17332b" stroke-width="3" marker-end="url(#d8m7-u48)"/><line x1="280" y1="62" x2="368" y2="128" stroke="#c0392b" stroke-width="3" marker-end="url(#d8m8-u48)"/><g font-size="13" fill="#3b7ddd"><text x="172" y="128">＊＊</text><text x="190" y="100">＊</text></g><g font-size="12" fill="#17332b"><text x="8" y="102">冬季西北季風（乾冷）</text><text x="110" y="142" font-size="11" text-anchor="middle">經過日本海吸收水氣</text><text x="27" y="168" text-anchor="middle">亞洲大陸</text><text x="255" y="140" text-anchor="middle">日本中央山地</text></g><g font-size="12"><text x="110" y="168" fill="#3b7ddd" text-anchor="middle">日本海</text><text x="110" y="192" fill="#c0392b" text-anchor="middle">日本海側：大雪</text><text x="372" y="178" fill="#3b7ddd" text-anchor="middle">太平洋</text><text x="390" y="195" fill="#c0392b" text-anchor="end">太平洋側：晴朗乾燥</text><text x="300" y="50" fill="#c0392b">越山後乾燥</text></g></svg>
+^ 日本冬季的西北季風與降雪，示意圖，非實際比例｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="d8m7-u48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#17332b"/></marker><marker id="d8m8-u48" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker></defs><rect x="0" y="130" width="55" height="70" fill="#146c55" fill-opacity="0.2"/><rect x="55" y="150" width="110" height="50" fill="#3b7ddd" fill-opacity="0.2"/><polygon points="165,200 165,160 235,60 255,75 275,55 345,160 345,200" fill="#146c55" fill-opacity="0.2" stroke="#17332b" stroke-width="2"/><rect x="345" y="160" width="55" height="40" fill="#3b7ddd" fill-opacity="0.2"/><ellipse cx="200" cy="45" rx="30" ry="13" fill="#ffffff" stroke="#3b7ddd" stroke-width="2"/><line x1="8" y1="112" x2="150" y2="112" stroke="#17332b" stroke-width="3" marker-end="url(#d8m7-u48)"/><line x1="160" y1="118" x2="212" y2="72" stroke="#17332b" stroke-width="3" marker-end="url(#d8m7-u48)"/><line x1="280" y1="62" x2="368" y2="128" stroke="#c0392b" stroke-width="3" marker-end="url(#d8m8-u48)"/><g font-size="13" fill="#3b7ddd"><text x="172" y="128">＊＊</text><text x="190" y="100">＊</text></g><g font-size="12" fill="#17332b"><text x="8" y="102">冬季西北季風（乾冷）</text><text x="110" y="142" font-size="11" text-anchor="middle">經過日本海吸收水氣</text><text x="27" y="168" text-anchor="middle">亞洲大陸</text><text x="255" y="140" text-anchor="middle">日本中央山地</text></g><g font-size="12"><text x="110" y="168" fill="#3b7ddd" text-anchor="middle">日本海</text><text x="208" y="192" fill="#c0392b" text-anchor="middle">日本海側：大雪</text><text x="372" y="178" fill="#3b7ddd" text-anchor="middle">太平洋</text><text x="390" y="195" fill="#c0392b" text-anchor="end">太平洋側：晴朗乾燥</text><text x="300" y="50" fill="#c0392b">越山後乾燥</text></g></svg>
 ^ 日本四大島與黑潮、親潮，示意圖，非實際比例｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="d8m9-u49" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker><marker id="d8m10-u49" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#3b7ddd"/></marker><marker id="d8m11-u49" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#17332b"/></marker></defs><g fill="#146c55" fill-opacity="0.18" stroke="#17332b" stroke-width="1.5"><ellipse cx="290" cy="45" rx="35" ry="24"/><ellipse cx="200" cy="130" rx="95" ry="20" transform="rotate(-35 200 130)"/><ellipse cx="150" cy="208" rx="22" ry="9"/><ellipse cx="95" cy="205" rx="17" ry="22"/></g><g font-size="12" fill="#17332b" text-anchor="middle"><text x="290" y="49">北海道</text><text x="200" y="134">本州</text><text x="150" y="212" font-size="10">四國</text><text x="95" y="209">九州</text></g><path d="M70,232 Q200,238 300,142" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#d8m9-u49)"/><path d="M352,12 Q342,90 302,125" fill="none" stroke="#3b7ddd" stroke-width="3" marker-end="url(#d8m10-u49)"/><g font-size="12"><text x="110" y="95" fill="#3b7ddd" text-anchor="middle">日本海</text><text x="360" y="200" fill="#3b7ddd" text-anchor="middle">太平洋</text><text x="250" y="226" fill="#c0392b">黑潮（暖流）</text><text x="358" y="98" fill="#3b7ddd">親潮</text><text x="352" y="113" font-size="11" fill="#3b7ddd">（寒流）</text><text x="306" y="160" fill="#17332b">交會處：漁場</text></g><line x1="30" y1="55" x2="30" y2="22" stroke="#17332b" stroke-width="2" marker-end="url(#d8m11-u49)"/><text x="30" y="70" font-size="12" fill="#17332b" text-anchor="middle">北</text></svg>
 ! 日本東北外海為什麼是世界著名的漁場？
 + 找洋流：暖流黑潮由南往北，寒流親潮由北往南。
@@ -436,7 +436,7 @@ LESSONS.push(`
 < 七年級/地理/臺灣的氣候
 < 八年級/地理/中國的人口與文化遷移
 ## 南亞 | 康軒第2課｜翰林（114學年度）第2章
-- 喜馬拉雅山分隔南亞和中亞。
+- 喜馬拉雅山像高牆，分隔南亞和青藏高原。
 - 西南季風帶來雨季，雨量影響農業。
 - 印度河、恆河平原人口稠密。
 - 印度教、伊斯蘭教、佛教（發源地）。
@@ -503,8 +503,8 @@ LESSONS.push(`
 * 乾燥區「有水才有人」。
 ? 伊斯蘭教的經典？ => 古蘭經 || 聖經 || 佛經 || 吠陀
 ~ 伊斯蘭教的經典是古蘭經，是穆斯林信仰與生活的依據。聖經是基督教的經典，吠陀是古印度的經典。
-? 穆斯林一生盼望朝聖的城市？ => 麥加 || 耶路撒冷以外的羅馬 || 德里 || 拉薩
-~ 麥加在沙烏地阿拉伯，是伊斯蘭教第一聖地，穆斯林一生盼望到此朝聖。拉薩是藏傳佛教聖地，德里在印度。
+? 穆斯林一生盼望朝聖的城市？ => 麥加 || 羅馬 || 德里 || 拉薩
+~ 麥加在沙烏地阿拉伯，是伊斯蘭教第一聖地，穆斯林一生盼望到此朝聖。羅馬是天主教中心，拉薩是藏傳佛教聖地，德里在印度。
 ? 世界面積最大的熱帶沙漠？ => 撒哈拉沙漠 || 戈壁沙漠 || 阿他加馬沙漠 || 維多利亞沙漠
 ~ 撒哈拉沙漠橫跨北非，是世界面積最大的熱帶沙漠。戈壁沙漠在蒙古一帶，阿他加馬沙漠在南美洲的智利。
 ? 西亞與北非的氣候以什麼為主？ => 乾燥氣候 || 熱帶雨林 || 冰原 || 海洋性濕潤
@@ -563,7 +563,7 @@ LESSONS.push(`
 ~ 波斯灣沿岸是世界石油蘊藏最豐富的地區，例如沙烏地阿拉伯、伊拉克、科威特。地中海中央、黑海北岸都不是。
 ? 以色列與阿拉伯人衝突的焦點之一是？ => 巴勒斯坦土地主權 || 南極開發 || 亞馬遜雨林 || 北極航道
 ~ 以色列建國後，與巴勒斯坦阿拉伯人爭奪土地主權，是衝突的焦點。南極、亞馬遜雨林、北極都不在西亞。
-? 波斯灣石油外運必經的海峽是？ => 荷莫茲海峽 || 麻六甲海峽 || 白令海峽 || 台灣海峽
+? 波斯灣石油外運必經的海峽是？ => 荷莫茲海峽 || 麻六甲海峽 || 白令海峽 || 臺灣海峽
 ~ 荷莫茲海峽是波斯灣唯一的出海口，是石油外運的咽喉。麻六甲海峽在東南亞，是油輪運往東亞後段才經過的航道。
 ? 產油國為避免過度依賴石油，常推動？ => 經濟多元化 || 停止教育 || 關閉機場 || 禁止觀光
 ~ 石油終會用完、價格也會波動，產油國推動觀光、金融等產業，稱為經濟多元化。停止教育、關閉機場會阻礙發展。
@@ -608,8 +608,8 @@ LESSONS.push(`
 * 緯度決定太陽熱量和降雨型態。
 ? 雨季乾季分明、有大型草食動物的地帶？ => 熱帶莽原（草原） || 熱帶雨林 || 溫帶草原 || 寒帶苔原
 ~ 熱帶莽原雨季乾季分明、草原廣大，是大型草食動物的棲地。熱帶雨林終年多雨、樹林茂密，不是草原。
-? 非洲最高峰？ => 吉力馬札羅山 || 喀麥隆火山以外的富士山 || 阿空加瓜山 || 厄爾布魯士山
-~ 吉力馬札羅山約 5895 公尺，是非洲最高峰，位在坦尚尼亞。阿空加瓜山在南美洲，厄爾布魯士山在歐洲。
+? 非洲最高峰？ => 吉力馬札羅山 || 肯亞山 || 阿空加瓜山 || 厄爾布魯士山
+~ 吉力馬札羅山約 5895 公尺，是非洲最高峰，位在坦尚尼亞。肯亞山約 5199 公尺，是非洲第二高峰；阿空加瓜山在南美洲，厄爾布魯士山在歐洲。
 ? 游耕為什麼要換地？ => 熱帶土壤養分容易流失 || 為了躲避下雪 || 政府每年抽籤 || 因為土壤太肥沃
 ~ 熱帶雨水多，土壤養分容易被沖走，種幾年肥力就下降，所以要換地讓原地休養。「土壤太肥沃」剛好說反了。
 ? 非洲赤道附近的自然景觀主要是？ => 熱帶雨林 || 苔原 || 針葉林 || 冰河
@@ -686,7 +686,7 @@ LESSONS.push(`
 > 漠南非洲面臨多重挑戰：貧窮、糧食不足、乾旱與沙漠化、內戰、傳染病（如瘧疾、愛滋病）流行、醫療資源不足。礦產收益若被武裝團體拿去買武器，就形成「衝突鑽石」，資源反而成為衝突的燃料。
 > 人口方面，漠南非洲出生率高、人口成長快，幼年人口比例高，人口金字塔呈底部寬大的「金字塔型」。年輕人口多是負擔，也是機會：如果能提升教育和就業，就能成為經濟成長的動力。
 > 新的機會包括：手機普及帶動行動支付，許多沒有銀行帳戶的人也能轉帳付款，例如肯亞；公平貿易讓生產者得到合理報酬。南非在 1990 年代廢除種族隔離，1994 年曼德拉當選總統，是走向種族和解的例子。
-^ 人口金字塔比較：漠南非洲與高齡國家，示意圖，非實際比例｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210"><polygon points="100,30 170,170 30,170" fill="#c0392b" fill-opacity="0.18" stroke="#17332b" stroke-width="1.5"/><polygon points="272,35 308,35 340,80 345,120 325,170 255,170 235,120 240,80" fill="#3b7ddd" fill-opacity="0.18" stroke="#17332b" stroke-width="1.5"/><g stroke="#17332b" stroke-dasharray="4 3"><line x1="20" y1="65" x2="355" y2="65"/><line x1="20" y1="145" x2="355" y2="145"/></g><g font-size="11" fill="#17332b" text-anchor="middle"><text x="202" y="50">65 歲以上</text><text x="202" y="110">15～64 歲</text><text x="202" y="162">0～14 歲</text></g><g font-size="12" fill="#17332b" text-anchor="middle"><text x="100" y="190">漠南非洲：金字塔型</text><text x="290" y="190">高齡國家：如日本</text></g><g font-size="11" fill="#17332b" text-anchor="middle"><text x="100" y="205">幼年多、老年少</text><text x="290" y="205">幼年少、老年多</text></g></svg>
+^ 人口金字塔比較：漠南非洲與高齡國家，示意圖，非實際比例｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210"><polygon points="100,30 170,170 30,170" fill="#c0392b" fill-opacity="0.18" stroke="#17332b" stroke-width="1.5"/><polygon points="262,35 318,35 345,75 345,120 320,170 260,170 235,120 235,75" fill="#3b7ddd" fill-opacity="0.18" stroke="#17332b" stroke-width="1.5"/><g stroke="#17332b" stroke-dasharray="4 3"><line x1="20" y1="65" x2="355" y2="65"/><line x1="20" y1="145" x2="355" y2="145"/></g><g font-size="11" fill="#17332b" text-anchor="middle"><text x="202" y="50">65 歲以上</text><text x="202" y="110">15～64 歲</text><text x="202" y="162">0～14 歲</text></g><g font-size="12" fill="#17332b" text-anchor="middle"><text x="100" y="190">漠南非洲：金字塔型</text><text x="290" y="190">高齡國家：如日本</text></g><g font-size="11" fill="#17332b" text-anchor="middle"><text x="100" y="205">幼年多、老年少</text><text x="290" y="205">幼年少、老年多</text></g></svg>
 ^ 殖民劃界把同一民族分到不同國家，示意圖，非實際比例｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect x="10" y="10" width="300" height="150" fill="#146c55" fill-opacity="0.06" stroke="#17332b" stroke-width="1.5"/><ellipse cx="160" cy="58" rx="62" ry="28" fill="#c0392b" fill-opacity="0.2"/><ellipse cx="160" cy="125" rx="58" ry="25" fill="#3b7ddd" fill-opacity="0.2"/><g stroke="#17332b" stroke-width="2.5"><line x1="160" y1="10" x2="160" y2="160"/><line x1="10" y1="92" x2="160" y2="92"/><line x1="160" y1="92" x2="310" y2="10"/></g><g font-size="13" fill="#17332b" text-anchor="middle"><text x="40" y="35">甲國</text><text x="40" y="150">乙國</text><text x="200" y="28">丙國</text><text x="280" y="140">丁國</text></g><g font-size="12" text-anchor="middle"><text x="128" y="62" fill="#c0392b">A 族</text><text x="190" y="62" fill="#c0392b">A 族</text><text x="128" y="130" fill="#3b7ddd">B 族</text><text x="190" y="130" fill="#3b7ddd">B 族</text></g><text x="160" y="175" font-size="11" fill="#17332b" text-anchor="middle">直線國界沒有照民族分布劃分</text></svg>
 ! 有些漠南非洲國家大量出口咖啡、可可，國內卻常常缺糧。說明原因。
 + 殖民時期，較好的土地被用來種植外銷的經濟作物。
@@ -730,8 +730,8 @@ LESSONS.push(`
 ~ 漢武帝採納董仲舒建議「獨尊儒術」，儒家成為官方學說。容易誤選法家，因為秦朝重用法家，但漢武帝之後的官方思想是儒家。
 ? 商代刻在龜甲獸骨上的文字是？ => 甲骨文 || 楷書 || 拼音文字 || 楔形文字
 ~ 商人占卜後把卜辭刻在龜甲獸骨上，稱為甲骨文，是漢字的源頭。楷書是很晚才定型的字體；楔形文字是兩河流域的文字。
-? 唐朝中央的主要架構是？ => 三省六部 || 三公九卿以外的丞相府唯一 || 軍機處 || 內閣大學士
-~ 唐朝中央設中書、門下、尚書三省，尚書省下分吏、戶、禮、兵、刑、工六部。軍機處是清朝雍正時設的；內閣大學士是明清的制度。
+? 唐朝中央的主要架構是？ => 三省六部 || 三公九卿 || 軍機處 || 內閣大學士
+~ 唐朝中央設中書、門下、尚書三省，尚書省下分吏、戶、禮、兵、刑、工六部。三公九卿是秦漢的中央制度；軍機處是清朝雍正時設的；內閣大學士是明清的制度。
 ? 周代依血緣親疏決定繼承與地位的制度是？ => 宗法制度 || 郡縣制度 || 科舉制度 || 九品官人法
 ~ 宗法制度依血緣親疏決定地位，以嫡長子繼承為核心，和封建制度互相配合。九品官人法、科舉都是選官制度，不是繼承制度。
 ? 魏晉南北朝時期主要的選官制度是？ => 九品官人法 || 科舉 || 察舉 || 郡縣制
@@ -742,7 +742,7 @@ LESSONS.push(`
 > 漢朝延續郡縣制，漢武帝接受董仲舒的建議「罷黜百家，獨尊儒術」，儒家成為官方思想。選官制度一路演變：漢代察舉由地方官推薦人才；魏晉九品官人法由中正官評定等級，越來越看家世；隋唐創科舉，改用考試取才。
 > 常見錯誤是以為科舉一出現，世家大族就消失了。其實魏晉到隋唐，世家大族靠家學、婚姻和做官長期保有影響力，九品官人法時甚至「上品無寒門」。科舉初期錄取人數少，要到宋代以後，考試出身的士大夫才真正取代門第。
 ^ 年表：商周至隋唐（間距不代表實際年數）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 205"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">商周至隋唐 年表</text><line x1="18" y1="115" x2="374" y2="115" stroke="#17332b" stroke-width="2.5"/><polygon points="372,109 386,115 372,121" fill="#17332b"/><circle cx="50.0" cy="115" r="5" fill="#146c55"/><line x1="50.0" y1="109" x2="50.0" y2="95" stroke="#3b7ddd" stroke-width="1.5"/><text x="50.0" y="89" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">約前1600</text><text x="50.0" y="55" font-size="12" fill="#17332b" text-anchor="middle">商朝建立</text><text x="50.0" y="71" font-size="12" fill="#17332b" text-anchor="middle">甲骨文</text><circle cx="100.0" cy="115" r="5" fill="#146c55"/><line x1="100.0" y1="121" x2="100.0" y2="135" stroke="#3b7ddd" stroke-width="1.5"/><text x="100.0" y="151" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">約前1046</text><text x="100.0" y="168" font-size="12" fill="#17332b" text-anchor="middle">周朝建立</text><text x="100.0" y="184" font-size="12" fill="#17332b" text-anchor="middle">封建、宗法</text><circle cx="150.0" cy="115" r="5" fill="#146c55"/><line x1="150.0" y1="109" x2="150.0" y2="95" stroke="#3b7ddd" stroke-width="1.5"/><text x="150.0" y="89" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">前221</text><text x="150.0" y="55" font-size="12" fill="#17332b" text-anchor="middle">秦統一六國</text><text x="150.0" y="71" font-size="12" fill="#17332b" text-anchor="middle">行郡縣制</text><circle cx="200.0" cy="115" r="5" fill="#146c55"/><line x1="200.0" y1="121" x2="200.0" y2="135" stroke="#3b7ddd" stroke-width="1.5"/><text x="200.0" y="151" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">前202</text><text x="200.0" y="168" font-size="12" fill="#17332b" text-anchor="middle">漢朝建立</text><text x="200.0" y="184" font-size="12" fill="#17332b" text-anchor="middle">後獨尊儒術</text><circle cx="250.0" cy="115" r="5" fill="#146c55"/><line x1="250.0" y1="109" x2="250.0" y2="95" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.0" y="89" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">220</text><text x="250.0" y="55" font-size="12" fill="#17332b" text-anchor="middle">曹魏實施</text><text x="250.0" y="71" font-size="12" fill="#17332b" text-anchor="middle">九品官人法</text><circle cx="300.0" cy="115" r="5" fill="#146c55"/><line x1="300.0" y1="121" x2="300.0" y2="135" stroke="#3b7ddd" stroke-width="1.5"/><text x="300.0" y="151" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">589</text><text x="300.0" y="168" font-size="12" fill="#17332b" text-anchor="middle">隋統一南北</text><text x="300.0" y="184" font-size="12" fill="#17332b" text-anchor="middle">隋代創科舉</text><circle cx="350.0" cy="115" r="5" fill="#146c55"/><line x1="350.0" y1="109" x2="350.0" y2="95" stroke="#3b7ddd" stroke-width="1.5"/><text x="350.0" y="89" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">618</text><text x="350.0" y="55" font-size="12" fill="#17332b" text-anchor="middle">唐朝建立</text><text x="350.0" y="71" font-size="12" fill="#17332b" text-anchor="middle">三省六部</text><text x="384" y="133" font-size="11" fill="#17332b" text-anchor="end">時間</text></svg>
-^ 唐代中央的三省六部｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230"><defs><marker id="h8-arr-u57" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="160" y="8" width="80" height="30" rx="6" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b"/><text x="200" y="28" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">皇帝</text><rect x="20" y="70" width="110" height="46" rx="6" fill="#146c55" fill-opacity="0.1" stroke="#146c55" stroke-width="1.5"/><text x="75" y="90" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">中書省</text><text x="75" y="108" font-size="12" fill="#17332b" text-anchor="middle">起草詔令</text><rect x="145" y="70" width="110" height="46" rx="6" fill="#146c55" fill-opacity="0.1" stroke="#146c55" stroke-width="1.5"/><text x="200" y="90" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">門下省</text><text x="200" y="108" font-size="12" fill="#17332b" text-anchor="middle">審核封駁</text><rect x="270" y="70" width="110" height="46" rx="6" fill="#146c55" fill-opacity="0.1" stroke="#146c55" stroke-width="1.5"/><text x="325" y="90" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">尚書省</text><text x="325" y="108" font-size="12" fill="#17332b" text-anchor="middle">執行政令</text><line x1="180" y1="38" x2="85" y2="68" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><line x1="130" y1="93" x2="143" y2="93" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><line x1="255" y1="93" x2="268" y2="93" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><line x1="325" y1="116" x2="325" y2="138" stroke="#17332b" stroke-width="1.5"/><line x1="45" y1="138" x2="355" y2="138" stroke="#17332b" stroke-width="1.5"/><line x1="45" y1="138" x2="45" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="19" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="45" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">吏部</text><text x="45" y="187" font-size="12" fill="#17332b" text-anchor="middle">官員</text><line x1="107" y1="138" x2="107" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="81" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="107" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">戶部</text><text x="107" y="187" font-size="12" fill="#17332b" text-anchor="middle">財政</text><line x1="169" y1="138" x2="169" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="143" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="169" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">禮部</text><text x="169" y="187" font-size="12" fill="#17332b" text-anchor="middle">教育</text><line x1="231" y1="138" x2="231" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="205" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="231" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">兵部</text><text x="231" y="187" font-size="12" fill="#17332b" text-anchor="middle">軍事</text><line x1="293" y1="138" x2="293" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="267" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="293" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">刑部</text><text x="293" y="187" font-size="12" fill="#17332b" text-anchor="middle">司法</text><line x1="355" y1="138" x2="355" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="329" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="355" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">工部</text><text x="355" y="187" font-size="12" fill="#17332b" text-anchor="middle">工程</text><text x="200" y="220" font-size="12" fill="#17332b" text-anchor="middle">決策（中書）→ 審議（門下）→ 執行（尚書與六部），分工又互相牽制</text></svg>
+^ 唐代中央的三省六部｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230"><defs><marker id="h8-arr-u57" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="160" y="8" width="80" height="30" rx="6" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b"/><text x="200" y="28" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">皇帝</text><rect x="20" y="70" width="110" height="46" rx="6" fill="#146c55" fill-opacity="0.1" stroke="#146c55" stroke-width="1.5"/><text x="75" y="90" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">中書省</text><text x="75" y="108" font-size="12" fill="#17332b" text-anchor="middle">起草詔令</text><rect x="145" y="70" width="110" height="46" rx="6" fill="#146c55" fill-opacity="0.1" stroke="#146c55" stroke-width="1.5"/><text x="200" y="90" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">門下省</text><text x="200" y="108" font-size="12" fill="#17332b" text-anchor="middle">審核封駁</text><rect x="270" y="70" width="110" height="46" rx="6" fill="#146c55" fill-opacity="0.1" stroke="#146c55" stroke-width="1.5"/><text x="325" y="90" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">尚書省</text><text x="325" y="108" font-size="12" fill="#17332b" text-anchor="middle">執行政令</text><line x1="180" y1="38" x2="85" y2="68" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><line x1="130" y1="93" x2="143" y2="93" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><line x1="255" y1="93" x2="268" y2="93" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><line x1="325" y1="116" x2="325" y2="138" stroke="#17332b" stroke-width="1.5"/><line x1="45" y1="138" x2="355" y2="138" stroke="#17332b" stroke-width="1.5"/><line x1="45" y1="138" x2="45" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="19" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="45" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">吏部</text><text x="45" y="187" font-size="12" fill="#17332b" text-anchor="middle">官員</text><line x1="107" y1="138" x2="107" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="81" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="107" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">戶部</text><text x="107" y="187" font-size="12" fill="#17332b" text-anchor="middle">財政</text><line x1="169" y1="138" x2="169" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="143" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="169" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">禮部</text><text x="169" y="187" font-size="12" fill="#17332b" text-anchor="middle">教育</text><line x1="231" y1="138" x2="231" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="205" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="231" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">兵部</text><text x="231" y="187" font-size="12" fill="#17332b" text-anchor="middle">軍事</text><line x1="293" y1="138" x2="293" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="267" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="293" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">刑部</text><text x="293" y="187" font-size="12" fill="#17332b" text-anchor="middle">司法</text><line x1="355" y1="138" x2="355" y2="150" stroke="#17332b" stroke-width="1.5" marker-end="url(#h8-arr-u57)"/><rect x="329" y="152" width="52" height="44" rx="5" fill="#3b7ddd" fill-opacity="0.1" stroke="#3b7ddd"/><text x="355" y="170" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">工部</text><text x="355" y="187" font-size="12" fill="#17332b" text-anchor="middle">工程</text><text x="200" y="220" font-size="12" fill="#17332b" text-anchor="middle">中書決策 → 門下審議 → 尚書執行，分工又互相牽制</text></svg>
 ! 【因果】為什麼九品官人法到後來被批評「上品無寒門，下品無勢族」？
 + 九品官人法由中正官依才德把人評為九等，作為任官的依據。
 + 擔任中正官的，多半是世家大族出身的人。
@@ -770,11 +770,11 @@ LESSONS.push(`
 * 文物能反映當時生活中常見的人事物。
 ? 北魏推行漢化的皇帝？ => 孝文帝 || 道武帝 || 漢武帝 || 隋煬帝
 ~ 北魏孝文帝遷都洛陽，推行說漢語、穿漢服、改漢姓等漢化政策。漢武帝是漢朝皇帝；隋煬帝是隋朝皇帝，都不是北魏。
-? 日本派到唐朝學習的使節團？ => 遣唐使 || 遣隋商團以外的朝貢僧兵 || 鄭和船隊 || 傳教士團
-~ 日本派遣唐使到唐朝學習，帶回律令制度、文字和佛教。鄭和船隊是明朝出海的船隊；傳教士團是明清時來華的西方傳教士。
+? 日本派到唐朝學習的使節團？ => 遣唐使 || 遣隋使 || 鄭和船隊 || 傳教士團
+~ 日本派遣唐使到唐朝學習，帶回律令制度、文字和佛教。遣隋使是更早派到隋朝的使節，不是唐朝；鄭和船隊是明朝出海的船隊；傳教士團是明清時來華的西方傳教士。
 ? 佛教最早發源於哪裡？ => 古印度 || 中國 || 波斯 || 日本
 ~ 佛教由釋迦牟尼在古印度創立，經中亞傳入中國。容易誤選中國，因為佛教在中國很興盛，但它其實是外來宗教。
-? 漢代通往西域的貿易路線稱為？ => 絲路 || 茶馬水道 || 大運河 || 香料航線以外的北極航道
+? 漢代通往西域的貿易路線稱為？ => 絲路 || 茶馬水道 || 大運河 || 北極航道
 ~ 張騫出使西域後，漢朝和中亞、西亞的貿易路線開通，因運送絲綢聞名，稱為絲路。大運河是隋朝開鑿的南北水道，不是對外商路。
 ? 唐太宗被西北各族尊稱為？ => 天可汗 || 單于 || 沙皇 || 哈里發
 ~ 唐太宗擊敗東突厥後，西北各族尊他為「天可汗」。單于是匈奴首領的稱號；沙皇是俄國君主；哈里發是伊斯蘭世界的領袖。
@@ -820,12 +820,12 @@ LESSONS.push(`
 + 商人使用票券。
 + 政府發行紙幣「交子」。
 * 制度常是為解決實際不便而生。
-? 北宋時出現的紙幣名稱？ => 交子 || 會票 || 寶鈔以外的銀元 || 飛錢本票
+? 北宋時出現的紙幣名稱？ => 交子 || 會票 || 銀元 || 飛錢
 ~ 北宋初四川商人發行交子，後來由政府專設機構發行，是最早的紙幣之一。飛錢是唐代商人的匯款憑證，不能當錢流通；銀元是很晚才普遍使用的貨幣。
 ? 建立蒙古帝國的領袖？ => 成吉思汗 || 努爾哈赤 || 阿骨打 || 耶律阿保機
 ~ 鐵木真在1206年統一蒙古各部，被尊為成吉思汗。努爾哈赤是建立後金的女真領袖；阿骨打建立金；耶律阿保機建立遼。
 ? 【年表】遼、金、元哪個最晚統一中國？ => 元 || 遼 || 金 || 西夏
-~ 遼、金都只統治北方，和宋並立，並沒有統一中國；元朝先滅金（1234年），再滅南宋（1279年），才統一全中國。西夏也只是西北的政權。
+~ 遼、金都只統治北方，和宋並立，並沒有統一中國；蒙古先滅金（1234年），忽必烈定國號為元後，再滅南宋（1279年），才統一全中國。西夏也只是西北的政權。
 ? 北宋的主要政策特色是？ => 重文輕武 || 藩鎮掌兵 || 全面海禁 || 廢除科舉
 ~ 宋太祖記取唐末藩鎮割據的教訓，收回武將兵權、以文官治國，形成重文輕武。「藩鎮掌兵」正是宋朝想避免的唐末情況。
 ? 南宋偏安，都城在？ => 臨安（杭州） || 長安 || 洛陽 || 燕京
@@ -887,8 +887,8 @@ LESSONS.push(`
 ~ 天朝體制下，外國派使節帶貢品來朝，皇帝回賜並冊封，稱為朝貢。平等簽約是近代西方國際關係的做法，清廷當時並不接受。
 ? 清前期對外貿易限定主要在哪個港口？ => 廣州 || 天津 || 大連 || 青島
 ~ 1757年乾隆下令西洋商船只能到廣州貿易，稱一口通商。天津、大連、青島都是後來列強要求開放或租借的港口。
-? 明末來華傳播西學的傳教士是？ => 利瑪竇 || 馬可波羅 || 馬偕 || 郎世寧以外的玄奘
-~ 利瑪竇是明末來華的義大利傳教士，帶來世界地圖和天文曆算。馬可波羅是元朝來華的威尼斯人；馬偕是清末到臺灣傳教的醫生。
+? 明末來華傳播西學的傳教士是？ => 利瑪竇 || 馬可波羅 || 馬偕 || 玄奘
+~ 利瑪竇是明末來華的義大利傳教士，帶來世界地圖和天文曆算。馬可波羅是元朝來華的威尼斯人；馬偕是清末到臺灣傳教的醫生；玄奘是唐代到天竺取經的僧人。
 ? 清代前期在廣州負責與外國商人貿易的特許商人組織是？ => 十三行（公行） || 郊 || 東印度公司 || 軍機處
 ~ 一口通商時期，外商只能透過廣州十三行（公行）交易。郊是清代臺灣的商業公會；東印度公司是英國的貿易公司；軍機處是中央機構。
 ? 明成祖派鄭和下西洋的主要目的之一是？ => 宣揚國威、招徠各國朝貢 || 尋找美洲新大陸 || 開採非洲金礦 || 傳播基督教
@@ -987,8 +987,8 @@ LESSONS.push(`
 ~ 上海是鴉片戰爭後開放的通商口岸，又有租界，中外交流頻繁，新事物最早出現。上海位在沿海平原，不是內陸高原，也沒有禁止外人進入。
 ? 晚清傳播西方知識的媒體？ => 報紙和雜誌 || 甲骨和竹簡 || 電視和網路 || 烽火
 ~ 晚清的報紙、雜誌在通商口岸大量出現，向大眾傳播新知。甲骨、竹簡是古代的書寫材料；電視、網路是二十世紀以後才有的。
-? 培養翻譯人才的晚清新式學堂是？ => 同文館 || 國子監 || 書院唯一 || 太學
-~ 1862年清廷設京師同文館，培養外語翻譯人才。國子監、太學是傳統教授儒家經典的最高學府，不教外語。
+? 培養翻譯人才的晚清新式學堂是？ => 同文館 || 國子監 || 書院 || 太學
+~ 1862年清廷設京師同文館，培養外語翻譯人才。國子監、太學是傳統教授儒家經典的最高學府，書院也以講授經學為主，都不教外語。
 ? 鐵路、電報等傳入後，最明顯的影響？ => 交通與訊息傳遞加快 || 生活完全不變 || 人口消失 || 停止貿易
 ~ 鐵路縮短旅行時間，電報讓消息很快傳到遠方，交通與通訊都變快了。「生活完全不變」不符史實，新事物確實改變了口岸生活。
 ? 晚清提倡女性放棄的舊俗是？ => 纏足 || 讀書 || 走路 || 用筷子
@@ -1095,8 +1095,8 @@ LESSONS.push(`
 ~ 胡適1917年發表〈文學改良芻議〉，提倡白話文學。曾國藩、李鴻章是自強運動的人物；康有為是戊戌變法的人物。
 ? 五四運動發生在哪一年？ => 1919 年 || 1911 年 || 1925 年 || 1937 年
 ~ 1919年5月4日北京學生上街抗議，稱為五四運動。1911年是武昌起義；1925年孫中山過世；1937年是中日全面開戰。
-? 新文化運動的重要刊物是？ => 《新青年》 || 《資治通鑑》 || 《時務報》唯一 || 《民報》以外的邸報
-~ 1915年陳獨秀創辦《青年雜誌》，後改名《新青年》，是新文化運動的主要刊物。《資治通鑑》是宋代司馬光編的史書；《時務報》是晚清維新派的報紙。
+? 新文化運動的重要刊物是？ => 《新青年》 || 《資治通鑑》 || 《時務報》 || 《民報》
+~ 1915年陳獨秀創辦《青年雜誌》，後改名《新青年》，是新文化運動的主要刊物。《資治通鑑》是宋代司馬光編的史書；《時務報》是晚清維新派的報紙；《民報》是清末同盟會宣傳革命的刊物。
 ? 以〈狂人日記〉批判舊禮教的作家是？ => 魯迅 || 朱自清 || 徐志摩 || 梁啟超
 ~ 魯迅在1918年發表白話小說〈狂人日記〉，批判舊禮教「吃人」。梁啟超是晚清的維新人物；朱自清、徐志摩以散文、新詩聞名。
 ? 中國共產黨在哪一年成立？ => 1921 年 || 1912 年 || 1937 年 || 1949 年
@@ -1202,7 +1202,7 @@ LESSONS.push(`
 ~ 1937年底日軍攻陷南京，屠殺大量軍民，稱為南京大屠殺。揚州十日是清軍南下時的屠城；霧社事件是日治時期臺灣原住民的抗日事件。
 ? 抗戰勝利是哪一年？ => 1945 年 || 1941 年 || 1949 年 || 1937 年
 ~ 1945年8月日本宣布投降，抗戰勝利。1941年是珍珠港事變；1937年是全面開戰；1949年是政府遷臺。
-? 1941 年日本偷襲哪裡後，中國戰場併入世界大戰？ => 珍珠港 || 中途島 || 新加坡唯一 || 仁川
+? 1941 年日本偷襲哪裡後，中國戰場併入世界大戰？ => 珍珠港 || 中途島 || 新加坡 || 仁川
 ~ 1941年12月日本偷襲美國珍珠港，美國參戰，中國戰場併入第二次世界大戰。中途島是1942年美日海戰的地點；仁川是韓戰時的登陸地點。
 ? 國共內戰的結果是？ => 中共取得大陸、國民政府遷臺 || 國民政府統一大陸 || 聯合政府長期維持 || 各省獨立
 ~ 國共內戰的結果是中共取得中國大陸，1949年國民政府遷到臺灣。國民政府並沒有統一大陸，也沒有長期維持聯合政府。
@@ -1305,8 +1305,8 @@ LESSONS.push(`
 ~ 亞洲四小龍是臺灣、南韓、香港、新加坡，以出口導向快速發展。日本、中國不在其中；泰國、越南、馬來西亞、印尼也不是四小龍。
 ? 1950 年爆發、美蘇陣營對抗的戰爭是？ => 韓戰 || 甲午戰爭 || 鴉片戰爭 || 波灣戰爭
 ~ 1950年北韓南侵爆發韓戰，美國與中共分別支援南北雙方。甲午戰爭、鴉片戰爭是十九世紀的戰爭；波灣戰爭發生在1990年代。
-? 1960 至 70 年代美國大規模介入的戰爭是？ => 越戰 || 韓戰後的日俄戰爭 || 兩伊戰爭 || 抗戰
-~ 1960至70年代美國大規模介入越戰，最後北越統一越南。兩伊戰爭是伊朗和伊拉克之間的戰爭；抗戰是中國對日本的戰爭。
+? 1960 至 70 年代美國大規模介入的戰爭是？ => 越戰 || 日俄戰爭 || 兩伊戰爭 || 抗戰
+~ 1960至70年代美國大規模介入越戰，最後北越統一越南。日俄戰爭是1904至1905年日本和俄國的戰爭；兩伊戰爭是伊朗和伊拉克之間的戰爭；抗戰是中國對日本的戰爭。
 ? 二次大戰後東南亞多國的重要變化是？ => 脫離殖民獨立 || 全部併入日本 || 回到清朝朝貢 || 成為單一國家
 ~ 二戰後東南亞各國民族主義興起，紛紛脫離殖民統治而獨立。並沒有併入日本，也沒有回到朝貢體制或合成單一國家。
 ? 戰後日本經濟快速復興，重要助力之一是？ => 韓戰帶來的軍需訂單 || 占領東北 || 白銀賠款 || 鎖國
@@ -1997,7 +1997,7 @@ LESSONS.push(`
 > 行政法是規範政府（行政機關）和人民之間公權力關係的法律，屬於「公法」。生活中到處都有行政法：申請身分證、考駕照、繳稅、交通罰單、食品衛生檢查、建築執照。它的核心精神是「依法行政」：政府要限制人民權利或要求人民盡義務，都要有法律依據。
 > 「行政處分」是行政機關針對具體事件、單方面作成、對人民產生法律效果的決定，例如開罰鍰、吊扣駕照、核准或駁回補助申請。行政機關行使權力還要遵守「比例原則」：手段要能達成目的、選擇對人民侵害最小的方式，而且造成的損害不能和要達成的利益不成比例。
 > 人民認為行政處分違法或不當，可以依「行政救濟」處理：原則上先提起「訴願」（從行政處分送達的隔天起 30 天內），由原處分機關的上級機關審查；對訴願決定還是不服，再向行政法院提起「行政訴訟」。行政法院和處理民事、刑事的普通法院是分開的。
-> 「國家賠償」是另一種救濟：公務員執行職務時違法侵害人民的自由或權利，或公有公共設施（如道路、路燈、公園設施）的設置或管理有欠缺，造成人民的生命、身體或財產受損，國家要負賠償責任。例如騎車摔進一直沒有修補的路面坑洞而受傷。
+> 「國家賠償」是另一種救濟：公務員執行職務時違法侵害人民的自由或權利，或公共設施（如道路、路燈、公園設施）的設置或管理有欠缺，造成人民的生命、身體、人身自由或財產受損，國家要負賠償責任。例如騎車摔進一直沒有修補的路面坑洞而受傷。
 > 要分清三種救濟：對行政處分不服，用訴願、行政訴訟；私人之間的民事糾紛，用和解、調解、民事訴訟；被公務員違法侵害或公共設施害到受損，請求國家賠償。另外有些事件有特別規定，例如交通違規裁決是直接向法院起訴，所以收到通知時要先看清楚上面寫的救濟方法和期限。
 ^ 行政救濟與國家賠償｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="k8-arr5-u63" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#146c55"/></marker></defs><g fill="none" stroke="#17332b" stroke-width="1.5"><rect x="5" y="30" width="95" height="56" rx="6"/><rect x="135" y="30" width="110" height="56" rx="6" stroke="#3b7ddd"/><rect x="280" y="30" width="115" height="56" rx="6" stroke="#3b7ddd"/><rect x="5" y="125" width="170" height="56" rx="6"/><rect x="235" y="125" width="130" height="56" rx="6" stroke="#c0392b"/></g><g stroke="#146c55" stroke-width="2"><line x1="100" y1="58" x2="133" y2="58" marker-end="url(#k8-arr5-u63)"/><line x1="245" y1="58" x2="278" y2="58" marker-end="url(#k8-arr5-u63)"/><line x1="175" y1="153" x2="233" y2="153" marker-end="url(#k8-arr5-u63)"/></g><g font-size="14" text-anchor="middle" font-weight="bold"><text x="52" y="54" fill="#17332b">行政處分</text><text x="190" y="54" fill="#3b7ddd">訴願</text><text x="337" y="54" fill="#3b7ddd">行政訴訟</text><text x="300" y="150" fill="#c0392b">國家賠償</text></g><g font-size="11" text-anchor="middle" fill="#17332b"><text x="52" y="74">罰鍰、吊扣駕照</text><text x="190" y="74">向上級機關提起</text><text x="337" y="74">向行政法院起訴</text><text x="90" y="149">公務員違法侵害權利</text><text x="90" y="167">公共設施管理有欠缺</text><text x="300" y="169">依國家賠償法請求</text><text x="262" y="22" fill="#3b7ddd">不服決定</text><text x="117" y="22" fill="#3b7ddd">不服</text></g></svg>
 ! 生活案例：阿德的小吃店被衛生局認定違反食品衛生規定，收到罰鍰處分書。阿德認為衛生局弄錯了，他該怎麼做？
@@ -2007,7 +2007,7 @@ LESSONS.push(`
 + 訴願被駁回，還可以向行政法院提起行政訴訟。
 * 行政救濟要先看處分書上的救濟說明，並注意期限。
 ! 會考題型：下列事件各該用哪一種救濟管道？甲、晚上騎車摔進市區道路一個多日未修補的大坑洞而骨折；乙、被環保局以亂丟菸蒂開罰鍰，但其實是別人丟的；丙、借給朋友 2 萬元，對方遲遲不還。
-+ 甲：公有公共設施（道路）管理有欠缺造成損害，可以請求國家賠償。
++ 甲：公共設施（道路）管理有欠缺造成損害，可以請求國家賠償。
 + 乙：環保局的罰鍰是行政處分，不服可以提起訴願，之後還可提起行政訴訟。
 + 丙：私人之間的借貸糾紛屬民事，可以和解、調解或提起民事訴訟。
 + 甲、乙的對方都是政府，丙的對方是私人，所以管道不同。
@@ -2021,7 +2021,7 @@ LESSONS.push(`
 - 適用 12 歲以上未滿 18 歲。
 - 網路上的兒少也受保護。
 ! 15 歲打工被要求深夜上工，可以嗎？
-+ 未滿 16 歲屬童工。
++ 15 歲以上未滿 16 歲屬童工。
 + 勞基法禁止童工夜間工作。
 + 雇主違法。
 + 可向勞工主管機關申訴。
@@ -2031,7 +2031,7 @@ LESSONS.push(`
 ? 兒少保護通報專線？ => 113 || 165 || 119 || 1922
 ~ 113 是保護專線，發現兒少被虐待、疏忽可以撥打。165 是反詐騙諮詢專線，119 是消防救護，1922 是防疫專線。
 ? 菸酒能否賣給未滿 18 歲？ => 不能 || 可以，只要付現 || 可以，只要有同學陪 || 可以，晚上限定
-~ 法律明文禁止販賣菸酒給未滿 18 歲的人，兒少本身也不得吸菸飲酒。付現、有人陪、限定時段都不能讓違法變成合法。
+~ 法律明文禁止販賣菸酒給未滿 18 歲的人（菸品依菸害防制法更是不得供應未滿 20 歲的人），兒少本身也不得吸菸飲酒。付現、有人陪、限定時段都不能讓違法變成合法。
 ? 少年事件處理法適用的年齡是？ => 12 歲以上未滿 18 歲 || 未滿 7 歲 || 18 歲以上未滿 23 歲 || 任何年齡
 ~ 少年事件處理法適用 12 歲以上未滿 18 歲的少年。未滿 7 歲、18 歲以上都不在範圍內，也不是任何年齡都適用。
 ? 少年事件由哪個法院處理？ => 少年及家事法院（或少年法庭） || 行政法院 || 智慧財產法院 || 憲法法庭
