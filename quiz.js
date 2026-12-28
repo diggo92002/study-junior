@@ -66,6 +66,12 @@ const Quiz = (() => {
     return q;
   }
 
+  // 掌握度：一個單元做完全部選擇題、答對八成以上，記為「已學會」（只存這台裝置）
+  const MKEY = 'study-mastery';
+  let mastery = {};
+  try { mastery = JSON.parse(localStorage.getItem(MKEY)) || {}; } catch {}
+  const mastered = key => mastery[key] >= 0.8;
+
   // 一個單元的題目＋得分＋重做
   function unit(box, key, questions, reasons){
     const wrap = el('div');
@@ -73,15 +79,21 @@ const Quiz = (() => {
       wrap.textContent = '';
       let done = 0, right = 0;
       const total = questions.filter(([, a]) => a.includes(' || ')).length;
-      const score = el('div', 'score');
-      const paint = () => score.textContent = `得分：答對 ${right}／已答 ${done}（共 ${total} 題選擇題）`;
+      const score = el('div', 'score'), badge = el('div', 'score');
+      const paint = () => {
+        score.textContent = `得分：答對 ${right}／已答 ${done}（共 ${total} 題選擇題）`;
+        if (done < total) return;
+        const r = right / total;
+        if (r > (mastery[key] || 0)){ mastery[key] = r; try { localStorage.setItem(MKEY, JSON.stringify(mastery)); } catch {} }
+        badge.textContent = r >= 0.8 ? `🏅 答對 ${Math.round(r * 100)}%，這個單元算學會了！` : `答對 ${Math.round(r * 100)}%，還沒到八成。先看上面的講解和例題，再按「重做本單元」。`;
+      };
       questions.forEach(([q, answer], i) => {
         const [a, ...others] = answer.split(' || ');
         wrap.append(item({id: `${key}|${q}`, q, a, others, why: reasons?.[i]}, ok => { done++; right += ok; paint(); }));
       });
       if (!total) return;
       const again = el('button', 'tool', '重做本單元'); again.type = 'button'; again.onclick = draw;
-      paint(); wrap.append(score, again);
+      paint(); wrap.append(score, badge, again);
     };
     draw(); box.append(wrap);
   }
@@ -122,5 +134,5 @@ const Quiz = (() => {
     document.getElementById('subjects').after(button);
     refresh();
   }
-  return {unit, item, mount, refresh, shuffle};
+  return {unit, item, mount, refresh, shuffle, mastered};
 })();
