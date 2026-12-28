@@ -1312,7 +1312,7 @@ LESSONS.push(`
 ~ 形狀大小相同。
 ? △ABC ≅ △DEF，∠A = 50 度，∠D？ => 50 度 || 130 度 || 40 度 || 無法得知
 ~ 對應頂點。
-? △ABC 與 △DEF 中，AB = DE、∠B = ∠E、∠C = ∠F，可用哪個性質判定全等？ => AAS || ASA || SAS || SSS
+? △ABC 與 △DEF 中，AB = DE、∠B = ∠E、∠C = ∠F，可用哪個性質判定全等？ => AAS || RHS || SAS || SSS
 ~ 兩角相等加上一組「非夾邊」的對應邊相等，是 AAS。
 ? △ABC ≅ △PQR，AB = 5、BC = 7、CA = 6，QR = ？ => 7 || 5 || 6 || 18
 ~ 依對應頂點順序，BC 對應 QR，所以 QR = 7。

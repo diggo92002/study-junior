@@ -1024,10 +1024,10 @@ $ After that talk, my classmate Peggy decided to become an engineer, and my frie
 $ Last month, a new student, Aiko, came to our class from Japan. She speaks English well, but she doesn't know much Chinese yet. On her first day, she asked me, "Can you tell me where the library is?" I showed her the way.
 $ Aiko often has questions about Chinese. Yesterday, she pointed at a sign with four Chinese characters on it and asked, "Do you know what these words mean?" I explained that they mean "Be careful. The floor is wet." She laughed and wrote them down in her notebook.
 $ Aiko also wants to know how to order food at a night market. I don't know if I can explain everything in English, but I want to try. This weekend, I'm going to show her what to say and how to pay.
-$ I have learned a lot from Aiko, too. She taught me how to fold paper cranes, and she told me what Japanese students usually eat for lunch. Now I'm not sure who is the student and who is the teacher!
+$ I have learned a lot from Aiko, too. She taught me how to fold paper cranes, and she told me what Japanese students usually eat for lunch. Now I'm not sure who the student is and who the teacher is!
 ? 閱讀：Aiko 第一天問作者什麼問題？ => 圖書館在哪裡 || 標示上的字是什麼意思 || 怎麼在夜市點餐 || 怎麼摺紙鶴
 ~ Aiko 第一天問 Can you tell me where the library is?
-? 閱讀：最後一句 Now I'm not sure who is the student and who is the teacher! 的意思最接近哪一個？ => 兩人互相學習，彼此都是老師也是學生 || 作者忘了誰是新同學 || Aiko 其實是作者學校的老師 || 作者不想再教 Aiko 中文
+? 閱讀：最後一句 Now I'm not sure who the student is and who the teacher is! 的意思最接近哪一個？ => 兩人互相學習，彼此都是老師也是學生 || 作者忘了誰是新同學 || Aiko 其實是作者學校的老師 || 作者不想再教 Aiko 中文
 ~ 作者教 Aiko 中文，Aiko 也教作者摺紙鶴，兩人互相學習。
 ## The Amazing Candy That Cleans Your Teeth | 康軒九上 L5｜翰林（114學年度）九上第5單元（文法相近）
 - 關係子句修飾前面的名詞。
