@@ -51,6 +51,9 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 .test>button{width:100%}
 .test>p{margin:6px 0}
 .jump{display:block;width:100%;text-align:left;margin-top:8px;background:#fff;color:#146c55;border:1px solid #146c55}
+.fig{margin:10px 0 0;background:#fff;border:1px solid #d5e6df;border-radius:8px;padding:8px;text-align:center}
+.fig svg{max-width:100%;height:auto;max-height:260px}
+.fig figcaption{font-size:14px;color:#5f7f74;margin-top:4px}
 .q{background:#f3f8f6;border-radius:10px;padding:8px 10px;margin-top:8px}
 .q details summary{font-weight:400}
 </style>
@@ -153,7 +156,7 @@ const BOOK = {};
     else if (line.startsWith('## ')){
       const [unit, ver] = t.length ? line.slice(3).split(' | ') : [];
       list.push({unit, ver});
-      n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[], text:[], words:[], reading:[]};
+      n = NOTES[`${list.path}/${unit}`] = {points:[], details:[], questions:[], examples:[], reasons:[], text:[], words:[], reading:[], figs:[]};
     }
     else if (line.startsWith('& ')) n.warn = t;
     else if (line.startsWith('- ')) n.points.push(t);
@@ -165,6 +168,8 @@ const BOOK = {};
     else if (line.startsWith('% ')) n.text.push(t.split('｜'));
     else if (line.startsWith(': ')) n.words.push(t.split('｜'));
     else if (line.startsWith('$ ')) n.reading.push(t);
+    else if (line.startsWith('> ')) n.details.push(t);
+    else if (line.startsWith('^ ')) n.figs.push(t.split('｜'));
   }
 }
 const bookOf = (grade, subject) => BOOK[`${grade}/${subject.split(' ')[1]}`];
@@ -202,6 +207,16 @@ function addNote(li, key){
   if (n.details.length){
     box.append(el('h4', '詳細講解'));
     for (const d of n.details) box.append(marked('p', d));
+  }
+  // 圖解：「^ 圖說｜<svg …>」，只接受單純的 SVG 圖形
+  for (const [cap, svg] of n.figs || []){
+    const doc = new DOMParser().parseFromString(svg || '', 'image/svg+xml'), root = doc.documentElement;
+    if (root.nodeName !== 'svg' || doc.querySelector('parsererror, script, foreignObject')) continue;
+    for (const x of root.querySelectorAll('*')) for (const at of [...x.attributes]) if (/^on|href/i.test(at.name)) x.removeAttribute(at.name);
+    const fig = el('figure'); fig.className = 'fig';
+    root.removeAttribute('width'); root.removeAttribute('height');
+    fig.append(document.importNode(root, true), el('figcaption', '🖼️ ' + cap));
+    box.append(fig);
   }
   if (n.text?.length){
     const tx = el('div'); tx.className = 'tx';
