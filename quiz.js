@@ -134,5 +134,6 @@ const Quiz = (() => {
     document.getElementById('subjects').after(button);
     refresh();
   }
-  return {unit, item, mount, refresh, shuffle, mastered};
+  const due = () => mine().filter(([, d]) => isDue(d)).sort((x, y) => (y[1].n || 1) - (x[1].n || 1)).map(([id]) => id);
+  return {unit, item, mount, refresh, shuffle, mastered, due};
 })();

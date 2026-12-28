@@ -80,7 +80,10 @@ li > small{flex-basis:100%;color:#8a5a00}
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=1"></script>
-<script src="quiz.js?v=5"></script>
+<script src="quiz.js?v=6"></script>
+<script src="book.js?v=1"></script>
+<script src="mix.js?v=1"></script>
+<script src="tools.js?v=1"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-social-7.js?v=5"></script>
 <script src="lessons-social-8.js?v=5"></script>
@@ -273,7 +276,7 @@ function addNote(li, key){
   li.append(box);
 }
 function show(){
-  Quiz.refresh();
+  Quiz.refresh(); Tools.refresh();
   $('list').hidden = false; $('detail').hidden = true;
   current = null;
   $('subjects').textContent = '';
@@ -381,7 +384,10 @@ function openSubject(subject){
   const go = el('button', '🎯 先考再讀：做 10 題，找出要先讀的單元'); go.type = 'button';
   go.onclick = () => diagnose(subject, test);
   test.append(go);
-  $('units').append(test);
+  const name = subject.split(' ')[1], read = el('button', '📖 書頁模式'); read.type = 'button'; read.style.width = '100%';
+  read.onclick = () => Book.open(`國中/${stage}/${name}`, Object.entries(BY_GRADE[stage][subject]).flatMap(([grade, text]) =>
+    groupsOf(grade, subject, text).flatMap(([term, units]) => units.map(u => ({...u, term, key: `${grade}/${name}/${u.unit}`, parts: Tools.bookParts(`${grade}/${name}/${u.unit}`, addNote)})))));
+  $('units').append(read, test);
   for (const [grade, text] of Object.entries(BY_GRADE[stage][subject])){
     for (const [title, units] of groupsOf(grade, subject, text)){
     const h = document.createElement('h3'); h.textContent = title;
@@ -423,6 +429,12 @@ $('grade').onchange = () => {
 };
 $('back').onclick = show;
 Quiz.mount('國中');
+let allUnits;
+const ALL_UNITS = () => allUnits ||= Object.entries(BY_GRADE).flatMap(([g, subjects]) => Object.keys(subjects).flatMap(subject =>
+  Object.entries(bookOf(g, subject) || {}).flatMap(([term, list]) => list.map(u => ({unit: u.unit, key: `${list.path}/${u.unit}`, stage: g, subject, term})))));
+Tools.mount({prefix: '國中', units: ALL_UNITS, stage: () => stage, go: u => {
+  stage = u.stage; $('grade').value = stage; openSubject(u.subject); Tools.reveal(u.key);
+}});
 </script>
 <script src="cap.js?v=1"></script>
 <script>
