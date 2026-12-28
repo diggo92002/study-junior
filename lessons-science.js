@@ -53,6 +53,7 @@ LESSONS.push(`
 + 木塊體積＝70.0−52.0＝18.0 mL＝18.0 cm³。
 + 不能用 70.0−40.0＝30.0，那樣算到的是鐵塊加木塊的總體積。
 * 排水法量到的是「完全沉在水裡的東西」的總體積，扣掉已知的部分，才是要求的那一塊。
+< 七年級/數學/指數記法與科學記號
 ## 質量與密度的測量 | 康軒八上 1-2｜翰林（114學年度）八上1-3
 - 質量用天平測，單位公克、公斤。
 - 密度 = 質量 ÷ 體積。
@@ -105,6 +106,8 @@ LESSONS.push(`
 + 空心部分體積＝30−20＝10 cm³。
 + 也可以算鐵球的平均密度：158÷30≈5.3 g/cm³，小於 7.9，一樣知道是空心。
 * 同一種物質密度固定，用「質量÷密度」可以算出物質真正佔的體積，多出來的就是空的部分。
+< 八年級/理化/長度與體積的測量
+< 七年級/數學/比例式
 ## 認識物質 | 康軒八上 2-1｜翰林（114學年度）八上2-1
 - 物質分純物質和混合物。
 - 純物質：元素、化合物。
@@ -156,6 +159,7 @@ LESSONS.push(`
 + 用過濾分開：沙子留在濾紙上，食鹽水通過濾紙。
 + 把濾液加熱蒸發，水跑掉後留下食鹽。
 * 每一步都找「這兩種東西哪個性質不同」：磁性、溶不溶於水、會不會揮發，就能一一分離。
+< 八年級/理化/質量與密度的測量
 ## 水溶液 | 康軒八上 2-2｜翰林（114學年度）八上2-2
 - 溶液 = 溶質 + 溶劑。
 - 重量百分濃度 = 溶質 ÷ 溶液 × 100%。
@@ -193,7 +197,7 @@ LESSONS.push(`
 > 加水稀釋的關鍵是「溶質質量不變」：加的水只增加溶劑，溶質一點也沒變多。所以先算出溶質有幾克，再用新的濃度算出溶液要多重，相減就是要加的水。兩杯同種溶液混合時，新的溶質＝兩杯溶質相加，新的溶液＝兩杯溶液相加。
 > 溶解度是在一定溫度下，100 g 水最多能溶解的溶質克數。已經達到溶解度、不能再溶的叫飽和溶液，還能再溶的叫未飽和溶液。「飽和」不等於「很濃」：溶解度很小的物質，就算飽和，濃度也很低。
 > 溫度會改變溶解度：多數固體溫度越高溶解度越大，所以熱水能溶更多糖；把熱的飽和溶液冷卻，溶不下的溶質會析出成晶體。氣體剛好相反，溫度越高、壓力越小，溶解度越小，所以汽水打開會冒泡，放到變溫後更快沒氣。
-^ 溫度與溶解度：多數固體越熱溶得越多，氣體越熱溶得越少（示意圖）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" font-size="13" fill="none"><defs><marker id="p8a1u4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="50" y1="190" x2="335" y2="190" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u4)"/><line x1="50" y1="190" x2="50" y2="15" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u4)"/><text x="330" y="210" fill="#17332b" stroke="none" text-anchor="end">溫度</text><text x="58" y="28" fill="#17332b" stroke="none">溶解度</text><path d="M50 140 Q200 120 320 40" stroke="#3b7ddd" stroke-width="2.5"/><text x="300" y="40" fill="#3b7ddd" stroke="none" text-anchor="end">多數固體：越熱溶得越多</text><path d="M50 150 Q140 175 320 182" stroke="#c0392b" stroke-width="2.5"/><text x="318" y="168" fill="#c0392b" stroke="none" text-anchor="end">氣體：越熱溶得越少</text></svg>
+^ 溫度與溶解度：多數固體越熱溶得越多，氣體越熱溶得越少（示意圖）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" font-size="13" fill="none"><defs><marker id="p8a1u4-u1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="50" y1="190" x2="335" y2="190" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u4-u1)"/><line x1="50" y1="190" x2="50" y2="15" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u4-u1)"/><text x="330" y="210" fill="#17332b" stroke="none" text-anchor="end">溫度</text><text x="58" y="28" fill="#17332b" stroke="none">溶解度</text><path d="M50 140 Q200 120 320 40" stroke="#3b7ddd" stroke-width="2.5"/><text x="300" y="40" fill="#3b7ddd" stroke="none" text-anchor="end">多數固體：越熱溶得越多</text><path d="M50 150 Q140 175 320 182" stroke="#c0392b" stroke-width="2.5"/><text x="318" y="168" fill="#c0392b" stroke="none" text-anchor="end">氣體：越熱溶得越少</text></svg>
 ! 300 g、濃度 15% 的食鹽水中，食鹽和水各有多少克？
 + 食鹽質量＝溶液質量×濃度＝300×15%。
 + ＝300×0.15＝45 g。
@@ -206,6 +210,8 @@ LESSONS.push(`
 + 冷卻時水的量不變，20°C 時 100 g 水只能溶 30 g。
 + 溶不下的溶質會析出：80−30＝50 g。
 * 溶解度是「100 g 水最多溶多少」，溫度下降溶解度變小，多出來的溶質就結晶析出。
+< 八年級/理化/認識物質
+< 七年級/數學/分數的四則運算
 ## 空氣的組成 | 康軒八上 2-3
 - 氮約 78%、氧約 21%。
 - 氧氣助燃，用雙氧水加二氧化錳製備。
@@ -259,6 +265,7 @@ LESSONS.push(`
 + 要得到更多氧氣，要增加雙氧水的量。
 + 增加二氧化錳只會讓氧氣冒得更快，總量不會變多。
 * 分清楚「誰在反應、誰只是幫忙」：產量取決於反應物雙氧水，催化劑只影響快慢。
+< 八年級/理化/認識物質
 ## 波的傳播 | 康軒八上 3-1｜翰林（114學年度）八上3-1
 - 波傳遞能量，介質不隨波前進。
 - 橫波：振動與傳播方向垂直。
@@ -296,8 +303,8 @@ LESSONS.push(`
 > 描述波的量：振幅是波峰（或波谷）到平衡位置的距離，和波的能量有關；波長是一個完整波的長度，例如相鄰兩個波峰或相鄰兩個密部的距離；週期是振動一次所需的時間；頻率是每秒振動的次數，單位是赫茲（Hz）。週期和頻率互為倒數。
 > 波速＝頻率×波長（v＝fλ）。想像每秒有 f 個波通過，每個波長 λ 公尺，那麼每秒波就前進 f×λ 公尺。同一種介質中波速大致固定，所以頻率變大時，波長會變短。
 > 常見陷阱：波峰到波谷的高度差是兩倍振幅，不是振幅；相鄰波峰和波谷的水平距離只有半個波長。題目給這些距離時，要先換算成振幅和波長再代入公式。
-^ 橫波（繩波）：介質上下振動，波向右前進；相鄰兩波峰的距離是波長｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" font-size="13" fill="none"><defs><marker id="p8a1u6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="20" y1="100" x2="352" y2="100" stroke="#7a8b85" stroke-width="1" stroke-dasharray="4 3"/><text x="20" y="118" fill="#17332b" stroke="none" font-size="12">平衡位置</text><polyline points="20.0,100.0 22.0,96.1 24.0,92.2 26.0,88.3 28.0,84.5 30.0,80.9 32.0,77.3 34.0,73.9 36.0,70.6 38.0,67.5 40.0,64.6 42.0,62.0 44.0,59.5 46.0,57.4 48.0,55.4 50.0,53.8 52.0,52.4 54.0,51.4 56.0,50.6 58.0,50.2 60.0,50.0 62.0,50.2 64.0,50.6 66.0,51.4 68.0,52.4 70.0,53.8 72.0,55.4 74.0,57.4 76.0,59.5 78.0,62.0 80.0,64.6 82.0,67.5 84.0,70.6 86.0,73.9 88.0,77.3 90.0,80.9 92.0,84.5 94.0,88.3 96.0,92.2 98.0,96.1 100.0,100.0 102.0,103.9 104.0,107.8 106.0,111.7 108.0,115.5 110.0,119.1 112.0,122.7 114.0,126.1 116.0,129.4 118.0,132.5 120.0,135.4 122.0,138.0 124.0,140.5 126.0,142.6 128.0,144.6 130.0,146.2 132.0,147.6 134.0,148.6 136.0,149.4 138.0,149.8 140.0,150.0 142.0,149.8 144.0,149.4 146.0,148.6 148.0,147.6 150.0,146.2 152.0,144.6 154.0,142.6 156.0,140.5 158.0,138.0 160.0,135.4 162.0,132.5 164.0,129.4 166.0,126.1 168.0,122.7 170.0,119.1 172.0,115.5 174.0,111.7 176.0,107.8 178.0,103.9 180.0,100.0 182.0,96.1 184.0,92.2 186.0,88.3 188.0,84.5 190.0,80.9 192.0,77.3 194.0,73.9 196.0,70.6 198.0,67.5 200.0,64.6 202.0,62.0 204.0,59.5 206.0,57.4 208.0,55.4 210.0,53.8 212.0,52.4 214.0,51.4 216.0,50.6 218.0,50.2 220.0,50.0 222.0,50.2 224.0,50.6 226.0,51.4 228.0,52.4 230.0,53.8 232.0,55.4 234.0,57.4 236.0,59.5 238.0,62.0 240.0,64.6 242.0,67.5 244.0,70.6 246.0,73.9 248.0,77.3 250.0,80.9 252.0,84.5 254.0,88.3 256.0,92.2 258.0,96.1 260.0,100.0 262.0,103.9 264.0,107.8 266.0,111.7 268.0,115.5 270.0,119.1 272.0,122.7 274.0,126.1 276.0,129.4 278.0,132.5 280.0,135.4 282.0,138.0 284.0,140.5 286.0,142.6 288.0,144.6 290.0,146.2 292.0,147.6 294.0,148.6 296.0,149.4 298.0,149.8 300.0,150.0 302.0,149.8 304.0,149.4 306.0,148.6 308.0,147.6 310.0,146.2 312.0,144.6 314.0,142.6 316.0,140.5 318.0,138.0 320.0,135.4 322.0,132.5 324.0,129.4 326.0,126.1 328.0,122.7 330.0,119.1 332.0,115.5 334.0,111.7 336.0,107.8 338.0,103.9 340.0,100.0" stroke="#c0392b" stroke-width="2"/><line x1="60" y1="30" x2="220" y2="30" stroke="#146c55" stroke-width="1.5"/><line x1="60" y1="24" x2="60" y2="32" stroke="#146c55" stroke-width="1"/><line x1="220" y1="24" x2="220" y2="32" stroke="#146c55" stroke-width="1"/><text x="140" y="24" fill="#146c55" stroke="none" text-anchor="middle">波長 λ</text><text x="196" y="52" fill="#17332b" stroke="none" text-anchor="end">波峰</text><text x="140" y="172" fill="#17332b" stroke="none" text-anchor="middle">波谷</text><line x1="220" y1="50" x2="352" y2="50" stroke="#7a8b85" stroke-width="1" stroke-dasharray="2 3"/><line x1="352" y1="50" x2="352" y2="100" stroke="#3b7ddd" stroke-width="1.5"/><line x1="346" y1="50" x2="358" y2="50" stroke="#3b7ddd" stroke-width="1.5"/><line x1="346" y1="100" x2="358" y2="100" stroke="#3b7ddd" stroke-width="1.5"/><text x="360" y="80" fill="#3b7ddd" stroke="none">振幅</text><line x1="30" y1="195" x2="120" y2="195" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u6)"/><text x="128" y="199" fill="#17332b" stroke="none" font-size="12">波前進方向</text></svg>
-^ 縱波（彈簧的疏密波）：彈簧圈前後振動，和波前進方向平行｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150" font-size="13" fill="none"><defs><marker id="p8a1u6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="25" y1="30" x2="25" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="34.8541" y1="30" x2="34.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="44.5267" y1="30" x2="44.5267" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="53.8541" y1="30" x2="53.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="62.7063" y1="30" x2="62.7063" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="71" y1="30" x2="71" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="78.7063" y1="30" x2="78.7063" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="85.8541" y1="30" x2="85.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="92.5267" y1="30" x2="92.5267" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="98.8541" y1="30" x2="98.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="105" y1="30" x2="105" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="111.146" y1="30" x2="111.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="117.473" y1="30" x2="117.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="124.146" y1="30" x2="124.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="131.294" y1="30" x2="131.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="139" y1="30" x2="139" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="147.294" y1="30" x2="147.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="156.146" y1="30" x2="156.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="165.473" y1="30" x2="165.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="175.146" y1="30" x2="175.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="185" y1="30" x2="185" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="194.854" y1="30" x2="194.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="204.527" y1="30" x2="204.527" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="213.854" y1="30" x2="213.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="222.706" y1="30" x2="222.706" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="231" y1="30" x2="231" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="238.706" y1="30" x2="238.706" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="245.854" y1="30" x2="245.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="252.527" y1="30" x2="252.527" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="258.854" y1="30" x2="258.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="265" y1="30" x2="265" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="271.146" y1="30" x2="271.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="277.473" y1="30" x2="277.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="284.146" y1="30" x2="284.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="291.294" y1="30" x2="291.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="299" y1="30" x2="299" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="307.294" y1="30" x2="307.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="316.146" y1="30" x2="316.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="325.473" y1="30" x2="325.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="335.146" y1="30" x2="335.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="345" y1="30" x2="345" y2="80" stroke="#146c55" stroke-width="1.5"/><text x="105" y="98" fill="#c0392b" stroke="none" text-anchor="middle">密部</text><text x="265" y="98" fill="#c0392b" stroke="none" text-anchor="middle">密部</text><text x="25" y="98" fill="#3b7ddd" stroke="none" text-anchor="middle">疏部</text><text x="185" y="98" fill="#3b7ddd" stroke="none" text-anchor="middle">疏部</text><text x="345" y="98" fill="#3b7ddd" stroke="none" text-anchor="middle">疏部</text><line x1="105" y1="112" x2="265" y2="112" stroke="#17332b" stroke-width="1.5"/><line x1="105" y1="106" x2="105" y2="118" stroke="#17332b" stroke-width="1"/><line x1="265" y1="106" x2="265" y2="118" stroke="#17332b" stroke-width="1"/><text x="185" y="128" fill="#17332b" stroke="none" text-anchor="middle">波長 λ（相鄰兩密部）</text><line x1="30" y1="18" x2="70" y2="18" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u6b)"/><line x1="70" y1="18" x2="30" y2="18" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u6b)"/><text x="76" y="22" fill="#17332b" stroke="none" font-size="12">彈簧圈前後振動</text><line x1="230" y1="18" x2="300" y2="18" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u6b)"/><text x="306" y="22" fill="#17332b" stroke="none" font-size="12">波前進</text></svg>
+^ 橫波（繩波）：介質上下振動，波向右前進；相鄰兩波峰的距離是波長｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" font-size="13" fill="none"><defs><marker id="p8a1u6-u2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="20" y1="100" x2="352" y2="100" stroke="#7a8b85" stroke-width="1" stroke-dasharray="4 3"/><text x="20" y="118" fill="#17332b" stroke="none" font-size="12">平衡位置</text><polyline points="20.0,100.0 22.0,96.1 24.0,92.2 26.0,88.3 28.0,84.5 30.0,80.9 32.0,77.3 34.0,73.9 36.0,70.6 38.0,67.5 40.0,64.6 42.0,62.0 44.0,59.5 46.0,57.4 48.0,55.4 50.0,53.8 52.0,52.4 54.0,51.4 56.0,50.6 58.0,50.2 60.0,50.0 62.0,50.2 64.0,50.6 66.0,51.4 68.0,52.4 70.0,53.8 72.0,55.4 74.0,57.4 76.0,59.5 78.0,62.0 80.0,64.6 82.0,67.5 84.0,70.6 86.0,73.9 88.0,77.3 90.0,80.9 92.0,84.5 94.0,88.3 96.0,92.2 98.0,96.1 100.0,100.0 102.0,103.9 104.0,107.8 106.0,111.7 108.0,115.5 110.0,119.1 112.0,122.7 114.0,126.1 116.0,129.4 118.0,132.5 120.0,135.4 122.0,138.0 124.0,140.5 126.0,142.6 128.0,144.6 130.0,146.2 132.0,147.6 134.0,148.6 136.0,149.4 138.0,149.8 140.0,150.0 142.0,149.8 144.0,149.4 146.0,148.6 148.0,147.6 150.0,146.2 152.0,144.6 154.0,142.6 156.0,140.5 158.0,138.0 160.0,135.4 162.0,132.5 164.0,129.4 166.0,126.1 168.0,122.7 170.0,119.1 172.0,115.5 174.0,111.7 176.0,107.8 178.0,103.9 180.0,100.0 182.0,96.1 184.0,92.2 186.0,88.3 188.0,84.5 190.0,80.9 192.0,77.3 194.0,73.9 196.0,70.6 198.0,67.5 200.0,64.6 202.0,62.0 204.0,59.5 206.0,57.4 208.0,55.4 210.0,53.8 212.0,52.4 214.0,51.4 216.0,50.6 218.0,50.2 220.0,50.0 222.0,50.2 224.0,50.6 226.0,51.4 228.0,52.4 230.0,53.8 232.0,55.4 234.0,57.4 236.0,59.5 238.0,62.0 240.0,64.6 242.0,67.5 244.0,70.6 246.0,73.9 248.0,77.3 250.0,80.9 252.0,84.5 254.0,88.3 256.0,92.2 258.0,96.1 260.0,100.0 262.0,103.9 264.0,107.8 266.0,111.7 268.0,115.5 270.0,119.1 272.0,122.7 274.0,126.1 276.0,129.4 278.0,132.5 280.0,135.4 282.0,138.0 284.0,140.5 286.0,142.6 288.0,144.6 290.0,146.2 292.0,147.6 294.0,148.6 296.0,149.4 298.0,149.8 300.0,150.0 302.0,149.8 304.0,149.4 306.0,148.6 308.0,147.6 310.0,146.2 312.0,144.6 314.0,142.6 316.0,140.5 318.0,138.0 320.0,135.4 322.0,132.5 324.0,129.4 326.0,126.1 328.0,122.7 330.0,119.1 332.0,115.5 334.0,111.7 336.0,107.8 338.0,103.9 340.0,100.0" stroke="#c0392b" stroke-width="2"/><line x1="60" y1="30" x2="220" y2="30" stroke="#146c55" stroke-width="1.5"/><line x1="60" y1="24" x2="60" y2="32" stroke="#146c55" stroke-width="1"/><line x1="220" y1="24" x2="220" y2="32" stroke="#146c55" stroke-width="1"/><text x="140" y="24" fill="#146c55" stroke="none" text-anchor="middle">波長 λ</text><text x="196" y="52" fill="#17332b" stroke="none" text-anchor="end">波峰</text><text x="140" y="172" fill="#17332b" stroke="none" text-anchor="middle">波谷</text><line x1="220" y1="50" x2="352" y2="50" stroke="#7a8b85" stroke-width="1" stroke-dasharray="2 3"/><line x1="352" y1="50" x2="352" y2="100" stroke="#3b7ddd" stroke-width="1.5"/><line x1="346" y1="50" x2="358" y2="50" stroke="#3b7ddd" stroke-width="1.5"/><line x1="346" y1="100" x2="358" y2="100" stroke="#3b7ddd" stroke-width="1.5"/><text x="360" y="80" fill="#3b7ddd" stroke="none">振幅</text><line x1="30" y1="195" x2="120" y2="195" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u6-u2)"/><text x="128" y="199" fill="#17332b" stroke="none" font-size="12">波前進方向</text></svg>
+^ 縱波（彈簧的疏密波）：彈簧圈前後振動，和波前進方向平行｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150" font-size="13" fill="none"><defs><marker id="p8a1u6b-u3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="25" y1="30" x2="25" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="34.8541" y1="30" x2="34.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="44.5267" y1="30" x2="44.5267" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="53.8541" y1="30" x2="53.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="62.7063" y1="30" x2="62.7063" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="71" y1="30" x2="71" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="78.7063" y1="30" x2="78.7063" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="85.8541" y1="30" x2="85.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="92.5267" y1="30" x2="92.5267" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="98.8541" y1="30" x2="98.8541" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="105" y1="30" x2="105" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="111.146" y1="30" x2="111.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="117.473" y1="30" x2="117.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="124.146" y1="30" x2="124.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="131.294" y1="30" x2="131.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="139" y1="30" x2="139" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="147.294" y1="30" x2="147.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="156.146" y1="30" x2="156.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="165.473" y1="30" x2="165.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="175.146" y1="30" x2="175.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="185" y1="30" x2="185" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="194.854" y1="30" x2="194.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="204.527" y1="30" x2="204.527" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="213.854" y1="30" x2="213.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="222.706" y1="30" x2="222.706" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="231" y1="30" x2="231" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="238.706" y1="30" x2="238.706" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="245.854" y1="30" x2="245.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="252.527" y1="30" x2="252.527" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="258.854" y1="30" x2="258.854" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="265" y1="30" x2="265" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="271.146" y1="30" x2="271.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="277.473" y1="30" x2="277.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="284.146" y1="30" x2="284.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="291.294" y1="30" x2="291.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="299" y1="30" x2="299" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="307.294" y1="30" x2="307.294" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="316.146" y1="30" x2="316.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="325.473" y1="30" x2="325.473" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="335.146" y1="30" x2="335.146" y2="80" stroke="#146c55" stroke-width="1.5"/><line x1="345" y1="30" x2="345" y2="80" stroke="#146c55" stroke-width="1.5"/><text x="105" y="98" fill="#c0392b" stroke="none" text-anchor="middle">密部</text><text x="265" y="98" fill="#c0392b" stroke="none" text-anchor="middle">密部</text><text x="25" y="98" fill="#3b7ddd" stroke="none" text-anchor="middle">疏部</text><text x="185" y="98" fill="#3b7ddd" stroke="none" text-anchor="middle">疏部</text><text x="345" y="98" fill="#3b7ddd" stroke="none" text-anchor="middle">疏部</text><line x1="105" y1="112" x2="265" y2="112" stroke="#17332b" stroke-width="1.5"/><line x1="105" y1="106" x2="105" y2="118" stroke="#17332b" stroke-width="1"/><line x1="265" y1="106" x2="265" y2="118" stroke="#17332b" stroke-width="1"/><text x="185" y="128" fill="#17332b" stroke="none" text-anchor="middle">波長 λ（相鄰兩密部）</text><line x1="30" y1="18" x2="70" y2="18" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u6b-u3)"/><line x1="70" y1="18" x2="30" y2="18" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u6b-u3)"/><text x="76" y="22" fill="#17332b" stroke="none" font-size="12">彈簧圈前後振動</text><line x1="230" y1="18" x2="300" y2="18" stroke="#17332b" stroke-width="2" marker-end="url(#p8a1u6b-u3)"/><text x="306" y="22" fill="#17332b" stroke="none" font-size="12">波前進</text></svg>
 ! 手抖動繩子，2 秒內產生 8 個完整的波。這個波的頻率和週期各是多少？
 + 頻率是每秒振動（產生波）的次數。
 + 頻率＝8÷2＝4 Hz。
@@ -310,6 +317,7 @@ LESSONS.push(`
 + 每秒振動 3 次，所以頻率＝3 Hz。
 + 波速＝頻率×波長＝3×1.0＝3 m/s。
 * 兩個陷阱：波峰到波谷是「半個波長」和「兩倍振幅」，直接拿來用就會差一倍。
+< 七年級/數學/正比與反比
 ## 聲波的產生與傳播 | 康軒八上 3-2｜翰林（114學年度）八上3-2
 - 聲音由物體振動產生。
 - 需要介質，真空不能傳聲。
@@ -359,6 +367,7 @@ LESSONS.push(`
 + 經空氣：時間＝510÷340＝1.5 秒，後聽到。
 + 相隔時間＝1.5−0.1＝1.4 秒。
 * 同樣的距離，介質不同聲速就不同，固體快、氣體慢，所以會先後聽到兩次聲音。
+< 八年級/理化/波的傳播
 ## 聲波的反射與超聲波 | 康軒八上 3-3｜翰林（114學年度）八上3-4
 - 聲波遇障礙物反射成回聲。
 - 超聲波頻率大於 20000 Hz。
@@ -395,7 +404,7 @@ LESSONS.push(`
 > 人耳要分辨原聲和回聲，兩者大約要相隔 0.1 秒以上；若離牆太近，回聲和原聲混在一起，只會覺得聲音變大、拖得較長。劇院和錄音室的牆面會用吸音材料（例如多孔的泡棉、布幕）吸收聲音的能量，減少回聲干擾。
 > 人耳能聽到的頻率大約是 20～20000 Hz。頻率高於 20000 Hz 的聲波叫超聲波，人聽不到，但狗、蝙蝠、海豚聽得到。超聲波也是聲波，一樣需要介質，在同一種介質中聲速和一般聲音相同，不同的只有頻率比較高。
 > 超聲波的應用大多利用反射：聲納向海底發出超聲波，量回波時間就能算出海深，也能找魚群；蝙蝠發出超聲波，靠回聲判斷獵物和障礙物的位置；醫院的超音波檢查利用身體內不同組織反射的回波成像，產檢時對胎兒安全。
-^ 聲納測海深：超聲波到海底再反射回來，來回共走兩倍海深｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" font-size="13" fill="none"><defs><marker id="p8a1u8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker></defs><defs><marker id="p8a1u8b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><rect x="0" y="50" width="360" height="135" fill="#dbe8f8" stroke="none"/><line x1="0" y1="50" x2="360" y2="50" stroke="#3b7ddd" stroke-width="1.5"/><path d="M0 175 Q90 165 180 178 T360 172 L360 210 L0 210 Z" fill="#e6dccb" stroke="#17332b" stroke-width="1.5"/><polygon points="115,38 205,38 195,52 125,52" fill="#c9d1d4" stroke="#17332b" stroke-width="1.5"/><rect x="145" y="24" width="30" height="14" fill="#c9d1d4" stroke="#17332b" stroke-width="1.5"/><line x1="150" y1="56" x2="150" y2="168" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a1u8)"/><line x1="172" y1="168" x2="172" y2="58" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#p8a1u8)"/><text x="142" y="112" fill="#c0392b" stroke="none" text-anchor="end">發出超聲波</text><text x="180" y="112" fill="#c0392b" stroke="none">回波</text><line x1="295" y1="52" x2="295" y2="170" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u8b)"/><line x1="295" y1="170" x2="295" y2="52" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u8b)"/><text x="302" y="116" fill="#17332b" stroke="none">海深 d</text><text x="180" y="200" fill="#17332b" stroke="none" text-anchor="middle">來回共走 2d</text></svg>
+^ 聲納測海深：超聲波到海底再反射回來，來回共走兩倍海深｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" font-size="13" fill="none"><defs><marker id="p8a1u8-u4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker></defs><defs><marker id="p8a1u8b-u4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><rect x="0" y="50" width="360" height="135" fill="#dbe8f8" stroke="none"/><line x1="0" y1="50" x2="360" y2="50" stroke="#3b7ddd" stroke-width="1.5"/><path d="M0 175 Q90 165 180 178 T360 172 L360 210 L0 210 Z" fill="#e6dccb" stroke="#17332b" stroke-width="1.5"/><polygon points="115,38 205,38 195,52 125,52" fill="#c9d1d4" stroke="#17332b" stroke-width="1.5"/><rect x="145" y="24" width="30" height="14" fill="#c9d1d4" stroke="#17332b" stroke-width="1.5"/><line x1="150" y1="56" x2="150" y2="168" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a1u8-u4)"/><line x1="172" y1="168" x2="172" y2="58" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#p8a1u8-u4)"/><text x="142" y="112" fill="#c0392b" stroke="none" text-anchor="end">發出超聲波</text><text x="180" y="112" fill="#c0392b" stroke="none">回波</text><line x1="295" y1="52" x2="295" y2="170" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u8b-u4)"/><line x1="295" y1="170" x2="295" y2="52" stroke="#17332b" stroke-width="1.5" marker-end="url(#p8a1u8b-u4)"/><text x="302" y="116" fill="#17332b" stroke="none">海深 d</text><text x="180" y="200" fill="#17332b" stroke="none" text-anchor="middle">來回共走 2d</text></svg>
 ! 蝙蝠發出超聲波，0.02 秒後收到前方昆蟲反射的回聲。聲速 340 m/s，昆蟲離蝙蝠多遠？（假設兩者都沒有移動）
 + 超聲波從蝙蝠傳到昆蟲，再反射回來，走的是來回。
 + 來回總路程＝340×0.02＝6.8 m。
@@ -408,6 +417,7 @@ LESSONS.push(`
 + 680＋40＝720＝2d，所以 d＝360 m。
 + 聽到回聲時，汽車離山壁只剩 360−40＝320 m。
 * 車子在動，聲音回來時車已經往前開了，所以不能只算 340×2÷2，要把車走的路一起算進來。
+< 八年級/理化/聲波的產生與傳播
 ## 多變的聲音 | 康軒八上 3-4｜翰林（114學年度）八上3-3
 - 響度由振幅決定。
 - 音調由頻率決定。
@@ -458,6 +468,7 @@ LESSONS.push(`
 + （2）吹瓶口時，振動的是瓶內的空氣柱。
 + 水越多空氣柱越短、頻率越高，所以丙的音調最高。
 * 先找出「是誰在振動」，再判斷它越輕、越短就振動越快、音越高，兩種情形答案剛好相反。
+< 八年級/理化/聲波的產生與傳播
 ## 光的傳播與光速 | 康軒八上 4-1｜翰林（114學年度）八上4-1
 - 光在均勻介質中直線傳播。
 - 影子、針孔成像是證據。
@@ -494,7 +505,7 @@ LESSONS.push(`
 > 日食和月食也是光直線傳播的結果。月球走到太陽和地球中間，擋住射向地球的陽光，地球上有些地方就看到日食；地球走到太陽和月球中間，地球的影子遮住月球，就是月食。記法：日食是月球擋太陽，月食是地球的影子遮月球。
 > 針孔成像：物體上端的光經過針孔直線前進，落到屏幕下方；下端的光落到上方，左右也互換，所以在屏幕上形成上下左右都顛倒的實像。屏幕離針孔越遠，像越大但越暗；像的形狀和物體相同，和針孔的形狀無關。
 > 光不需要介質，可以在真空中傳播，陽光就是穿過太空來到地球。真空中光速約 3×10⁸ m/s，也就是每秒約 30 萬公里，一秒可以繞地球約 7 圈半。光在水、玻璃中比在真空中慢。光速比聲速快了約 88 萬倍，所以打雷時先看到閃電，後聽到雷聲。
-^ 針孔成像：光沿直線通過針孔後交叉，在屏幕上形成倒立的實像｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 205" font-size="13" fill="none"><defs><marker id="p8a1u10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#146c55"/></marker></defs><line x1="60" y1="140" x2="60" y2="62" stroke="#146c55" stroke-width="3" marker-end="url(#p8a1u10)"/><text x="60" y="160" fill="#17332b" stroke="none" text-anchor="middle">物體</text><line x1="180" y1="20" x2="180" y2="96" stroke="#17332b" stroke-width="4"/><line x1="180" y1="104" x2="180" y2="180" stroke="#17332b" stroke-width="4"/><text x="180" y="197" fill="#17332b" stroke="none" text-anchor="middle">針孔</text><line x1="320" y1="20" x2="320" y2="180" stroke="#17332b" stroke-width="3"/><text x="345" y="197" fill="#17332b" stroke="none" text-anchor="middle">屏幕</text><line x1="60" y1="60" x2="320" y2="146.667" stroke="#c0392b" stroke-width="1.5"/><line x1="60" y1="140" x2="320" y2="53.3333" stroke="#3b7ddd" stroke-width="1.5"/><line x1="328" y1="53.3333" x2="328" y2="144.667" stroke="#146c55" stroke-width="3" marker-end="url(#p8a1u10)"/><text x="320" y="14" fill="#146c55" stroke="none" text-anchor="middle">倒立實像</text></svg>
+^ 針孔成像：光沿直線通過針孔後交叉，在屏幕上形成倒立的實像｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 205" font-size="13" fill="none"><defs><marker id="p8a1u10-u5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#146c55"/></marker></defs><line x1="60" y1="140" x2="60" y2="62" stroke="#146c55" stroke-width="3" marker-end="url(#p8a1u10-u5)"/><text x="60" y="160" fill="#17332b" stroke="none" text-anchor="middle">物體</text><line x1="180" y1="20" x2="180" y2="96" stroke="#17332b" stroke-width="4"/><line x1="180" y1="104" x2="180" y2="180" stroke="#17332b" stroke-width="4"/><text x="180" y="197" fill="#17332b" stroke="none" text-anchor="middle">針孔</text><line x1="320" y1="20" x2="320" y2="180" stroke="#17332b" stroke-width="3"/><text x="345" y="197" fill="#17332b" stroke="none" text-anchor="middle">屏幕</text><line x1="60" y1="60" x2="320" y2="146.667" stroke="#c0392b" stroke-width="1.5"/><line x1="60" y1="140" x2="320" y2="53.3333" stroke="#3b7ddd" stroke-width="1.5"/><line x1="328" y1="53.3333" x2="328" y2="144.667" stroke="#146c55" stroke-width="3" marker-end="url(#p8a1u10-u5)"/><text x="320" y="14" fill="#146c55" stroke="none" text-anchor="middle">倒立實像</text></svg>
 ! 從地球向月球發射雷射光，經月球表面反射後回到地球。地月距離約 3.84×10⁸ m，光速 3×10⁸ m/s，從發射到收到需要多久？
 + 光走去再回來，總路程＝2×3.84×10⁸＝7.68×10⁸ m。
 + 時間＝路程÷光速＝7.68×10⁸÷（3×10⁸）。
@@ -507,6 +518,8 @@ LESSONS.push(`
 + 屏幕移到 60 cm：像高＝6×60÷20＝18 cm，像變大。
 + 同樣的光分散到較大的面積，所以像會變暗。
 * 光直線前進，屏幕越遠，交叉後的光線散得越開，像就越大、越暗。
+< 八年級/理化/波的傳播
+< 七年級/數學/指數記法與科學記號
 ## 光的反射與面鏡 | 康軒八上 4-2｜翰林（114學年度）八上4-2
 - 反射定律：入射角 = 反射角（相對法線）。
 - 平面鏡成正立等大虛像。
@@ -544,8 +557,8 @@ LESSONS.push(`
 > 平面鏡成像：物體的光經鏡面反射進入眼睛，大腦以為光是沿直線從鏡子後方來的，就在鏡後「看到」像。光並沒有真的到達鏡後，屏幕接不到，所以是虛像。平面鏡的像是正立、和物體等大的虛像，像距＝物距，像和物以鏡面對稱，左右相反。
 > 凹面鏡的反射面向內凹，能把平行光會聚到焦點。手電筒、車燈把燈泡放在焦點，反射後的光就平行射出；臉靠近凹面鏡、在焦點以內時，會看到正立放大的虛像，所以可做化妝鏡。
 > 凸面鏡的反射面向外凸，會讓反射光散開，成正立縮小的虛像。像雖然變小，但能看到的範圍（視野）很大，所以用在路口轉角的反射鏡和汽車的後照鏡。
-^ 反射定律：入射角和反射角都從法線量起，兩者相等｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" font-size="13" fill="none"><defs><marker id="p8a1u11" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker></defs><line x1="40" y1="170" x2="320" y2="170" stroke="#17332b" stroke-width="3"/><line x1="50" y1="170" x2="40" y2="182" stroke="#17332b" stroke-width="1"/><line x1="65" y1="170" x2="55" y2="182" stroke="#17332b" stroke-width="1"/><line x1="80" y1="170" x2="70" y2="182" stroke="#17332b" stroke-width="1"/><line x1="95" y1="170" x2="85" y2="182" stroke="#17332b" stroke-width="1"/><line x1="110" y1="170" x2="100" y2="182" stroke="#17332b" stroke-width="1"/><line x1="125" y1="170" x2="115" y2="182" stroke="#17332b" stroke-width="1"/><line x1="140" y1="170" x2="130" y2="182" stroke="#17332b" stroke-width="1"/><line x1="155" y1="170" x2="145" y2="182" stroke="#17332b" stroke-width="1"/><line x1="170" y1="170" x2="160" y2="182" stroke="#17332b" stroke-width="1"/><line x1="185" y1="170" x2="175" y2="182" stroke="#17332b" stroke-width="1"/><line x1="200" y1="170" x2="190" y2="182" stroke="#17332b" stroke-width="1"/><line x1="215" y1="170" x2="205" y2="182" stroke="#17332b" stroke-width="1"/><line x1="230" y1="170" x2="220" y2="182" stroke="#17332b" stroke-width="1"/><line x1="245" y1="170" x2="235" y2="182" stroke="#17332b" stroke-width="1"/><line x1="260" y1="170" x2="250" y2="182" stroke="#17332b" stroke-width="1"/><line x1="275" y1="170" x2="265" y2="182" stroke="#17332b" stroke-width="1"/><line x1="290" y1="170" x2="280" y2="182" stroke="#17332b" stroke-width="1"/><line x1="305" y1="170" x2="295" y2="182" stroke="#17332b" stroke-width="1"/><line x1="320" y1="170" x2="310" y2="182" stroke="#17332b" stroke-width="1"/><line x1="180" y1="30" x2="180" y2="170" stroke="#7a8b85" stroke-width="1.5" stroke-dasharray="5 4"/><text x="186" y="42" fill="#17332b" stroke="none" font-size="12">法線</text><line x1="79.308" y1="50" x2="178" y2="168" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a1u11)"/><line x1="180" y1="170" x2="278.692" y2="52" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a1u11)"/><path d="M180 130 A40 40 0 0 0 154.3 139.4" stroke="#146c55" stroke-width="1.5"/><path d="M180 130 A40 40 0 0 1 205.7 139.4" stroke="#146c55" stroke-width="1.5"/><text x="158" y="120" fill="#146c55" stroke="none" text-anchor="middle" font-size="12">入射角</text><text x="202" y="120" fill="#146c55" stroke="none" text-anchor="middle" font-size="12">反射角</text><text x="70" y="46" fill="#c0392b" stroke="none" text-anchor="middle">入射光</text><text x="290" y="46" fill="#c0392b" stroke="none" text-anchor="middle">反射光</text><text x="180" y="200" fill="#17332b" stroke="none" text-anchor="middle">入射角＝反射角（都從法線量）</text></svg>
-^ 平面鏡成像：像在鏡後、像距等於物距，眼睛看到的光好像從虛像發出｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" font-size="13" fill="none"><defs><marker id="p8a1u11b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#146c55"/></marker></defs><defs><marker id="p8a1u11c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="180" y1="25" x2="180" y2="165" stroke="#17332b" stroke-width="3"/><text x="180" y="18" fill="#17332b" stroke="none" text-anchor="middle" font-size="12">平面鏡</text><line x1="100" y1="150" x2="100" y2="92" stroke="#146c55" stroke-width="3" marker-end="url(#p8a1u11b)"/><text x="100" y="166" fill="#17332b" stroke="none" text-anchor="middle">物</text><line x1="260" y1="150" x2="260" y2="92" stroke="#146c55" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#p8a1u11b)"/><text x="260" y="166" fill="#146c55" stroke="none" text-anchor="middle">虛像</text><ellipse cx="52" cy="38" rx="10" ry="6" stroke="#17332b" stroke-width="1.5"/><circle cx="52" cy="38" r="2.5" fill="#17332b" stroke="none"/><text x="30" y="62" fill="#17332b" stroke="none" font-size="12">眼睛</text><line x1="100" y1="90" x2="180" y2="70" stroke="#c0392b" stroke-width="1.5"/><line x1="180" y1="70" x2="64" y2="41" stroke="#c0392b" stroke-width="1.5"/><line x1="180" y1="70" x2="260" y2="90" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="100" y1="185" x2="178" y2="185" stroke="#17332b" stroke-width="1.2" marker-end="url(#p8a1u11c)"/><line x1="180" y1="185" x2="258" y2="185" stroke="#17332b" stroke-width="1.2" marker-end="url(#p8a1u11c)"/><text x="140" y="200" fill="#17332b" stroke="none" text-anchor="middle" font-size="12">物距</text><text x="220" y="200" fill="#17332b" stroke="none" text-anchor="middle" font-size="12">像距（相等）</text></svg>
+^ 反射定律：入射角和反射角都從法線量起，兩者相等｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" font-size="13" fill="none"><defs><marker id="p8a1u11-u6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker></defs><line x1="40" y1="170" x2="320" y2="170" stroke="#17332b" stroke-width="3"/><line x1="50" y1="170" x2="40" y2="182" stroke="#17332b" stroke-width="1"/><line x1="65" y1="170" x2="55" y2="182" stroke="#17332b" stroke-width="1"/><line x1="80" y1="170" x2="70" y2="182" stroke="#17332b" stroke-width="1"/><line x1="95" y1="170" x2="85" y2="182" stroke="#17332b" stroke-width="1"/><line x1="110" y1="170" x2="100" y2="182" stroke="#17332b" stroke-width="1"/><line x1="125" y1="170" x2="115" y2="182" stroke="#17332b" stroke-width="1"/><line x1="140" y1="170" x2="130" y2="182" stroke="#17332b" stroke-width="1"/><line x1="155" y1="170" x2="145" y2="182" stroke="#17332b" stroke-width="1"/><line x1="170" y1="170" x2="160" y2="182" stroke="#17332b" stroke-width="1"/><line x1="185" y1="170" x2="175" y2="182" stroke="#17332b" stroke-width="1"/><line x1="200" y1="170" x2="190" y2="182" stroke="#17332b" stroke-width="1"/><line x1="215" y1="170" x2="205" y2="182" stroke="#17332b" stroke-width="1"/><line x1="230" y1="170" x2="220" y2="182" stroke="#17332b" stroke-width="1"/><line x1="245" y1="170" x2="235" y2="182" stroke="#17332b" stroke-width="1"/><line x1="260" y1="170" x2="250" y2="182" stroke="#17332b" stroke-width="1"/><line x1="275" y1="170" x2="265" y2="182" stroke="#17332b" stroke-width="1"/><line x1="290" y1="170" x2="280" y2="182" stroke="#17332b" stroke-width="1"/><line x1="305" y1="170" x2="295" y2="182" stroke="#17332b" stroke-width="1"/><line x1="320" y1="170" x2="310" y2="182" stroke="#17332b" stroke-width="1"/><line x1="180" y1="30" x2="180" y2="170" stroke="#7a8b85" stroke-width="1.5" stroke-dasharray="5 4"/><text x="186" y="42" fill="#17332b" stroke="none" font-size="12">法線</text><line x1="79.308" y1="50" x2="178" y2="168" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a1u11-u6)"/><line x1="180" y1="170" x2="278.692" y2="52" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a1u11-u6)"/><path d="M180 130 A40 40 0 0 0 154.3 139.4" stroke="#146c55" stroke-width="1.5"/><path d="M180 130 A40 40 0 0 1 205.7 139.4" stroke="#146c55" stroke-width="1.5"/><text x="158" y="120" fill="#146c55" stroke="none" text-anchor="middle" font-size="12">入射角</text><text x="202" y="120" fill="#146c55" stroke="none" text-anchor="middle" font-size="12">反射角</text><text x="70" y="46" fill="#c0392b" stroke="none" text-anchor="middle">入射光</text><text x="290" y="46" fill="#c0392b" stroke="none" text-anchor="middle">反射光</text><text x="180" y="200" fill="#17332b" stroke="none" text-anchor="middle">入射角＝反射角（都從法線量）</text></svg>
+^ 平面鏡成像：像在鏡後、像距等於物距，眼睛看到的光好像從虛像發出｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" font-size="13" fill="none"><defs><marker id="p8a1u11b-u7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#146c55"/></marker></defs><defs><marker id="p8a1u11c-u7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17332b"/></marker></defs><line x1="180" y1="25" x2="180" y2="165" stroke="#17332b" stroke-width="3"/><text x="180" y="18" fill="#17332b" stroke="none" text-anchor="middle" font-size="12">平面鏡</text><line x1="100" y1="150" x2="100" y2="92" stroke="#146c55" stroke-width="3" marker-end="url(#p8a1u11b-u7)"/><text x="100" y="166" fill="#17332b" stroke="none" text-anchor="middle">物</text><line x1="260" y1="150" x2="260" y2="92" stroke="#146c55" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#p8a1u11b-u7)"/><text x="260" y="166" fill="#146c55" stroke="none" text-anchor="middle">虛像</text><ellipse cx="52" cy="38" rx="10" ry="6" stroke="#17332b" stroke-width="1.5"/><circle cx="52" cy="38" r="2.5" fill="#17332b" stroke="none"/><text x="30" y="62" fill="#17332b" stroke="none" font-size="12">眼睛</text><line x1="100" y1="90" x2="180" y2="70" stroke="#c0392b" stroke-width="1.5"/><line x1="180" y1="70" x2="64" y2="41" stroke="#c0392b" stroke-width="1.5"/><line x1="180" y1="70" x2="260" y2="90" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="100" y1="185" x2="178" y2="185" stroke="#17332b" stroke-width="1.2" marker-end="url(#p8a1u11c-u7)"/><line x1="180" y1="185" x2="258" y2="185" stroke="#17332b" stroke-width="1.2" marker-end="url(#p8a1u11c-u7)"/><text x="140" y="200" fill="#17332b" stroke="none" text-anchor="middle" font-size="12">物距</text><text x="220" y="200" fill="#17332b" stroke="none" text-anchor="middle" font-size="12">像距（相等）</text></svg>
 ! 一道光射向平面鏡，入射光和鏡面的夾角是 25°。入射角、反射角各是多少？入射光和反射光的夾角是多少？
 + 入射角要從法線量起，法線和鏡面垂直。
 + 入射角＝90°−25°＝65°。
@@ -559,6 +572,8 @@ LESSONS.push(`
 + 所以鏡子至少要 160÷2＝80 cm，而且要擺在正確的高度。
 + 推導中沒有用到人到鏡子的距離，所以和遠近無關。
 * 像和物以鏡面對稱，反射點都落在「一半」的位置，所以全身鏡只要身高的一半就夠了。
+< 八年級/理化/光的傳播與光速
+< 七年級/數學/垂直、線對稱與三視圖
 ## 光的折射與透鏡 | 康軒八上 4-3｜翰林（114學年度）八上4-3、4-4
 - 光進不同介質速率改變而折射。
 - 空氣入水偏向法線。
@@ -596,8 +611,8 @@ LESSONS.push(`
 > 水中的筷子看起來折斷、池底看起來比實際淺，都是因為水中物體的光到水面時偏離法線，眼睛順著進入眼睛的光線往回延長，以為光是從較高、較淺的位置來的，所以看到的是位置偏高的虛像。
 > 凸透鏡中間厚、邊緣薄，能把平行光會聚到焦點；凹透鏡中間薄、邊緣厚，使光發散。凸透鏡成像看物距：大於兩倍焦距成倒立縮小實像（相機）；等於兩倍焦距成倒立等大實像；在一倍到兩倍焦距間成倒立放大實像（投影機）；小於焦距成正立放大虛像（放大鏡）。
 > 常見錯誤是以為凹透鏡也能成實像：凹透鏡對實物不論放在哪裡，都只成正立縮小的虛像。也要分清楚：實像是光線真的會聚而成，可以用紙屏接到；虛像只是光線延長線的交點，紙屏接不到，只能用眼睛透過透鏡看。
-^ 光由空氣斜射入水中，偏向法線｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><defs><marker id="p8a2r1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs><rect x="10" y="100" width="280" height="90" fill="#3b7ddd" fill-opacity="0.12" stroke="none"/><line x1="10" y1="100" x2="290" y2="100" stroke="#17332b" stroke-width="2"/><line x1="150" y1="20" x2="150" y2="185" stroke="#17332b" stroke-dasharray="5,4"/><line x1="80" y1="30" x2="150" y2="100" stroke="#c0392b" stroke-width="2.5" marker-end="url(#p8a2r1)"/><line x1="150" y1="100" x2="193.9" y2="170" stroke="#c0392b" stroke-width="2.5" marker-end="url(#p8a2r1)"/><path d="M150,70 A30,30 0 0,0 128.8,78.8" fill="none" stroke="#146c55"/><path d="M150,135 A35,35 0 0,0 168.6,129.6" fill="none" stroke="#146c55"/><text x="20" y="25" font-size="13" fill="#17332b" text-anchor="start">空氣（光速較快）</text><text x="20" y="180" font-size="13" fill="#17332b" text-anchor="start">水（光速較慢）</text><text x="156" y="28" font-size="13" fill="#17332b" text-anchor="start">法線</text><text x="60" y="60" font-size="13" fill="#c0392b" text-anchor="start">入射光</text><text x="202" y="165" font-size="13" fill="#c0392b" text-anchor="start">折射光</text><text x="90" y="92" font-size="12" fill="#146c55" text-anchor="start">入射角</text><text x="174" y="128" font-size="12" fill="#146c55" text-anchor="start">折射角</text><text x="185" y="60" font-size="12" fill="#17332b" text-anchor="start">折射角＜入射角</text><text x="185" y="76" font-size="12" fill="#17332b" text-anchor="start">（偏向法線）</text></svg>
-^ 凸透鏡成像：物體在兩倍焦距外｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="p8a2l1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker><marker id="p8a2l2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b7ddd"/></marker></defs><line x1="10" y1="110" x2="390" y2="110" stroke="#17332b"/><ellipse cx="200" cy="110" rx="8" ry="70" fill="none" stroke="#146c55" stroke-width="2"/><circle cx="150" cy="110" r="2.5" fill="#17332b"/><text x="150" y="126" font-size="11" fill="#17332b" text-anchor="middle">F</text><circle cx="250" cy="110" r="2.5" fill="#17332b"/><text x="250" y="126" font-size="11" fill="#17332b" text-anchor="middle">F</text><circle cx="100" cy="110" r="2.5" fill="#17332b"/><text x="100" y="126" font-size="11" fill="#17332b" text-anchor="middle">2F</text><circle cx="300" cy="110" r="2.5" fill="#17332b"/><text x="300" y="126" font-size="11" fill="#17332b" text-anchor="middle">2F</text><line x1="75" y1="110" x2="75" y2="70" stroke="#17332b" stroke-width="3" marker-end="url(#p8a2l2)"/><line x1="283.3" y1="110" x2="283.3" y2="136.7" stroke="#3b7ddd" stroke-width="3"/><polyline points="75,70 200,70 313.3,160.7" fill="none" stroke="#c0392b" stroke-width="1.5"/><line x1="75" y1="70" x2="313.3" y2="146.3" stroke="#c0392b" stroke-width="1.5"/><text x="55" y="64" font-size="12" fill="#17332b" text-anchor="start">物體</text><text x="273.3333333333333" y="154.66666666666666" font-size="12" fill="#3b7ddd" text-anchor="start">像</text><text x="200" y="24" font-size="12" fill="#146c55" text-anchor="middle">凸透鏡（焦距 F）</text><text x="20" y="190" font-size="12" fill="#17332b" text-anchor="start">物體在 2F 外 → 在 F～2F 間成倒立縮小實像（相機）</text></svg>
+^ 光由空氣斜射入水中，偏向法線｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200"><defs><marker id="p8a2r1-u8" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs><rect x="10" y="100" width="280" height="90" fill="#3b7ddd" fill-opacity="0.12" stroke="none"/><line x1="10" y1="100" x2="290" y2="100" stroke="#17332b" stroke-width="2"/><line x1="150" y1="20" x2="150" y2="185" stroke="#17332b" stroke-dasharray="5,4"/><line x1="80" y1="30" x2="150" y2="100" stroke="#c0392b" stroke-width="2.5" marker-end="url(#p8a2r1-u8)"/><line x1="150" y1="100" x2="193.9" y2="170" stroke="#c0392b" stroke-width="2.5" marker-end="url(#p8a2r1-u8)"/><path d="M150,70 A30,30 0 0,0 128.8,78.8" fill="none" stroke="#146c55"/><path d="M150,135 A35,35 0 0,0 168.6,129.6" fill="none" stroke="#146c55"/><text x="20" y="25" font-size="13" fill="#17332b" text-anchor="start">空氣（光速較快）</text><text x="20" y="180" font-size="13" fill="#17332b" text-anchor="start">水（光速較慢）</text><text x="156" y="28" font-size="13" fill="#17332b" text-anchor="start">法線</text><text x="60" y="60" font-size="13" fill="#c0392b" text-anchor="start">入射光</text><text x="202" y="165" font-size="13" fill="#c0392b" text-anchor="start">折射光</text><text x="90" y="92" font-size="12" fill="#146c55" text-anchor="start">入射角</text><text x="174" y="128" font-size="12" fill="#146c55" text-anchor="start">折射角</text><text x="185" y="60" font-size="12" fill="#17332b" text-anchor="start">折射角＜入射角</text><text x="185" y="76" font-size="12" fill="#17332b" text-anchor="start">（偏向法線）</text></svg>
+^ 凸透鏡成像：物體在兩倍焦距外｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="p8a2l1-u9" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker><marker id="p8a2l2-u9" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b7ddd"/></marker></defs><line x1="10" y1="110" x2="390" y2="110" stroke="#17332b"/><ellipse cx="200" cy="110" rx="8" ry="70" fill="none" stroke="#146c55" stroke-width="2"/><circle cx="150" cy="110" r="2.5" fill="#17332b"/><text x="150" y="126" font-size="11" fill="#17332b" text-anchor="middle">F</text><circle cx="250" cy="110" r="2.5" fill="#17332b"/><text x="250" y="126" font-size="11" fill="#17332b" text-anchor="middle">F</text><circle cx="100" cy="110" r="2.5" fill="#17332b"/><text x="100" y="126" font-size="11" fill="#17332b" text-anchor="middle">2F</text><circle cx="300" cy="110" r="2.5" fill="#17332b"/><text x="300" y="126" font-size="11" fill="#17332b" text-anchor="middle">2F</text><line x1="75" y1="110" x2="75" y2="70" stroke="#17332b" stroke-width="3" marker-end="url(#p8a2l2-u9)"/><line x1="283.3" y1="110" x2="283.3" y2="136.7" stroke="#3b7ddd" stroke-width="3"/><polyline points="75,70 200,70 313.3,160.7" fill="none" stroke="#c0392b" stroke-width="1.5"/><line x1="75" y1="70" x2="313.3" y2="146.3" stroke="#c0392b" stroke-width="1.5"/><text x="55" y="64" font-size="12" fill="#17332b" text-anchor="start">物體</text><text x="273.3333333333333" y="154.66666666666666" font-size="12" fill="#3b7ddd" text-anchor="start">像</text><text x="200" y="24" font-size="12" fill="#146c55" text-anchor="middle">凸透鏡（焦距 F）</text><text x="20" y="190" font-size="12" fill="#17332b" text-anchor="start">物體在 2F 外 → 在 F～2F 間成倒立縮小實像（相機）</text></svg>
 ! 光由空氣斜射入玻璃，入射角是 40°，折射角比較可能是 25° 還是 55°？
 + 光在玻璃中的速率比在空氣中慢。
 + 由快的介質進入慢的介質，光線偏向法線。
@@ -611,6 +626,7 @@ LESSONS.push(`
 + 5 cm＜10 cm：成正立放大虛像，在蠟燭同一側。
 + 前兩個是實像，能用紙屏接到；第三個是虛像，接不到。
 * 先用焦距和兩倍焦距把物距分區，再套成像規則。
+< 八年級/理化/光的反射與面鏡
 ## 光學儀器 | 康軒八上 4-4
 - 相機：凸透鏡成倒立縮小實像。
 - 眼睛：水晶體像透鏡，成像於視網膜。
@@ -663,6 +679,7 @@ LESSONS.push(`
 + 物距變小時像距變大，所以布幕要往遠處移，像才會清楚。
 + 投影片要上下左右倒著放，布幕上才是正的。
 * 凸透鏡成實像時「物近、像遠、像變大」。
+< 八年級/理化/光的折射與透鏡
 ## 光與顏色 | 康軒八上 4-5｜翰林（114學年度）八上4-5
 - 白光可分散成多種色光。
 - 三原色光：紅、綠、藍。
@@ -715,6 +732,7 @@ LESSONS.push(`
 + (3) 紅色濾色片只讓紅光通過，綠光被擋掉。
 + 只剩紅光照在白上衣上，看起來是紅色。
 * 先算「照到的光」有哪些，再看物體「反射」了哪些。
+< 八年級/理化/光的折射與透鏡
 ## 溫度與溫度計 | 康軒八上 5-1｜翰林（114學年度）八上5-1
 - 溫度表示冷熱程度。
 - 攝氏：水冰點 0、沸點 100（1 大氣壓）。
@@ -766,6 +784,7 @@ LESSONS.push(`
 + 解得 x＝−40。
 + 驗算：−40×9/5＋32＝−72＋32＝−40，正確。
 * 攝氏每度比華氏大，零點又不同，兩者只會在 −40 度相遇。
+< 七年級/數學/一元一次方程式
 ## 熱量與比熱 | 康軒八上 5-2｜翰林（114學年度）八上5-2、5-3
 - 熱由高溫傳向低溫。
 - H = m × s × ΔT。
@@ -803,7 +822,7 @@ LESSONS.push(`
 > 熱量公式 H＝m×s×ΔT：H 是熱量（卡）、m 是質量（公克）、s 是比熱、ΔT 是溫度變化（末溫和初溫的差）。給其中三個就能求第四個：s＝H÷（m×ΔT）、ΔT＝H÷（m×s）。計算前先確認單位是公克和卡，ΔT 是「變化量」不是末溫。
 > 同樣吸收熱量時，比熱越小的物質溫度升得越多：同質量的沙子和水一起曬太陽，沙子很快變燙，水卻還涼涼的。白天陸地升溫快，陸地上的空氣受熱上升，海面較冷的空氣流過來補充，形成由海吹向陸的海風；晚上陸地降溫快，風向反過來，成為陸風。
 > 熱平衡的計算關鍵是「高溫物體放出的熱＝低溫物體吸收的熱」（不計散失）。熱水和冷水混合，最後溫度一定介於兩者之間，而且會靠近質量較大的那一杯。常見錯誤是把末溫直接當成 ΔT，或把兩杯水的溫度直接平均而忽略了質量不同。
-^ 白天的海風：陸地升溫快，空氣上升｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200"><defs><marker id="p8a2b1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b7ddd"/></marker><marker id="p8a2b2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs><path d="M0,145 q15,-6 30,0 t30,0 t30,0 t30,0 t30,0 t30,0" fill="none" stroke="#3b7ddd" stroke-width="2"/><rect x="180" y="140" width="180" height="50" fill="#146c55" fill-opacity="0.15" stroke="#146c55"/><circle cx="320" cy="30" r="14" fill="none" stroke="#c0392b" stroke-width="2"/><line x1="60" y1="125" x2="270" y2="125" stroke="#3b7ddd" stroke-width="2.5" marker-end="url(#p8a2b1)"/><line x1="285" y1="120" x2="285" y2="55" stroke="#c0392b" stroke-width="2.5" marker-end="url(#p8a2b2)"/><line x1="270" y1="45" x2="60" y2="45" stroke="#17332b" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#p8a2b1)"/><line x1="45" y1="50" x2="45" y2="115" stroke="#3b7ddd" stroke-width="2.5" marker-end="url(#p8a2b1)"/><text x="30" y="175" font-size="12" fill="#17332b" text-anchor="start">海洋：比熱大，升溫慢</text><text x="190" y="170" font-size="12" fill="#17332b" text-anchor="start">陸地：比熱小，升溫快</text><text x="150" y="118" font-size="13" fill="#3b7ddd" text-anchor="middle">海風（海→陸）</text><text x="292" y="95" font-size="12" fill="#c0392b" text-anchor="start">熱空氣上升</text><text x="55" y="85" font-size="12" fill="#3b7ddd" text-anchor="start">冷空氣下沉</text><text x="150" y="25" font-size="13" fill="#17332b" text-anchor="middle">白天</text></svg>
+^ 白天的海風：陸地升溫快，空氣上升｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200"><defs><marker id="p8a2b1-u10" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b7ddd"/></marker><marker id="p8a2b2-u10" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs><path d="M0,145 q15,-6 30,0 t30,0 t30,0 t30,0 t30,0 t30,0" fill="none" stroke="#3b7ddd" stroke-width="2"/><rect x="180" y="140" width="180" height="50" fill="#146c55" fill-opacity="0.15" stroke="#146c55"/><circle cx="320" cy="30" r="14" fill="none" stroke="#c0392b" stroke-width="2"/><line x1="60" y1="125" x2="270" y2="125" stroke="#3b7ddd" stroke-width="2.5" marker-end="url(#p8a2b1-u10)"/><line x1="285" y1="120" x2="285" y2="55" stroke="#c0392b" stroke-width="2.5" marker-end="url(#p8a2b2-u10)"/><line x1="270" y1="45" x2="60" y2="45" stroke="#17332b" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#p8a2b1-u10)"/><line x1="45" y1="50" x2="45" y2="115" stroke="#3b7ddd" stroke-width="2.5" marker-end="url(#p8a2b1-u10)"/><text x="30" y="175" font-size="12" fill="#17332b" text-anchor="start">海洋：比熱大，升溫慢</text><text x="190" y="170" font-size="12" fill="#17332b" text-anchor="start">陸地：比熱小，升溫快</text><text x="150" y="118" font-size="13" fill="#3b7ddd" text-anchor="middle">海風（海→陸）</text><text x="292" y="95" font-size="12" fill="#c0392b" text-anchor="start">熱空氣上升</text><text x="55" y="85" font-size="12" fill="#3b7ddd" text-anchor="start">冷空氣下沉</text><text x="150" y="25" font-size="13" fill="#17332b" text-anchor="middle">白天</text></svg>
 ! 500 g 的水吸收 10000 卡的熱量，溫度升高多少？若初溫是 25°C，末溫是多少？
 + 由 H＝m×s×ΔT，得 ΔT＝H÷（m×s）。
 + ΔT＝10000÷（500×1）。
@@ -817,6 +836,8 @@ LESSONS.push(`
 + 400T＝14000，T＝35°C。
 + 檢查：35°C 介於 20 和 80 之間，而且靠近質量較大的冷水，合理。
 * 能量不會憑空消失，熱水放出的熱全部被冷水吸收。
+< 八年級/理化/溫度與溫度計
+< 八年級/理化/質量與密度的測量
 ## 熱對物質的影響 | 康軒八上 5-3｜翰林（114學年度）八上5-4
 - 三態：固、液、氣。
 - 熔化、凝固、汽化、凝結、昇華。
@@ -854,7 +875,7 @@ LESSONS.push(`
 > 純物質在熔化或沸騰時，雖然持續加熱，溫度卻保持不變，因為吸收的熱用來改變狀態（拉開粒子間的距離），而不是讓溫度上升。所以冰的加熱曲線在 0°C 和 100°C 各有一段「平台」，等狀態完全改變後，溫度才會繼續上升。
 > 大多數物質熱脹冷縮，所以鐵軌之間要留縫、橋梁有伸縮縫、夏天電線比較下垂。但水很特別：水在 4°C 時體積最小、密度最大，從 4°C 降到 0°C 反而膨脹；結冰時體積又變大，冰的密度比水小，所以冰會浮在水面上。
 > 因為 4°C 的水密度最大，會沉到湖底，冬天湖面先結冰，冰層像蓋子一樣隔絕冷空氣，底下的水仍保持液態，魚才能過冬。常見錯誤是以為 0°C 的水密度最大，或以為冰比水重；只要記得「冰會浮」，就知道冰的密度比水小。
-^ 冰持續加熱的溫度變化（加熱曲線）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><defs><marker id="p8a2h1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#17332b"/></marker></defs><line x1="40" y1="200" x2="352" y2="200" stroke="#17332b" marker-end="url(#p8a2h1)"/><line x1="40" y1="200" x2="40" y2="15" stroke="#17332b" marker-end="url(#p8a2h1)"/><polyline points="50,194 65,170 125,170 185,50 325,50 345,32" fill="none" stroke="#c0392b" stroke-width="2.5"/><line x1="40" y1="170" x2="65" y2="170" stroke="#146c55" stroke-dasharray="3,3"/><line x1="40" y1="50" x2="185" y2="50" stroke="#146c55" stroke-dasharray="3,3"/><text x="35" y="174.0" font-size="12" fill="#17332b" text-anchor="end">0</text><text x="35" y="54.0" font-size="12" fill="#17332b" text-anchor="end">100</text><text x="44" y="14" font-size="12" fill="#17332b" text-anchor="start">溫度（°C）</text><text x="350" y="215" font-size="12" fill="#17332b" text-anchor="end">時間</text><text x="108" y="188.0" font-size="12" fill="#17332b" text-anchor="middle">熔化（固＋液）</text><text x="165" y="125" font-size="12" fill="#17332b" text-anchor="start">液態升溫</text><text x="250" y="42.0" font-size="12" fill="#17332b" text-anchor="middle">沸騰（液＋氣）</text><text x="44" y="182" font-size="11" fill="#17332b" text-anchor="start">固</text><text x="338" y="26.0" font-size="12" fill="#17332b" text-anchor="start">氣</text><text x="250" y="100" font-size="12" fill="#146c55" text-anchor="middle">平台：吸熱但溫度不變</text></svg>
+^ 冰持續加熱的溫度變化（加熱曲線）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><defs><marker id="p8a2h1-u11" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#17332b"/></marker></defs><line x1="40" y1="200" x2="352" y2="200" stroke="#17332b" marker-end="url(#p8a2h1-u11)"/><line x1="40" y1="200" x2="40" y2="15" stroke="#17332b" marker-end="url(#p8a2h1-u11)"/><polyline points="50,194 65,170 125,170 185,50 325,50 345,32" fill="none" stroke="#c0392b" stroke-width="2.5"/><line x1="40" y1="170" x2="65" y2="170" stroke="#146c55" stroke-dasharray="3,3"/><line x1="40" y1="50" x2="185" y2="50" stroke="#146c55" stroke-dasharray="3,3"/><text x="35" y="174.0" font-size="12" fill="#17332b" text-anchor="end">0</text><text x="35" y="54.0" font-size="12" fill="#17332b" text-anchor="end">100</text><text x="44" y="14" font-size="12" fill="#17332b" text-anchor="start">溫度（°C）</text><text x="350" y="215" font-size="12" fill="#17332b" text-anchor="end">時間</text><text x="108" y="188.0" font-size="12" fill="#17332b" text-anchor="middle">熔化（固＋液）</text><text x="165" y="125" font-size="12" fill="#17332b" text-anchor="start">液態升溫</text><text x="250" y="42.0" font-size="12" fill="#17332b" text-anchor="middle">沸騰（液＋氣）</text><text x="44" y="182" font-size="11" fill="#17332b" text-anchor="start">固</text><text x="338" y="26.0" font-size="12" fill="#17332b" text-anchor="start">氣</text><text x="250" y="100" font-size="12" fill="#146c55" text-anchor="middle">平台：吸熱但溫度不變</text></svg>
 ! 夏天從冰箱拿出冰涼的飲料罐，罐子外面很快出現小水珠。這是什麼狀態變化？是吸熱還是放熱？
 + 罐子很冰，使周圍空氣變冷。
 + 空氣中的水蒸氣遇冷。
@@ -868,6 +889,8 @@ LESSONS.push(`
 + 吸收的熱全部用來改變狀態，所以溫度不上升。
 + 火力穩定時，平台越長，表示改變狀態需要的熱越多。
 * 純物質的熔點、沸點固定，看圖上的平台就能找到。
+< 八年級/理化/熱量與比熱
+< 八年級/理化/認識物質
 ## 熱的傳播方式 | 康軒八上 5-4｜翰林（114學年度）八上5-5
 - 傳導：經接觸傳遞。
 - 對流：流體流動帶熱。
@@ -905,7 +928,7 @@ LESSONS.push(`
 > 第三種是輻射：熱以電磁波的形式直接傳出去，不需要介質，所以太陽的熱能穿過幾乎真空的太空到達地球。溫度越高的物體放出的輻射越多。深色、粗糙的表面容易吸收輻射，也容易放出輻射；淺色、光亮的表面容易把輻射反射掉。
 > 保溫瓶把三條路都堵住：雙層玻璃中間抽成真空，沒有粒子可以傳導或對流；玻璃鍍銀，像鏡子一樣把輻射熱反射回去；瓶蓋塞緊，防止熱空氣跑出去以對流散熱。所以熱的東西保持熱，冰的東西也保持冰。
 > 羽絨衣、棉被、雙層玻璃窗能保暖，靠的是裡面大量的空氣：空氣是熱的不良導體，而且被困住不容易流動，傳導和對流都很慢。常見錯誤是以為衣服「會發熱」，其實衣服本身不產生熱，只是減少身體的熱散失。
-^ 傳導、對流、輻射三種傳熱方式｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><defs><marker id="p8a2t1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker><marker id="p8a2t2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b7ddd"/></marker></defs><polyline points="110,70 110,170 250,170 250,70" fill="none" stroke="#17332b" stroke-width="3"/><rect x="250" y="95" width="80" height="10" fill="none" stroke="#17332b" stroke-width="2"/><path d="M112,90 q34,-6 68,0 t68,0" fill="none" stroke="#3b7ddd" stroke-width="1"/><line x1="180" y1="160" x2="180" y2="100" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a2t1)"/><path d="M175,100 C150,95 125,105 125,130 C125,150 145,158 170,162" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p8a2t2)"/><path d="M185,100 C210,95 235,105 235,130 C235,150 215,158 190,162" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p8a2t2)"/><polygon points="150,200 160,176 170,200" fill="none" stroke="#c0392b" stroke-width="1.5"/><polygon points="170,200 180,172 190,200" fill="none" stroke="#c0392b" stroke-width="1.5"/><polygon points="190,200 200,176 210,200" fill="none" stroke="#c0392b" stroke-width="1.5"/><rect x="12" y="100" width="22" height="70" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M40,115 q7,-6 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p8a2t1)"/><path d="M40,135 q7,-6 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p8a2t1)"/><path d="M40,155 q7,-6 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p8a2t1)"/><text x="14" y="92" font-size="12" fill="#17332b" text-anchor="start">暖爐</text><text x="45" y="185" font-size="12" fill="#c0392b" text-anchor="start">輻射（不需介質）</text><text x="180" y="60" font-size="12" fill="#3b7ddd" text-anchor="middle">對流：熱水上升、冷水下沉</text><text x="255" y="90" font-size="12" fill="#17332b" text-anchor="start">傳導：鍋柄變燙</text><text x="235" y="212" font-size="12" fill="#c0392b" text-anchor="middle">火焰加熱鍋底</text></svg>
+^ 傳導、對流、輻射三種傳熱方式｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220"><defs><marker id="p8a2t1-u12" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker><marker id="p8a2t2-u12" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b7ddd"/></marker></defs><polyline points="110,70 110,170 250,170 250,70" fill="none" stroke="#17332b" stroke-width="3"/><rect x="250" y="95" width="80" height="10" fill="none" stroke="#17332b" stroke-width="2"/><path d="M112,90 q34,-6 68,0 t68,0" fill="none" stroke="#3b7ddd" stroke-width="1"/><line x1="180" y1="160" x2="180" y2="100" stroke="#c0392b" stroke-width="2" marker-end="url(#p8a2t1-u12)"/><path d="M175,100 C150,95 125,105 125,130 C125,150 145,158 170,162" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p8a2t2-u12)"/><path d="M185,100 C210,95 235,105 235,130 C235,150 215,158 190,162" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p8a2t2-u12)"/><polygon points="150,200 160,176 170,200" fill="none" stroke="#c0392b" stroke-width="1.5"/><polygon points="170,200 180,172 190,200" fill="none" stroke="#c0392b" stroke-width="1.5"/><polygon points="190,200 200,176 210,200" fill="none" stroke="#c0392b" stroke-width="1.5"/><rect x="12" y="100" width="22" height="70" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M40,115 q7,-6 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p8a2t1-u12)"/><path d="M40,135 q7,-6 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p8a2t1-u12)"/><path d="M40,155 q7,-6 14,0 t14,0 t14,0 t14,0" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p8a2t1-u12)"/><text x="14" y="92" font-size="12" fill="#17332b" text-anchor="start">暖爐</text><text x="45" y="185" font-size="12" fill="#c0392b" text-anchor="start">輻射（不需介質）</text><text x="180" y="60" font-size="12" fill="#3b7ddd" text-anchor="middle">對流：熱水上升、冷水下沉</text><text x="255" y="90" font-size="12" fill="#17332b" text-anchor="start">傳導：鍋柄變燙</text><text x="235" y="212" font-size="12" fill="#c0392b" text-anchor="middle">火焰加熱鍋底</text></svg>
 ! 冬天坐在暖爐前，臉很快就覺得熱，過一陣子整個房間也變暖了；不小心摸到暖爐外殼會燙手。這三件事分別是哪種傳熱方式？
 + 臉直接感受到暖爐的熱，不必等中間的空氣變熱，是輻射。
 + 暖爐旁的空氣受熱變輕上升，冷空氣下沉補充。
@@ -918,6 +941,7 @@ LESSONS.push(`
 + (3) 罐子材質和大小、水量、初溫、放置時間與位置都要相同。
 + 只改變顏色這一個條件，才能確定溫度差是顏色造成的。
 * 容易吸收輻射的表面，也容易放出輻射。
+< 八年級/理化/熱量與比熱
 ## 元素的探索 | 康軒八上 6-1｜翰林（114學年度）八上6-1、6-2
 - 元素是組成物質的基本成分。
 - 元素用符號表示。
@@ -968,6 +992,7 @@ LESSONS.push(`
 + 乙黑色、質軟能寫字、又能導電，是石墨。
 + 石墨由碳組成，碳是非金屬，所以乙是能導電的非金屬（例外）。
 * 不能只憑「會導電」就判定是金屬，要看光澤、延展性等整體性質。
+< 八年級/理化/認識物質
 ## 元素週期表 | 康軒八上 6-2｜翰林（114學年度）八上6-4
 - 按原子序排列。
 - 直行稱族，橫列稱週期。
@@ -1019,6 +1044,7 @@ LESSONS.push(`
 + (4) 溴也在第 17 族，和氯性質最相似。
 + 鈉是第 1 族，氬是第 18 族，都不同族。
 * 原子序決定是哪種元素，位置（族）決定大致的性質。
+< 八年級/理化/元素的探索
 ## 化合物與原子概念的發展 | 康軒八上 6-3｜翰林（114學年度）八上6-3
 - 化合物由兩種以上元素按固定比例組成。
 - 道耳吞提出原子說。
@@ -1069,6 +1095,7 @@ LESSONS.push(`
 + 氫氣有 5 公克，用掉 4 公克，剩下 5−4＝1 公克。
 + 生成水＝4＋32＝36 公克。
 * 化合物的組成比例固定，多出來的那一種反應物不會反應，只會剩下。
+< 八年級/理化/元素的探索
 ## 分子與化學式 | 康軒八上 6-4｜翰林（114學年度）八上6-5
 - 分子是保有物質性質的最小粒子之一。
 - 化學式以符號和下標表示組成。
@@ -1119,6 +1146,8 @@ LESSONS.push(`
 + ＝24＋6＋16＝46。
 + (3) 碳的質量＝12×2＝24，占 24÷46×100%≈52.2%。
 * 同一種元素在化學式中出現不只一次時，要全部加起來再計算。
+< 八年級/理化/化合物與原子概念的發展
+< 八年級/理化/元素週期表
 @八年級/理化/下
 ## 質量守恆 | 康軒八下 1-1｜翰林（114學年度）八下1-2
 - 化學反應前後總質量不變。
@@ -1169,6 +1198,7 @@ LESSONS.push(`
 + 生成氧化鎂＝6＋4＝10 g。
 + 容器內總質量＝10＋1＝11 g，和反應前 6＋5＝11 g 相同。
 * 質量守恆只算「真正參加反應」的量，過量的物質會原封不動留下來。
+< 八年級/理化/分子與化學式
 ## 化學反應的微觀世界 | 康軒八下 1-2｜翰林（114學年度）八下1-3
 - 化學方程式用係數平衡原子數。
 - 原子量以碳-12 為基準。
@@ -1218,6 +1248,8 @@ LESSONS.push(`
 + O₂ 質量＝10×32＝320 g；CO₂ 質量＝6×44＝264 g。
 + 驗算：生成水 8 莫耳×18＝144 g，88＋320＝264＋144＝408 g，符合質量守恆。
 * 係數比是莫耳數比，要先把質量換成莫耳，用係數比算完再換回質量。
+< 八年級/理化/質量守恆
+< 七年級/數學/比例式
 ## 氧化反應 | 康軒八下 2-1｜翰林（114學年度）八下2-1
 - 物質與氧結合是氧化。
 - 燃燒是劇烈氧化；生鏽是緩慢氧化。
@@ -1268,6 +1300,8 @@ LESSONS.push(`
 + 乙：煮沸趕走水中溶解的氧，油層又隔絕空氣，有水卻沒有氧，不易生鏽。
 + 丙：同時接觸水和空氣，最容易生鏽，尤其在水面附近。
 * 對照實驗一次只改變一個條件，才能判斷是哪個因素造成差異。
+< 八年級/理化/空氣的組成
+< 八年級/理化/化學反應的微觀世界
 ## 氧化與還原反應 | 康軒八下 2-2｜翰林（114學年度）八下2-2、2-3
 - 得氧為氧化、失氧為還原。
 - 兩者同時發生。
@@ -1319,6 +1353,7 @@ LESSONS.push(`
 + 碳符合：鎂能還原二氧化碳，碳能還原氧化銅。
 + 鉀比鎂活潑、金比銅不活潑，都不符合，所以乙是碳。
 * 「能搶走氧」代表對氧的活性較大，可以像排隊一樣串起來比較。
+< 八年級/理化/氧化反應
 ## 認識電解質 | 康軒八下 3-1｜翰林（114學年度）八下3-1
 - 水溶液能導電的化合物是電解質。
 - 阿瑞尼斯解離說。
@@ -1370,6 +1405,8 @@ LESSONS.push(`
 + 負電量：0.3 莫耳 SO₄²⁻ 各帶 2 個負電荷，共 0.6 莫耳負電荷。
 + 正負電量相等，溶液呈電中性。
 * 離子「個數」可以不相等，但正負「電量」一定相等。
+< 八年級/理化/水溶液
+< 八年級/理化/分子與化學式
 ## 常見的酸、鹼性物質 | 康軒八下 3-2｜翰林（114學年度）八下3-2
 - 酸在水中產生 H⁺。
 - 鹼產生 OH⁻。
@@ -1420,6 +1457,7 @@ LESSONS.push(`
 + 剩下兩瓶滴在紅色石蕊試紙上，使紅色試紙變藍的是氫氧化鈉溶液（鹼性）。
 + 兩種試紙都不變色的是食鹽水（中性）。
 * 石蕊試紙「酸紅鹼藍」，中性溶液兩種試紙都不變色。
+< 八年級/理化/認識電解質
 ## 水溶液的酸鹼性 | 康軒八下 3-3｜翰林（114學年度）八下3-3
 - pH 7 中性（25°C），小於 7 酸性。
 - pH 越小 H⁺ 越多。
@@ -1471,6 +1509,8 @@ LESSONS.push(`
 + 取出 100 mL＝0.1 L，含 0.5×0.1＝0.05 莫耳。
 + 質量＝0.05×40＝2 g（剛好是 6 g 的三分之一）。
 * 取出一部分溶液，濃度不變，但溶質的量依體積比例減少。
+< 八年級/理化/常見的酸、鹼性物質
+< 七年級/數學/指數律
 ## 酸鹼中和 | 康軒八下 3-4｜翰林（114學年度）八下3-4
 - H⁺ + OH⁻ → H₂O。
 - 產生水和鹽。
@@ -1521,6 +1561,8 @@ LESSONS.push(`
 + 需要 OH⁻ 也是 0.004 莫耳，即 NaOH 0.004 莫耳。
 + 體積＝0.004÷0.2＝0.02 L＝20 mL。
 * 中和的條件是 H⁺ 和 OH⁻ 的莫耳數相等，硫酸要乘 2，不是只看體積相等。
+< 八年級/理化/水溶液的酸鹼性
+< 八年級/理化/化學反應的微觀世界
 ## 反應速率 | 康軒八下 4-1｜翰林（114學年度）八下4-1
 - 濃度高、溫度高、接觸面積大則快。
 - 催化劑改變速率，本身不消耗。
@@ -1571,6 +1613,7 @@ LESSONS.push(`
 + 催化劑在反應前後質量不變，過濾乾燥後仍約 1 g。
 + 反應式：2H₂O₂ → 2H₂O＋O₂（二氧化錳寫在箭頭上方）。
 * 催化劑改變的是「速率」，不是「產量」。
+< 八年級/理化/化學反應的微觀世界
 ## 可逆反應與平衡 | 康軒八下 4-2｜翰林（114學年度）八下4-2
 - 可正向也可逆向的反應。
 - 平衡時正逆速率相等。
@@ -1621,6 +1664,7 @@ LESSONS.push(`
 + 平衡往正反應移動，NO₂ 減少、N₂O₄ 增加，紅棕色變淺。
 + 放入熱水＝升高溫度，平衡往吸熱的逆反應移動，NO₂ 增加，顏色變深。
 * 勒沙特列原理：平衡總是往「抵消外界改變」的方向移動。
+< 八年級/理化/反應速率
 ## 認識有機化合物 | 康軒八下 5-1｜翰林（114學年度）八下5-1
 - 有機化合物主要含碳。
 - CO、CO₂、碳酸鹽不算有機。
@@ -1671,6 +1715,8 @@ LESSONS.push(`
 + 產物中的氧可能全部來自燃燒用的氧氣。
 + 所以只能確定含碳和氫，不能確定是否含氧，還要再秤質量計算才知道。
 * 判斷元素來源要考慮所有反應物，助燃的氧氣也會提供氧原子。
+< 八年級/理化/分子與化學式
+< 八年級/理化/氧化反應
 ## 常見的有機化合物 | 康軒八下 5-2｜翰林（114學年度）八下5-2
 - 天然氣主成分甲烷。
 - 液化石油氣主要丙烷、丁烷。
@@ -1720,6 +1766,7 @@ LESSONS.push(`
 + 係數比 C₂H₅OH：H₂O＝1：3，生成水 3 莫耳。
 + 水的質量＝3×18＝54 g。
 * 乙醇分子有 6 個氫原子，所以 1 個乙醇分子燃燒生成 3 個水分子。
+< 八年級/理化/認識有機化合物
 ## 肥皂與清潔劑 | 康軒八下 5-3｜翰林（114學年度）八下5-4
 - 油脂 + 強鹼 → 肥皂 + 甘油（皂化）。
 - 肥皂分子一端親水一端親油。
@@ -1770,6 +1817,8 @@ LESSONS.push(`
 + 剛做好的肥皂可能殘留沒有反應完的氫氧化鈉，強鹼會傷害皮膚。
 + 使用前應先用清水沖洗，並用酚酞或廣用試紙檢查，確定鹼性不太強再使用。
 * 皂化要用強鹼，成品必須確認沒有殘留過多的強鹼。
+< 八年級/理化/常見的有機化合物
+< 八年級/理化/常見的酸、鹼性物質
 ## 生活中的有機聚合物 | 康軒八下 5-4｜翰林（114學年度）八下5-3
 - 聚合物由許多小分子連接。
 - 天然：澱粉、纖維素、蛋白質。
@@ -1819,6 +1868,7 @@ LESSONS.push(`
 + 飲料瓶希望回收重製，必須受熱能軟化、重新塑形。
 + 熱塑性塑膠的分子是一條條長鏈，受熱時鏈間能滑動而變軟，適合做可回收的飲料瓶。
 * 結構決定性質：網狀耐熱不軟化，長鏈受熱可重塑。
+< 八年級/理化/常見的有機化合物
 ## 力與平衡 | 康軒八下 6-1｜翰林（114學年度）八下6-1
 - 力可改變形狀或運動狀態。
 - 力的三要素：大小、方向、作用點。
@@ -1870,6 +1920,7 @@ LESSONS.push(`
 + B：30 gw 伸長 2 cm，60 gw 伸長 4 cm。
 + 總伸長量＝6＋4＝10 cm。
 * 串接時每條彈簧受到的力都等於所掛的物重，再各自依比例算伸長量。
+< 七年級/數學/正比與反比
 ## 摩擦力 | 康軒八下 6-2｜翰林（114學年度）八下6-2
 - 阻礙相對運動或趨勢。
 - 靜摩擦力隨外力改變，有最大值。
@@ -1921,6 +1972,7 @@ LESSONS.push(`
 + 等速前進時合力為零，動摩擦力＝推力＝20 kgw。
 + 比較：動摩擦力 20 kgw 小於最大靜摩擦力 25 kgw。
 * 「推不動」和「等速前進」都是合力為零，摩擦力都等於推力；箱重 50 kgw 只影響正向力，不是摩擦力的答案。
+< 八年級/理化/力與平衡
 ## 壓力 | 康軒八下 6-3｜翰林（114學年度）八下6-3
 - 壓力 = 垂直力 ÷ 受力面積。
 - 液體壓力隨深度增加。
@@ -1973,6 +2025,8 @@ LESSONS.push(`
 + 大活塞受到相同的壓力 4 kgw/cm²。
 + 大活塞向上的力＝4×500＝2000 kgw。
 * 面積放大 100 倍，力也放大 100 倍；代價是小活塞要推動比大活塞多 100 倍的距離。
+< 八年級/理化/力與平衡
+< 八年級/理化/質量與密度的測量
 ## 浮力 | 康軒八下 6-4｜翰林（114學年度）八下6-4
 - 浮力 = 排開液體的重量（阿基米德）。
 - 浮體：浮力 = 物重。
@@ -2024,6 +2078,8 @@ LESSONS.push(`
 + 密度＝質量÷體積＝270 g÷100 cm³＝2.7 g/cm³。
 + 在酒精中浮力＝100×0.8＝80 gw，讀數＝270－80＝190 gw。
 * 完全沒入時「排開的體積＝物體體積」，這是用浮力求體積、密度的關鍵。
+< 八年級/理化/壓力
+< 八年級/理化/質量與密度的測量
 @九年級/理化/上
 ## 時間的測量 | 康軒九上 1-1｜翰林（114學年度）九上1-1
 - 時間測量利用週期性運動。
@@ -2061,7 +2117,7 @@ LESSONS.push(`
 > 單擺從一端擺到另一端再擺回原處，才叫「一次全擺動」，花的時間叫週期。很多同學把「從左擺到右」就當成一次，結果週期少算一半，這是最常見的錯誤。頻率是每秒擺幾次，頻率＝1÷週期，單位赫茲（Hz）。
 > 伽利略發現：擺角很小時，單擺的週期只和擺長有關，擺長越長、週期越長；和擺錘質量、擺幅大小幾乎無關，這叫單擺的等時性。所以擺幅慢慢變小時，週期仍幾乎不變，擺鐘才能準確計時。
 > 用碼錶只量一次擺動，按錶的反應時間誤差可能有 0.2 秒，跟週期比起來太大。量 20 次全擺動的總時間再除以 20，誤差就被分攤成原來的 1/20，所以實驗都要「測多次、求平均」。
-^ 單擺的一次全擺動：A→B→A，擺長是支點到擺錘中心的距離｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220"><defs><marker id="p9a1" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="100" y1="20" x2="200" y2="20" stroke="#17332b" stroke-width="3"/><line x1="150" y1="20" x2="150" y2="161" stroke="#17332b" stroke-width="1.5"/><line x1="150" y1="20" x2="86.6" y2="155.9" stroke="#146c55" stroke-dasharray="4 3"/><line x1="150" y1="20" x2="213.4" y2="155.9" stroke="#146c55" stroke-dasharray="4 3"/><circle cx="150" cy="170" r="9" fill="#3b7ddd"/><circle cx="86.6" cy="155.9" r="9" fill="none" stroke="#3b7ddd" stroke-width="1.5"/><circle cx="213.4" cy="155.9" r="9" fill="none" stroke="#3b7ddd" stroke-width="1.5"/><text x="156" y="95" font-size="13" fill="#17332b">擺長 L</text><text x="64" y="160" font-size="13" fill="#17332b">A</text><text x="164" y="175" font-size="13" fill="#17332b">O</text><text x="228" y="160" font-size="13" fill="#17332b">B</text><path d="M 92 176 Q 150 206 208 176" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p9a1)"/><text x="40" y="214" font-size="13" fill="#17332b">一次全擺動：A→B→A（回到原處）</text></svg>
+^ 單擺的一次全擺動：A→B→A，擺長是支點到擺錘中心的距離｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220"><defs><marker id="p9a1-u13" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="100" y1="20" x2="200" y2="20" stroke="#17332b" stroke-width="3"/><line x1="150" y1="20" x2="150" y2="161" stroke="#17332b" stroke-width="1.5"/><line x1="150" y1="20" x2="86.6" y2="155.9" stroke="#146c55" stroke-dasharray="4 3"/><line x1="150" y1="20" x2="213.4" y2="155.9" stroke="#146c55" stroke-dasharray="4 3"/><circle cx="150" cy="170" r="9" fill="#3b7ddd"/><circle cx="86.6" cy="155.9" r="9" fill="none" stroke="#3b7ddd" stroke-width="1.5"/><circle cx="213.4" cy="155.9" r="9" fill="none" stroke="#3b7ddd" stroke-width="1.5"/><text x="156" y="95" font-size="13" fill="#17332b">擺長 L</text><text x="64" y="160" font-size="13" fill="#17332b">A</text><text x="164" y="175" font-size="13" fill="#17332b">O</text><text x="228" y="160" font-size="13" fill="#17332b">B</text><path d="M 92 176 Q 150 206 208 176" fill="none" stroke="#c0392b" stroke-width="1.5" marker-end="url(#p9a1-u13)"/><text x="40" y="214" font-size="13" fill="#17332b">一次全擺動：A→B→A（回到原處）</text></svg>
 ! 某單擺 1 分鐘完成 48 次全擺動，它的週期和頻率各是多少？
 + 先把時間換成秒：1 分鐘＝60 秒。
 + 週期＝時間÷次數＝60÷48＝1.25 秒。
@@ -2111,8 +2167,8 @@ LESSONS.push(`
 > 路徑長是實際走過的軌跡長度，只有大小、沒有方向；位移是從起點指向終點的有向線段，有大小也有方向。直線上位移＝末位置−初位置，算出負號表示往負方向，負號不是算錯，也不能丟掉。
 > 兩點之間直線最短，所以位移的大小一定小於或等於路徑長。只有「沿直線、同一方向、不折返」時兩者才相等；只要轉彎或折返，路徑長就比位移大；繞一圈回到原點，路徑長很長，位移卻是 0。
 > 轉直角的題目，起點、轉角、終點剛好形成直角三角形，位移大小用畢氏定理算斜邊。常見錯誤是把兩段直接相加，那其實是路徑長；另外別忘了寫出方向，例如「東偏北」。
-^ 先向東 4 m 再向北 3 m：藍線是路徑長 7 m，紅箭頭是位移 5 m｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215"><defs><marker id="p9a2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker><marker id="p9a3" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker></defs><line x1="40" y1="170" x2="196" y2="170" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a3)"/><line x1="200" y1="170" x2="200" y2="54" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a3)"/><line x1="40" y1="170" x2="196" y2="53" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a2)"/><circle cx="40" cy="170" r="4" fill="#17332b"/><text x="20" y="190" font-size="13" fill="#17332b">起點</text><text x="186" y="42" font-size="13" fill="#17332b">終點</text><text x="100" y="190" font-size="13" fill="#3b7ddd">東 4 m</text><text x="208" y="115" font-size="13" fill="#3b7ddd">北 3 m</text><text x="60" y="100" font-size="13" fill="#c0392b">位移 5 m</text><line x1="265" y1="70" x2="265" y2="36" stroke="#17332b" stroke-width="1.5"/><polygon points="265,26 260,36 270,36" fill="#17332b"/><text x="259" y="20" font-size="13" fill="#17332b">北</text><text x="20" y="208" font-size="13" fill="#17332b">藍線＝路徑長 7 m；紅箭頭＝位移 5 m</text></svg>
-^ 數線上由 x＝2 走到 x＝−3：位移＝末位置−初位置＝−5 m｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110"><defs><marker id="p9a4" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="20" y1="70" x2="345" y2="70" stroke="#17332b" stroke-width="1.5"/><polygon points="350,70 340,65 340,75" fill="#17332b"/><line x1="40" y1="64" x2="40" y2="76" stroke="#17332b"/><line x1="80" y1="64" x2="80" y2="76" stroke="#17332b"/><line x1="120" y1="64" x2="120" y2="76" stroke="#17332b"/><line x1="160" y1="64" x2="160" y2="76" stroke="#17332b"/><line x1="200" y1="62" x2="200" y2="78" stroke="#17332b" stroke-width="2"/><line x1="240" y1="64" x2="240" y2="76" stroke="#17332b"/><line x1="280" y1="64" x2="280" y2="76" stroke="#17332b"/><line x1="320" y1="64" x2="320" y2="76" stroke="#17332b"/><text x="32" y="92" font-size="13" fill="#17332b">−4</text><text x="72" y="92" font-size="13" fill="#17332b">−3</text><text x="112" y="92" font-size="13" fill="#17332b">−2</text><text x="152" y="92" font-size="13" fill="#17332b">−1</text><text x="196" y="92" font-size="13" fill="#17332b">0</text><text x="236" y="92" font-size="13" fill="#17332b">1</text><text x="276" y="92" font-size="13" fill="#17332b">2</text><text x="316" y="92" font-size="13" fill="#17332b">3</text><circle cx="280" cy="70" r="5" fill="#3b7ddd"/><circle cx="80" cy="70" r="5" fill="#c0392b"/><text x="285" y="58" font-size="13" fill="#3b7ddd">初</text><text x="85" y="58" font-size="13" fill="#c0392b">末</text><line x1="280" y1="42" x2="84" y2="42" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a4)"/><text x="60" y="25" font-size="13" fill="#17332b">位移＝（−3）−2＝−5 m（負號表示向左）</text></svg>
+^ 先向東 4 m 再向北 3 m：藍線是路徑長 7 m，紅箭頭是位移 5 m｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215"><defs><marker id="p9a2-u14" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker><marker id="p9a3-u14" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker></defs><line x1="40" y1="170" x2="196" y2="170" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a3-u14)"/><line x1="200" y1="170" x2="200" y2="54" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a3-u14)"/><line x1="40" y1="170" x2="196" y2="53" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a2-u14)"/><circle cx="40" cy="170" r="4" fill="#17332b"/><text x="20" y="190" font-size="13" fill="#17332b">起點</text><text x="186" y="42" font-size="13" fill="#17332b">終點</text><text x="100" y="190" font-size="13" fill="#3b7ddd">東 4 m</text><text x="208" y="115" font-size="13" fill="#3b7ddd">北 3 m</text><text x="60" y="100" font-size="13" fill="#c0392b">位移 5 m</text><line x1="265" y1="70" x2="265" y2="36" stroke="#17332b" stroke-width="1.5"/><polygon points="265,26 260,36 270,36" fill="#17332b"/><text x="259" y="20" font-size="13" fill="#17332b">北</text><text x="20" y="208" font-size="13" fill="#17332b">藍線＝路徑長 7 m；紅箭頭＝位移 5 m</text></svg>
+^ 數線上由 x＝2 走到 x＝−3：位移＝末位置−初位置＝−5 m｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110"><defs><marker id="p9a4-u15" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="20" y1="70" x2="345" y2="70" stroke="#17332b" stroke-width="1.5"/><polygon points="350,70 340,65 340,75" fill="#17332b"/><line x1="40" y1="64" x2="40" y2="76" stroke="#17332b"/><line x1="80" y1="64" x2="80" y2="76" stroke="#17332b"/><line x1="120" y1="64" x2="120" y2="76" stroke="#17332b"/><line x1="160" y1="64" x2="160" y2="76" stroke="#17332b"/><line x1="200" y1="62" x2="200" y2="78" stroke="#17332b" stroke-width="2"/><line x1="240" y1="64" x2="240" y2="76" stroke="#17332b"/><line x1="280" y1="64" x2="280" y2="76" stroke="#17332b"/><line x1="320" y1="64" x2="320" y2="76" stroke="#17332b"/><text x="32" y="92" font-size="13" fill="#17332b">−4</text><text x="72" y="92" font-size="13" fill="#17332b">−3</text><text x="112" y="92" font-size="13" fill="#17332b">−2</text><text x="152" y="92" font-size="13" fill="#17332b">−1</text><text x="196" y="92" font-size="13" fill="#17332b">0</text><text x="236" y="92" font-size="13" fill="#17332b">1</text><text x="276" y="92" font-size="13" fill="#17332b">2</text><text x="316" y="92" font-size="13" fill="#17332b">3</text><circle cx="280" cy="70" r="5" fill="#3b7ddd"/><circle cx="80" cy="70" r="5" fill="#c0392b"/><text x="285" y="58" font-size="13" fill="#3b7ddd">初</text><text x="85" y="58" font-size="13" fill="#c0392b">末</text><line x1="280" y1="42" x2="84" y2="42" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a4-u15)"/><text x="60" y="25" font-size="13" fill="#17332b">位移＝（−3）−2＝−5 m（負號表示向左）</text></svg>
 ! 小華在直線上由 x＝−2 m 走到 x＝6 m，再往回走到 x＝3 m。路徑長和位移各是多少？
 + 第一段走了 6−（−2）＝8 m。
 + 第二段由 6 走回 3，走了 3 m。
@@ -2126,6 +2182,7 @@ LESSONS.push(`
 + 位移大小＝√（7²＋7²）＝√98＝7√2≈9.9 m。
 + 位移 9.9 m 比路徑長 33 m 小很多。
 * 位移只看起點到終點的直線，圓周彎曲的部分不算。
+< 七年級/數學/負數與數線
 ## 速率與速度 | 康軒九上 1-3｜翰林（114學年度）九上1-3
 - 平均速率 = 路徑長 ÷ 時間。
 - 平均速度 = 位移 ÷ 時間。
@@ -2177,6 +2234,8 @@ LESSONS.push(`
 + 平均速率＝1800÷1200＝1.5 m/s。
 + 平均速度＝600÷1200＝0.5 m/s，方向向東。
 * 速率用路徑長、速度用位移；停下來的時間也算在總時間裡。
+< 九年級/理化/位移與路徑長
+< 九年級/理化/時間的測量
 ## 加速度與等加速度運動 | 康軒九上 1-4｜翰林（114學年度）九上1-4
 - a = Δv ÷ t。
 - v-t 圖斜率是加速度，面積是位移。
@@ -2227,6 +2286,8 @@ LESSONS.push(`
 + 位移＝三角形＋長方形＋三角形＝4×12÷2＋6×12＋3×12÷2。
 + ＝24＋72＋18＝114 m。
 * v-t 圖要分段看：每段斜率求加速度，面積加總求位移。
+< 九年級/理化/速率與速度
+< 八年級/數學/函數與函數圖形
 ## 牛頓第一運動定律 | 康軒九上 2-1｜翰林（114學年度）九上2-1
 - 合力為零時靜者恆靜、動者等速直線。
 - 慣性：保持原狀態的性質。
@@ -2263,7 +2324,7 @@ LESSONS.push(`
 > 牛頓把它整理成第一運動定律，也叫慣性定律：物體不受外力或所受合力為零時，靜止的保持靜止，運動的保持等速度直線運動。重點是「合力為零」不一定靜止，也可能正在等速直線前進。
 > 物體保持原來運動狀態的性質叫慣性。慣性大小只由質量決定，質量越大越難改變運動狀態；和速度快慢、體積、顏色無關。很多同學以為跑得快慣性就大，其實只是要停下需要比較久，慣性本身沒有改變。
 > 生活中的慣性：公車急煞，腳隨車停，上半身繼續向前而前傾；公車突然起動，人向後倒；抽桌巾時動作快，杯子來不及跟著動。安全帶、頭枕就是用來避免身體因慣性而撞傷。
-^ 伽利略斜面實驗：另一邊越平緩滾得越遠，水平又無摩擦就一直滾下去｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170"><defs><marker id="p9a5" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="10" y1="40" x2="350" y2="40" stroke="#17332b" stroke-dasharray="4 3"/><text x="296" y="34" font-size="13" fill="#17332b">同高度</text><line x1="20" y1="40" x2="110" y2="130" stroke="#17332b" stroke-width="2"/><line x1="110" y1="130" x2="350" y2="130" stroke="#17332b" stroke-width="2"/><line x1="110" y1="130" x2="160" y2="40" stroke="#146c55" stroke-width="2"/><line x1="110" y1="130" x2="260" y2="40" stroke="#3b7ddd" stroke-width="2"/><circle cx="24" cy="34" r="6" fill="#c0392b"/><text x="154" y="34" font-size="13" fill="#146c55">陡</text><text x="252" y="34" font-size="13" fill="#3b7ddd">緩</text><line x1="180" y1="145" x2="340" y2="145" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a5)"/><text x="150" y="164" font-size="13" fill="#c0392b">沒有摩擦：一直滾下去</text></svg>
+^ 伽利略斜面實驗：另一邊越平緩滾得越遠，水平又無摩擦就一直滾下去｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170"><defs><marker id="p9a5-u16" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="10" y1="40" x2="350" y2="40" stroke="#17332b" stroke-dasharray="4 3"/><text x="296" y="34" font-size="13" fill="#17332b">同高度</text><line x1="20" y1="40" x2="110" y2="130" stroke="#17332b" stroke-width="2"/><line x1="110" y1="130" x2="350" y2="130" stroke="#17332b" stroke-width="2"/><line x1="110" y1="130" x2="160" y2="40" stroke="#146c55" stroke-width="2"/><line x1="110" y1="130" x2="260" y2="40" stroke="#3b7ddd" stroke-width="2"/><circle cx="24" cy="34" r="6" fill="#c0392b"/><text x="154" y="34" font-size="13" fill="#146c55">陡</text><text x="252" y="34" font-size="13" fill="#3b7ddd">緩</text><line x1="180" y1="145" x2="340" y2="145" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a5-u16)"/><text x="150" y="164" font-size="13" fill="#c0392b">沒有摩擦：一直滾下去</text></svg>
 ! 用力拍打掛著的棉被，灰塵為什麼會掉下來？
 + 拍打時，棉被受力突然被打動。
 + 灰塵原本靜止，因慣性要保持靜止。
@@ -2277,6 +2338,8 @@ LESSONS.push(`
 + 物資下落的這段時間仍一直往前移動。
 + 要命中目標，必須在飛到目標正上方「之前」就投下。
 * 水平方向合力為零就保持等速；垂直方向另外受重力而落下。
+< 八年級/理化/力與平衡
+< 九年級/理化/加速度與等加速度運動
 ## 牛頓第二運動定律 | 康軒九上 2-2｜翰林（114學年度）九上2-2
 - F = ma。
 - 加速度與合力同方向。
@@ -2313,7 +2376,7 @@ LESSONS.push(`
 > 力的單位是牛頓（N）：使 1 kg 的物體產生 1 m/s² 加速度所需的力，就是 1 N，也就是 1 N＝1 kg·m/s²。代公式前要先把單位換好：質量用 kg、加速度用 m/s²，算出來的力才是牛頓。
 > 公式裡的 F 是「合力」，不是其中某一個力。解題第一步：畫出物體受到的每個力，同方向相加、反方向相減，求出合力，再用 a＝F÷m。最常見的錯誤是只拿推力去除以質量，忘了扣掉摩擦力。
 > 質量是物體所含物質的多少，到哪裡都不變，單位 kg；重量是地球對物體的引力，W＝mg，單位牛頓。同一個人到月球，質量不變，重量約剩地球上的六分之一，因為月球的重力加速度比較小。
-^ 先求合力再求加速度：推力 10 N 向右、摩擦力 4 N 向左｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140"><defs><marker id="p9a6" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker><marker id="p9a7" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><text x="20" y="30" font-size="13" fill="#17332b">合力＝10−4＝6 N 向右，a＝6÷2＝3 m/s²</text><line x1="20" y1="100" x2="320" y2="100" stroke="#17332b" stroke-width="2"/><rect x="130" y="60" width="80" height="40" fill="none" stroke="#17332b" stroke-width="2"/><text x="156" y="85" font-size="13" fill="#17332b">2 kg</text><line x1="40" y1="80" x2="124" y2="80" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a6)"/><text x="40" y="72" font-size="13" fill="#3b7ddd">推力 10 N</text><line x1="200" y1="114" x2="126" y2="114" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a7)"/><text x="212" y="118" font-size="13" fill="#c0392b">摩擦力 4 N</text></svg>
+^ 先求合力再求加速度：推力 10 N 向右、摩擦力 4 N 向左｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140"><defs><marker id="p9a6-u17" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker><marker id="p9a7-u17" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><text x="20" y="30" font-size="13" fill="#17332b">合力＝10−4＝6 N 向右，a＝6÷2＝3 m/s²</text><line x1="20" y1="100" x2="320" y2="100" stroke="#17332b" stroke-width="2"/><rect x="130" y="60" width="80" height="40" fill="none" stroke="#17332b" stroke-width="2"/><text x="156" y="85" font-size="13" fill="#17332b">2 kg</text><line x1="40" y1="80" x2="124" y2="80" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a6-u17)"/><text x="40" y="72" font-size="13" fill="#3b7ddd">推力 10 N</text><line x1="200" y1="114" x2="126" y2="114" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a7-u17)"/><text x="212" y="118" font-size="13" fill="#c0392b">摩擦力 4 N</text></svg>
 ! 質量 3 kg 的物體原本靜止，受 12 N 的水平合力作用 4 秒，4 秒末的速度多大？
 + a＝F÷m＝12÷3＝4 m/s²。
 + 由靜止開始，每秒速度增加 4 m/s。
@@ -2326,6 +2389,8 @@ LESSONS.push(`
 + 載貨後 a＝6000÷1500＝4 m/s²。
 + 停下所需時間＝20÷4＝5 秒。
 * 質量變大，同樣的力產生的加速度變小，所以要更久才停得下來。
+< 九年級/理化/牛頓第一運動定律
+< 九年級/理化/加速度與等加速度運動
 ## 牛頓第三運動定律 | 康軒九上 2-3｜翰林（114學年度）九上2-3
 - 作用力與反作用力等大反向。
 - 作用在不同物體上。
@@ -2362,7 +2427,7 @@ LESSONS.push(`
 > 最重要的觀念：作用力與反作用力作用在「不同物體」上，所以不能互相抵消。例如書壓桌子（作用在桌上）和桌子支撐書（作用在書上）是一對；而書的重量和桌子對書的支撐力都作用在書上，它們是一對平衡力，不是作用力與反作用力。
 > 兩邊受的力一樣大，結果卻可能差很多，因為加速度＝力÷質量。兩個滑冰者互推，受力相等，質量小的加速度大，退得比較快；開槍時子彈和槍受力相等，子彈質量小所以飛得很快，槍只會向後座。
 > 生活中的例子：走路時腳向後推地，地向前推人；游泳向後划水，水把人往前推；火箭向後噴出氣體，氣體向前推火箭，所以在沒有空氣的太空也能加速。很多人以為火箭是推空氣前進，這是錯的。
-^ 甲、乙互推：兩人受力一樣是 100 N，方向相反，作用在不同人身上｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160"><defs><marker id="p9a8" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><text x="10" y="20" font-size="13" fill="#17332b">甲推乙、乙推甲：大小相等、方向相反</text><text x="10" y="38" font-size="13" fill="#17332b">作用在不同人身上，不能互相抵消</text><line x1="10" y1="130" x2="310" y2="130" stroke="#17332b" stroke-width="2"/><rect x="90" y="50" width="50" height="80" fill="none" stroke="#146c55" stroke-width="2"/><rect x="140" y="80" width="36" height="50" fill="none" stroke="#3b7ddd" stroke-width="2"/><text x="108" y="95" font-size="13" fill="#146c55">甲</text><text x="151" y="110" font-size="13" fill="#3b7ddd">乙</text><text x="96" y="148" font-size="13" fill="#146c55">50 kg</text><text x="142" y="148" font-size="13" fill="#3b7ddd">25 kg</text><line x1="88" y1="90" x2="34" y2="90" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a8)"/><text x="40" y="82" font-size="13" fill="#c0392b">100 N</text><line x1="178" y1="105" x2="232" y2="105" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a8)"/><text x="190" y="97" font-size="13" fill="#c0392b">100 N</text></svg>
+^ 甲、乙互推：兩人受力一樣是 100 N，方向相反，作用在不同人身上｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160"><defs><marker id="p9a8-u18" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><text x="10" y="20" font-size="13" fill="#17332b">甲推乙、乙推甲：大小相等、方向相反</text><text x="10" y="38" font-size="13" fill="#17332b">作用在不同人身上，不能互相抵消</text><line x1="10" y1="130" x2="310" y2="130" stroke="#17332b" stroke-width="2"/><rect x="90" y="50" width="50" height="80" fill="none" stroke="#146c55" stroke-width="2"/><rect x="140" y="80" width="36" height="50" fill="none" stroke="#3b7ddd" stroke-width="2"/><text x="108" y="95" font-size="13" fill="#146c55">甲</text><text x="151" y="110" font-size="13" fill="#3b7ddd">乙</text><text x="96" y="148" font-size="13" fill="#146c55">50 kg</text><text x="142" y="148" font-size="13" fill="#3b7ddd">25 kg</text><line x1="88" y1="90" x2="34" y2="90" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a8-u18)"/><text x="40" y="82" font-size="13" fill="#c0392b">100 N</text><line x1="178" y1="105" x2="232" y2="105" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a8-u18)"/><text x="190" y="97" font-size="13" fill="#c0392b">100 N</text></svg>
 ! 甲（50 kg）和乙（25 kg）站在溜冰場上互推，甲推乙的力是 100 N。乙推甲的力多大？兩人的加速度各是多少？
 + 乙推甲的力是反作用力，大小也是 100 N，方向相反。
 + 甲的加速度＝100÷50＝2 m/s²。
@@ -2375,6 +2440,8 @@ LESSONS.push(`
 + 作用在「書」上的力只有兩個：重力 5 N 向下、支撐力 5 N 向上。
 + （3）這兩個力作用在同一物體上、合力為零，是一對平衡力。
 * 判斷法：作用力與反作用力是「主角互換」（甲對乙、乙對甲）；平衡力則作用在同一物體上。
+< 八年級/理化/力與平衡
+< 九年級/理化/牛頓第二運動定律
 ## 圓周運動與萬有引力 | 康軒九上 2-4｜翰林（114學年度）九上2-4
 - 等速圓周運動速度方向不斷改變。
 - 有向心加速度，需要向心力。
@@ -2411,7 +2478,7 @@ LESSONS.push(`
 > 由 F＝ma，有向心加速度就要有指向圓心的合力，叫向心力。向心力不是一種新的力，而是由其他力提供：甩球時是繩子的拉力，汽車轉彎是地面的摩擦力，月球繞地球是地球的引力。一旦向心力消失，物體就沿切線方向直線飛出。
 > 牛頓想到：讓蘋果落地的力，和讓月球繞著地球轉的力，是同一種力，叫萬有引力。任何兩個物體之間都互相吸引，引力大小和兩物體質量的乘積成正比，和兩物體距離的平方成反比。
 > 「平方反比」要小心算：距離變 2 倍，引力變 1/2²＝1/4；距離變 3 倍，引力變 1/9。質量看「乘積」：一個質量變 2 倍，引力就 2 倍；兩個都變 2 倍，就是 2×2＝4 倍。物體的重量，其實就是地球對它的萬有引力。
-^ 等速圓周運動：速度沿切線，向心力指向圓心｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220"><defs><marker id="p9a9" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker><marker id="p9a10" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><circle cx="150" cy="115" r="75" fill="none" stroke="#17332b" stroke-width="1.5"/><circle cx="150" cy="115" r="3" fill="#17332b"/><text x="136" y="135" font-size="13" fill="#17332b">圓心</text><circle cx="150" cy="40" r="6" fill="#146c55"/><line x1="150" y1="40" x2="221" y2="40" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a9)"/><text x="228" y="44" font-size="13" fill="#3b7ddd">速度（切線）</text><line x1="150" y1="40" x2="150" y2="81" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a10)"/><text x="156" y="72" font-size="13" fill="#c0392b">向心力</text><circle cx="75" cy="115" r="6" fill="#146c55"/><line x1="75" y1="115" x2="75" y2="49" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a9)"/><line x1="75" y1="115" x2="116" y2="115" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a10)"/><text x="82" y="108" font-size="13" fill="#c0392b">向心力</text><text x="10" y="212" font-size="13" fill="#17332b">速度方向一直改變，向心力始終指向圓心</text></svg>
+^ 等速圓周運動：速度沿切線，向心力指向圓心｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220"><defs><marker id="p9a9-u19" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker><marker id="p9a10-u19" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><circle cx="150" cy="115" r="75" fill="none" stroke="#17332b" stroke-width="1.5"/><circle cx="150" cy="115" r="3" fill="#17332b"/><text x="136" y="135" font-size="13" fill="#17332b">圓心</text><circle cx="150" cy="40" r="6" fill="#146c55"/><line x1="150" y1="40" x2="221" y2="40" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a9-u19)"/><text x="228" y="44" font-size="13" fill="#3b7ddd">速度（切線）</text><line x1="150" y1="40" x2="150" y2="81" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a10-u19)"/><text x="156" y="72" font-size="13" fill="#c0392b">向心力</text><circle cx="75" cy="115" r="6" fill="#146c55"/><line x1="75" y1="115" x2="75" y2="49" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a9-u19)"/><line x1="75" y1="115" x2="116" y2="115" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a10-u19)"/><text x="82" y="108" font-size="13" fill="#c0392b">向心力</text><text x="10" y="212" font-size="13" fill="#17332b">速度方向一直改變，向心力始終指向圓心</text></svg>
 ! 甲、乙兩物體間的萬有引力為 F。若甲的質量變為 3 倍，兩者的距離也變為 3 倍，引力變為多少？
 + 質量部分：甲 3 倍、乙不變，乘積變 3 倍。
 + 距離部分：距離 3 倍，引力變 1/3²＝1/9。
@@ -2425,6 +2492,8 @@ LESSONS.push(`
 + 引力＝720×1/4＝180 N。
 + 質量是物質的量，不隨位置改變。
 * 萬有引力的距離要從「地心」算起，不是從地面算。
+< 九年級/理化/牛頓第二運動定律
+< 九年級/理化/速率與速度
 ## 功與功率 | 康軒九上 3-1｜翰林（114學年度）九上3-1
 - 功 = 力 × 力方向的位移。
 - 力與位移垂直不作功。
@@ -2461,7 +2530,7 @@ LESSONS.push(`
 > 力和移動方向垂直時，這個力不作功。手提書包水平走路，手的力向上、書包水平移動，所以手對書包不作功；物體在水平地面滑動，重力向下也不作功。等速舉起物體時，施力等於重量，功＝重量×上升高度。
 > 功率描述作功的快慢：功率＝功÷時間，P＝W÷t，單位瓦特（W），1 W＝每秒 1 焦耳。兩個人把同樣的箱子搬上同樣的樓層，作的功一樣，動作快的人功率比較大。注意功的符號 W 和瓦特的符號 W 很容易混淆。
 > 反過來，功＝功率×時間。100 W 的燈泡亮 10 秒，用掉 1000 J 的電能。計算時要統一單位：時間用秒、距離用公尺、力用牛頓；題目給公斤時，要先用重量＝質量×9.8 換成牛頓再算。
-^ 左：力和位移同方向，W＝F×S；右：力和位移垂直，W＝0｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 165"><defs><marker id="p9a11" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker><marker id="p9a12" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="10" y1="110" x2="170" y2="110" stroke="#17332b" stroke-width="2"/><rect x="60" y="70" width="40" height="40" fill="none" stroke="#17332b" stroke-width="2"/><line x1="15" y1="90" x2="54" y2="90" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a11)"/><text x="22" y="84" font-size="13" fill="#3b7ddd">F</text><line x1="60" y1="130" x2="144" y2="130" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a12)"/><text x="153" y="134" font-size="13" fill="#c0392b">S</text><text x="50" y="155" font-size="13" fill="#17332b">W＝F×S</text><line x1="180" y1="20" x2="180" y2="150" stroke="#146c55" stroke-dasharray="4 3"/><line x1="190" y1="110" x2="350" y2="110" stroke="#17332b" stroke-width="2"/><rect x="230" y="70" width="40" height="30" fill="none" stroke="#17332b" stroke-width="2"/><line x1="250" y1="70" x2="250" y2="36" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a11)"/><text x="256" y="44" font-size="13" fill="#3b7ddd">F（向上）</text><line x1="230" y1="130" x2="324" y2="130" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a12)"/><text x="333" y="134" font-size="13" fill="#c0392b">S</text><text x="200" y="155" font-size="13" fill="#17332b">力與位移垂直：W＝0</text></svg>
+^ 左：力和位移同方向，W＝F×S；右：力和位移垂直，W＝0｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 165"><defs><marker id="p9a11-u20" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b7ddd"/></marker><marker id="p9a12-u20" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="10" y1="110" x2="170" y2="110" stroke="#17332b" stroke-width="2"/><rect x="60" y="70" width="40" height="40" fill="none" stroke="#17332b" stroke-width="2"/><line x1="15" y1="90" x2="54" y2="90" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a11-u20)"/><text x="22" y="84" font-size="13" fill="#3b7ddd">F</text><line x1="60" y1="130" x2="144" y2="130" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a12-u20)"/><text x="153" y="134" font-size="13" fill="#c0392b">S</text><text x="50" y="155" font-size="13" fill="#17332b">W＝F×S</text><line x1="180" y1="20" x2="180" y2="150" stroke="#146c55" stroke-dasharray="4 3"/><line x1="190" y1="110" x2="350" y2="110" stroke="#17332b" stroke-width="2"/><rect x="230" y="70" width="40" height="30" fill="none" stroke="#17332b" stroke-width="2"/><line x1="250" y1="70" x2="250" y2="36" stroke="#3b7ddd" stroke-width="2" marker-end="url(#p9a11-u20)"/><text x="256" y="44" font-size="13" fill="#3b7ddd">F（向上）</text><line x1="230" y1="130" x2="324" y2="130" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a12-u20)"/><text x="333" y="134" font-size="13" fill="#c0392b">S</text><text x="200" y="155" font-size="13" fill="#17332b">力與位移垂直：W＝0</text></svg>
 ! 質量 40 kg 的小英花 6 秒爬上 3 m 高的樓梯，她克服重力作功多少？功率多少？（g＝9.8 m/s²）
 + 重量＝mg＝40×9.8＝392 N。
 + 功＝重量×上升高度＝392×3＝1176 J。
@@ -2474,6 +2543,8 @@ LESSONS.push(`
 + 乙：P＝98÷2＝49 W。
 + 甲作的功較多（100 J＞98 J），但乙的功率較大（49 W＞25 W）。
 * 功看「做了多少」，功率看「做得多快」，兩者要分開比較。
+< 九年級/理化/牛頓第二運動定律
+< 九年級/理化/位移與路徑長
 ## 動能、位能與能量守恆 | 康軒九上 3-2｜翰林（114學年度）九上3-2
 - 動能 = 1/2 × mv²。
 - 重力位能 = mgh。
@@ -2524,6 +2595,7 @@ LESSONS.push(`
 + 動能＝0.2×10×0.2＝0.4 J，½×0.2×v²＝0.4，v²＝4。
 + v＝2 m/s。
 * 力學能守恆時，看「下降了多少高度」，就知道動能增加多少。
+< 九年級/理化/功與功率
 ## 槓桿原理與靜力平衡 | 康軒九上 3-3｜翰林（114學年度）九上3-3
 - 力矩 = 力 × 力臂。
 - 力臂是支點到力作用線的垂直距離。
@@ -2560,7 +2632,7 @@ LESSONS.push(`
 > 力臂是「支點到力作用線的垂直距離」，不是支點到施力點的距離。力垂直於桿子時，兩者剛好相等；力斜著施，力臂就變短；力的作用線通過支點時，力臂為 0，力矩也是 0，所以推門軸是推不開門的。
 > 槓桿平衡時，使槓桿順時針轉的力矩和使它逆時針轉的力矩相等：F₁×L₁＝F₂×L₂。翹翹板上重的人坐近、輕的人坐遠就能平衡。解題時先找支點，標出每個力的力臂，再把順時針、逆時針兩邊的力矩分別相加。
 > 物體靜止不動、也不轉動，叫靜力平衡，要同時滿足兩個條件：合力為零（不移動）、合力矩為零（不轉動）。物體越穩定，通常重心越低、底面積越大；重心的鉛垂線只要落在底面範圍內，物體就不會倒。
-^ 槓桿平衡：30 N×2 m＝20 N×3 m，兩邊力矩都是 60 N·m｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185"><defs><marker id="p9a13" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="40" y1="90" x2="300" y2="90" stroke="#17332b" stroke-width="4"/><polygon points="160,92 148,116 172,116" fill="#146c55"/><line x1="130" y1="116" x2="190" y2="116" stroke="#17332b" stroke-width="2"/><line x1="80" y1="30" x2="80" y2="82" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a13)"/><text x="86" y="45" font-size="13" fill="#c0392b">30 N</text><line x1="280" y1="30" x2="280" y2="82" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a13)"/><text x="286" y="45" font-size="13" fill="#c0392b">20 N</text><line x1="80" y1="135" x2="280" y2="135" stroke="#3b7ddd" stroke-width="1.5"/><line x1="80" y1="129" x2="80" y2="141" stroke="#3b7ddd" stroke-width="1.5"/><line x1="160" y1="129" x2="160" y2="141" stroke="#3b7ddd" stroke-width="1.5"/><line x1="280" y1="129" x2="280" y2="141" stroke="#3b7ddd" stroke-width="1.5"/><text x="110" y="153" font-size="13" fill="#3b7ddd">2 m</text><text x="212" y="153" font-size="13" fill="#3b7ddd">3 m</text><text x="20" y="178" font-size="13" fill="#17332b">逆時針 30×2＝60，順時針 20×3＝60（N·m）</text></svg>
+^ 槓桿平衡：30 N×2 m＝20 N×3 m，兩邊力矩都是 60 N·m｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 185"><defs><marker id="p9a13-u21" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="40" y1="90" x2="300" y2="90" stroke="#17332b" stroke-width="4"/><polygon points="160,92 148,116 172,116" fill="#146c55"/><line x1="130" y1="116" x2="190" y2="116" stroke="#17332b" stroke-width="2"/><line x1="80" y1="30" x2="80" y2="82" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a13-u21)"/><text x="86" y="45" font-size="13" fill="#c0392b">30 N</text><line x1="280" y1="30" x2="280" y2="82" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a13-u21)"/><text x="286" y="45" font-size="13" fill="#c0392b">20 N</text><line x1="80" y1="135" x2="280" y2="135" stroke="#3b7ddd" stroke-width="1.5"/><line x1="80" y1="129" x2="80" y2="141" stroke="#3b7ddd" stroke-width="1.5"/><line x1="160" y1="129" x2="160" y2="141" stroke="#3b7ddd" stroke-width="1.5"/><line x1="280" y1="129" x2="280" y2="141" stroke="#3b7ddd" stroke-width="1.5"/><text x="110" y="153" font-size="13" fill="#3b7ddd">2 m</text><text x="212" y="153" font-size="13" fill="#3b7ddd">3 m</text><text x="20" y="178" font-size="13" fill="#17332b">逆時針 30×2＝60，順時針 20×3＝60（N·m）</text></svg>
 ! 用長 0.25 m 的扳手鎖螺絲，在末端垂直施力 40 N，力矩多大？若改握在離螺絲 0.2 m 處，要產生相同的力矩，需施力多少？
 + 力矩＝40×0.25＝10 N·m。
 + 改握 0.2 m 處，力臂變成 0.2 m。
@@ -2573,6 +2645,8 @@ LESSONS.push(`
 + 平衡：F×0.5＝26，F＝52 N。
 + 合力為零：支點向上的力＝50＋30＋52＝132 N。
 * 同一邊的力矩要相加；靜力平衡還要用「合力為零」求支點受的力。
+< 八年級/理化/力與平衡
+< 七年級/數學/比例式
 ## 簡單機械 | 康軒九上 3-4｜翰林（114學年度）九上3-4
 - 槓桿、滑輪、輪軸、斜面、螺旋。
 - 省力必費時（距離長），功不省。
@@ -2609,7 +2683,7 @@ LESSONS.push(`
 > 槓桿依施力臂和抗力臂比較：施力臂較長的省力、費時，例如開瓶器、胡桃鉗、剪鐵皮的剪刀；施力臂較短的費力、省時，例如筷子、鑷子、釣竿；兩臂相等的不省力也不費力，例如天平。判斷時一定要先找出支點。
 > 定滑輪的軸固定不動，像等臂槓桿，不省力，只改變施力方向，例如旗桿頂的滑輪。動滑輪的軸跟著物體上升，物體由兩段繩子分擔，理想時施力只要物重的一半，但手要拉的繩長是物體上升高度的 2 倍。
 > 輪軸是大輪和小軸一起轉動，施力在大輪上就省力，例如喇叭鎖、方向盤、螺絲起子。斜面把物體推上同樣高度時，斜面越長越平緩越省力，理想時「施力×斜面長＝物重×高度」。螺旋可看成繞在圓柱上的斜面，螺紋越密越省力。
-^ 定滑輪只改變方向；動滑輪省一半力，但繩要拉 2 倍長｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215"><defs><marker id="p9a14" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="10" y1="15" x2="350" y2="15" stroke="#17332b" stroke-width="3"/><line x1="90" y1="15" x2="90" y2="45" stroke="#17332b" stroke-width="2"/><circle cx="90" cy="60" r="15" fill="none" stroke="#146c55" stroke-width="2"/><line x1="75" y1="60" x2="75" y2="150" stroke="#17332b" stroke-width="1.5"/><rect x="60" y="150" width="30" height="26" fill="none" stroke="#17332b" stroke-width="2"/><text x="20" y="168" font-size="13" fill="#17332b">100 N</text><line x1="105" y1="60" x2="105" y2="134" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a14)"/><text x="110" y="135" font-size="13" fill="#c0392b">F＝100 N</text><text x="10" y="205" font-size="12" fill="#17332b">定滑輪：不省力，改變方向</text><line x1="215" y1="15" x2="215" y2="120" stroke="#17332b" stroke-width="1.5"/><circle cx="230" cy="120" r="15" fill="none" stroke="#146c55" stroke-width="2"/><line x1="245" y1="120" x2="245" y2="51" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a14)"/><text x="252" y="60" font-size="13" fill="#c0392b">F＝50 N</text><line x1="230" y1="135" x2="230" y2="150" stroke="#17332b" stroke-width="2"/><rect x="210" y="150" width="40" height="26" fill="none" stroke="#17332b" stroke-width="2"/><text x="258" y="168" font-size="13" fill="#17332b">100 N</text><text x="180" y="205" font-size="12" fill="#17332b">動滑輪：省一半力，繩拉 2 倍長</text></svg>
+^ 定滑輪只改變方向；動滑輪省一半力，但繩要拉 2 倍長｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215"><defs><marker id="p9a14-u22" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c0392b"/></marker></defs><line x1="10" y1="15" x2="350" y2="15" stroke="#17332b" stroke-width="3"/><line x1="90" y1="15" x2="90" y2="45" stroke="#17332b" stroke-width="2"/><circle cx="90" cy="60" r="15" fill="none" stroke="#146c55" stroke-width="2"/><line x1="75" y1="60" x2="75" y2="150" stroke="#17332b" stroke-width="1.5"/><rect x="60" y="150" width="30" height="26" fill="none" stroke="#17332b" stroke-width="2"/><text x="20" y="168" font-size="13" fill="#17332b">100 N</text><line x1="105" y1="60" x2="105" y2="134" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a14-u22)"/><text x="110" y="135" font-size="13" fill="#c0392b">F＝100 N</text><text x="10" y="205" font-size="12" fill="#17332b">定滑輪：不省力，改變方向</text><line x1="215" y1="15" x2="215" y2="120" stroke="#17332b" stroke-width="1.5"/><circle cx="230" cy="120" r="15" fill="none" stroke="#146c55" stroke-width="2"/><line x1="245" y1="120" x2="245" y2="51" stroke="#c0392b" stroke-width="2" marker-end="url(#p9a14-u22)"/><text x="252" y="60" font-size="13" fill="#c0392b">F＝50 N</text><line x1="230" y1="135" x2="230" y2="150" stroke="#17332b" stroke-width="2"/><rect x="210" y="150" width="40" height="26" fill="none" stroke="#17332b" stroke-width="2"/><text x="258" y="168" font-size="13" fill="#17332b">100 N</text><text x="180" y="205" font-size="12" fill="#17332b">動滑輪：省一半力，繩拉 2 倍長</text></svg>
 ! 輪軸的輪半徑 30 cm、軸半徑 5 cm，水桶掛在軸上重 120 N。在輪上至少要施力多少才能提起水桶（不計摩擦）？
 + 輪軸可看成槓桿：支點在中心，施力臂＝輪半徑，抗力臂＝軸半徑。
 + F×30＝120×5。
@@ -2622,6 +2696,8 @@ LESSONS.push(`
 + 檢查功：150×4＝600 J＝300×2，功沒有省下來。
 + （2）繩子要同時拉起重物和動滑輪：（300＋20）÷2＝160 N。
 * 定滑輪只改變方向，省力靠動滑輪；動滑輪本身的重量也要算進去。
+< 九年級/理化/槓桿原理與靜力平衡
+< 九年級/理化/功與功率
 ## 靜電現象 | 康軒九上 4-1｜翰林（114學年度）九上4-1
 - 摩擦起電是電子轉移。
 - 同性相斥、異性相吸。
@@ -2672,6 +2748,7 @@ LESSONS.push(`
 + 再移走塑膠棒，剩下的正電分布到整顆球上。
 + 所以金屬球帶正電，和塑膠棒的電性相反。
 * 感應起電得到的電性和帶電體相反；若順序顛倒（先移走棒再放開手），電子會流回來，球就不帶電。
+< 八年級/理化/元素週期表
 ## 電流 | 康軒九上 4-2｜翰林（114學年度）九上4-2
 - 電流 I = Q ÷ t。
 - 單位安培。
@@ -2721,6 +2798,7 @@ LESSONS.push(`
 + 乙兩端仍接在電池兩端，電壓不變，電流仍是 0.7 A。
 + 總電流＝0＋0.7＝0.7 A。
 * 並聯的各分路互不影響，這就是家裡電器都用並聯的原因。
+< 九年級/理化/靜電現象
 ## 電壓 | 康軒九上 4-3｜翰林（114學年度）九上4-3
 - 電壓是單位電量獲得或消耗的能量。
 - 單位伏特。
@@ -2770,6 +2848,7 @@ LESSONS.push(`
 + L3 和這一組並聯，兩端直接接在電源上，電壓＝6 V。
 + 消耗電能＝電壓×電量＝2.5×2＝5 J。
 * 串聯分電壓、並聯同電壓；電壓就是每庫侖電荷的能量。
+< 九年級/理化/電流
 ## 電阻與歐姆定律 | 康軒九上 4-4｜翰林（114學年度）九上4-4
 - V = IR。
 - 電阻單位歐姆。
@@ -2820,6 +2899,8 @@ LESSONS.push(`
 + 總電阻＝12÷6＝2 Ω。
 + 2 Ω 比 3 Ω、6 Ω 都小，符合並聯總電阻較小的規則。
 * 並聯時先用「電壓相同」分別求各分路電流，再相加，最後反推總電阻。
+< 九年級/理化/電壓
+< 七年級/數學/正比與反比
 @九年級/理化/下
 ## 電流的熱效應與電能 | 康軒九下 1-1｜翰林（114學年度）九下1-1
 - 電流通過電阻產生熱。
@@ -2871,6 +2952,8 @@ LESSONS.push(`
 + 功率：P＝IV＝220×10＝2200 W，是額定功率的 4 倍。
 + 遠超過額定功率，電器會過熱甚至燒毀。
 * 電阻不變時 P＝V²/R，電壓變 2 倍，功率就變 2²＝4 倍。
+< 九年級/理化/電阻與歐姆定律
+< 九年級/理化/功與功率
 ## 電與生活 | 康軒九下 1-2｜翰林（114學年度）九下1-2
 - 家用電路電器並聯。
 - 臺灣常見 110 V、220 V。
@@ -2921,6 +3004,7 @@ LESSONS.push(`
 + 加開 1200 W：總功率 2310 W，總電流＝2310÷110＝21 A。
 + 21 A＞20 A，無熔絲開關會跳脫斷電。
 * 先把電流上限換成功率上限，再和總功率比較，就能快速判斷會不會超載。
+< 九年級/理化/電流的熱效應與電能
 ## 電池 | 康軒九下 1-3｜翰林（114學年度）九下1-3
 - 化學能轉電能。
 - 鋅銅電池：鋅氧化、銅離子還原。
@@ -2970,6 +3054,8 @@ LESSONS.push(`
 + 兩金屬活性相差越大，電池電壓越大。
 + 鎂和銅相差最多，所以甲組電壓最大，丙組最小。
 * 判斷電池先比活性：活性大的當負極，兩極活性差距越大，電壓越大。
+< 八年級/理化/氧化與還原反應
+< 九年級/理化/電壓
 ## 電流的化學效應 | 康軒九下 1-4｜翰林（114學年度）九下1-4
 - 電解：電能引起化學反應。
 - 電解水：負極氫、正極氧，體積比 2：1。
@@ -3020,6 +3106,8 @@ LESSONS.push(`
 + Cu²⁺ 持續減少，藍色逐漸變淡；同時生成硫酸，溶液變成酸性。
 + 改用銅片：正極銅片溶解補回 Cu²⁺，負極析出銅，顏色幾乎不變（就是電鍍和精煉的情形）。
 * 正極會不會溶解是關鍵：碳棒不溶解所以產生氧氣，銅片會溶解所以銅離子能補充。
+< 九年級/理化/電池
+< 八年級/理化/認識電解質
 ## 磁鐵與磁場 | 康軒九下 2-1｜翰林（114學年度）九下2-1
 - 磁鐵有 N、S 兩極。
 - 同極斥、異極吸。
@@ -3120,6 +3208,8 @@ LESSONS.push(`
 + 磁鐵的 N 極靠近螺線管的 N 極，同名相斥，互相排斥。
 + 電流反向後，右端變成 S 極，和磁鐵的 N 極互相吸引。
 * 螺線管外部和棒狀磁鐵一樣，先用右手定則找出 N 極，再用「同斥異吸」判斷。
+< 九年級/理化/磁鐵與磁場
+< 九年級/理化/電流
 ## 電流與磁場的交互作用 | 康軒九下 2-3｜翰林（114學年度）九下2-3
 - 載流導線在磁場中受力。
 - 右手開掌定則判方向。
@@ -3171,6 +3261,7 @@ LESSONS.push(`
 + 丙：兩個都反向，受力方向不變，不會反轉。
 + 丁：只會轉更快，方向不變。答案是甲、乙。
 * 轉的方向看「電流、磁場反了幾個」，轉的快慢看「電流大小、磁場強弱」，兩件事分開判斷。
+< 九年級/理化/電流的磁效應
 ## 電磁感應 | 康軒九下 2-4｜翰林（114學年度）九下2-4
 - 線圈內磁場變化產生感應電流（法拉第）。
 - 冷次定律：感應電流反抗變化。
@@ -3221,6 +3312,7 @@ LESSONS.push(`
 + N₂＝1000×11÷110＝100 匝。
 + 接直流電時，鐵心中的磁場固定不變，副線圈不會感應出電壓，輸出為 0。
 * 降壓時副線圈匝數比較少；變壓器靠「變化的磁場」工作，所以一定要用交流電。
+< 九年級/理化/電流與磁場的交互作用
 @九年級/地球科學/上
 ## 地球上的水 | 康軒九上 5-1｜翰林（114學年度）九上5-1
 - 地球水約 97% 是海水。
@@ -3235,25 +3327,46 @@ LESSONS.push(`
 + 沿海還會海水入侵。
 * 地下水不是取之不盡。
 ? 淡水最大儲存處？ => 冰川與冰帽 || 地下水 || 湖泊 || 河川
-~ 約占三分之二以上。
+~ 冰川與冰帽約占淡水的三分之二以上，是淡水最大的儲存處。最常誤選地下水，但地下水排第二，約占淡水三成。
 ? 水蒸氣變雲是？ => 凝結 || 蒸發 || 昇華 || 降水
-~ 上升降溫。
+~ 水蒸氣上升遇冷，由氣態變成小水滴或小冰晶就是凝結，大量聚集成雲。蒸發是液態變氣態，方向剛好相反；降水是雲中水滴落下。
 ? 海水含量最多的鹽類？ => 氯化鈉 || 硫酸鎂 || 碳酸鈣 || 氯化鉀
-~ 鹹味來源。
+~ 海水鹽類中氯化鈉最多，約占近八成，是海水鹹味的主要來源。硫酸鎂、氯化鉀等也有，但含量少很多。
 ? 地球上的水大部分是？ => 海水 || 淡水 || 冰川 || 地下水
-~ 約 97%。
+~ 地球上的水約 97% 是海水，淡水只約 3%。冰川和地下水都屬於淡水，比例遠比海水小。
 ? 水循環的能量主要來自？ => 太陽 || 地熱 || 月球 || 風力電廠
-~ 蒸發。
+~ 太陽輻射使水蒸發，水蒸氣才能上升成雲，推動整個水循環。地熱只在局部；月球主要影響潮汐，不是水循環的能量來源。
 ? 海水平均鹽度約？ => 3.5% || 35% || 0.35% || 10%
-~ 每公斤約 35 g。
+~ 鹽度 3.5% 表示每 1000 g 海水含約 35 g 鹽類，35÷1000＝3.5%。選 35% 是把「每公斤 35 g」直接當成百分比。
 ? 雨水滲入地下形成？ => 地下水 || 海水 || 冰帽 || 水蒸氣
-~ 補注含水層。
+~ 雨水滲入土壤和岩層孔隙，儲存在地下就成為地下水。水蒸氣在大氣中；冰帽在極區和高山，都不是滲入地下形成的。
 ? 超抽地下水在沿海可能造成？ => 海水入侵與地層下陷 || 降雨增加 || 冰川擴大 || 地震停止
-~ 水壓降低。
+~ 超抽使地下水位下降，土層失去水的支撐被壓密而下陷；沿海地區海水還會滲入含水層。超抽不會增加降雨，也和地震無關。
 ? 地下能儲存並讓地下水流動的透水岩層稱為？ => 含水層 || 不透水層 || 冰帽 || 地函
-~ 含水層孔隙多、透水性好，可儲存地下水。
+~ 含水層由砂、礫石等孔隙多的岩層構成，能儲存並讓地下水流動。不透水層（如黏土層）孔隙小、水難通過，正好相反。
 ? 地球上所有的水中，淡水約占多少？ => 約 3% || 約 50% || 約 97% || 約 30%
-~ 海水約占 97%，淡水只約占 3%。
+~ 海水約占 97%，所以淡水約 100%－97%＝3%。選 97% 是把海水比例當成淡水；選 50%、30% 則是憑感覺猜。
+> 地球表面約七成被水覆蓋，但這些水約 97% 是海水，淡水只約 3%。淡水裡約三分之二以上凍結在冰川和冰帽，其次是地下水，河川、湖泊這些看得見的地表水只占很少。所以「地球的淡水很多」是錯覺，人類方便取用的淡水其實非常有限。
+> 海水是鹹的，因為河水長期把陸地岩石溶出的鹽類帶進海裡，水分蒸發後鹽類留在海中。海水平均鹽度約 3.5%，也就是每 1 公斤海水約含 35 公克鹽類，其中最多的是氯化鈉。蒸發只帶走水、不帶走鹽，所以雨水是淡水。
+> 水循環的能量來自太陽：太陽使海洋、湖泊和植物中的水蒸發成水蒸氣，水蒸氣上升遇冷凝結成雲，再以雨、雪等降水落回地面。落地的水一部分成為地表逕流流回海洋，一部分滲入地下成為地下水。水在海洋、大氣、陸地之間不停循環，總量大致不變。
+> 雨水滲入地下後，儲存在孔隙多、透水性好的岩層中，這種岩層叫含水層；黏土層等不易透水的叫不透水層。地下水補注很慢，抽水太快會使地下水位下降、土層被壓密而地層下陷；沿海地區海水還會滲進含水層，稱為海水入侵。臺灣雲林、彰化沿海就有地層下陷問題。
+^ 水循環示意圖：蒸發、凝結、降水、逕流、入滲｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230"><defs><marker id="g9-w1-u23" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><circle cx="40" cy="35" r="17" fill="#f6efdc" stroke="#c0392b" stroke-width="2"/><text x="40" y="66" font-size="12" fill="#c0392b" text-anchor="middle">太陽</text><polygon points="0,230 0,150 55,92 95,135 135,112 235,168 235,230" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><rect x="235" y="168" width="165" height="62" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="330" y="215" font-size="13" fill="#3b7ddd" text-anchor="middle">海洋</text><ellipse cx="150" cy="45" rx="22" ry="11" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="136" cy="48" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="165" cy="48" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="126" y="45" width="48" height="9" fill="#ffffff" stroke="none"/><ellipse cx="305" cy="40" rx="22" ry="11" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="291" cy="43" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="320" cy="43" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="281" y="40" width="48" height="9" fill="#ffffff" stroke="none"/><text x="300" y="22" font-size="12" fill="#17332b" text-anchor="middle">凝結成雲</text><line x1="345" y1="160" x2="345" y2="62" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-w1-u23)"/><text x="352" y="115" font-size="13" fill="#3b7ddd">蒸發</text><line x1="270" y1="44" x2="185" y2="44" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-w1-u23)"/><text x="228" y="36" font-size="11" fill="#17332b" text-anchor="middle">水氣移動</text><line x1="128" y1="62" x2="114" y2="100" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="145" y1="62" x2="131" y2="100" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="162" y1="62" x2="148" y2="100" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="4 3"/><text x="170" y="90" font-size="13" fill="#3b7ddd">降水</text><polyline points="140,128 190,148 232,166" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-w1-u23)"/><text x="178" y="170" font-size="12" fill="#3b7ddd" text-anchor="middle">地表逕流</text><polyline points="80,150 80,195 232,205" fill="none" stroke="#146c55" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#g9-w1-u23)"/><text x="88" y="188" font-size="12" fill="#146c55">入滲成地下水</text><text x="10" y="225" font-size="12" fill="#c0392b">能量來源：太陽</text></svg>
+^ 地球上的水量分布（淡水以冰川、冰帽最多）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 215"><text x="10" y="22" font-size="13" fill="#17332b" font-weight="bold">地球上所有的水</text><rect x="10" y="32" width="330" height="26" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><rect x="340" y="32" width="10" height="26" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><text x="175" y="50" font-size="13" fill="#3b7ddd" text-anchor="middle">海水 約 97%</text><line x1="345" y1="58" x2="345" y2="76" stroke="#146c55" stroke-width="1.5"/><text x="352" y="50" font-size="12" fill="#146c55">淡水</text><text x="352" y="66" font-size="12" fill="#146c55">約 3%</text><text x="10" y="98" font-size="13" fill="#17332b" font-weight="bold">把淡水放大來看（淡水＝100%）</text><rect x="10" y="108" width="234.6" height="26" fill="#ffffff" stroke="#3b7ddd" stroke-width="1.5"/><rect x="244.6" y="108" width="102" height="26" fill="#f6efdc" stroke="#c0392b" stroke-width="1.5"/><rect x="346.6" y="108" width="3.4" height="26" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><text x="127.3" y="126" font-size="12" fill="#3b7ddd" text-anchor="middle">冰川、冰帽 約 69%</text><text x="295.6" y="126" font-size="12" fill="#c0392b" text-anchor="middle">地下水 約 30%</text><line x1="348.3" y1="134" x2="330" y2="156" stroke="#146c55" stroke-width="1.5"/><text x="170" y="170" font-size="12" fill="#146c55">河川、湖泊等地表水 不到 1%</text><text x="10" y="200" font-size="12" fill="#17332b">示意圖：人類方便取用的淡水其實非常少</text></svg>
+! 實驗：海水蒸發後，鹽會跟著水一起跑掉嗎？
++ 取兩個相同的碗，各裝 200 mL 水，甲碗加入 7 g 食鹽（約 3.5%，模擬海水），乙碗是清水。
++ 碗中央各放一個空小杯，碗口蓋保鮮膜，膜中央放一顆小石頭，一起放在陽光下。
++ 操縱變因：水中是否加鹽；控制變因：水量、碗的大小、照光位置和時間。
++ 結果：兩碗的保鮮膜內側都凝結水滴，滴進小杯；把甲碗小杯收集到的水滴在玻璃片上烘乾，幾乎沒有白色殘留，甲碗底部的鹽水則越來越濃。
+* 結論：水蒸發時鹽類留在原處，所以由水蒸氣凝結成的雲和雨是淡水，而海水保持鹹味。
+! 如果把地球上所有的水裝成 1000 公升，海水、淡水、冰川冰帽、地下水各約多少公升？河川湖泊呢？（海水約 97%；淡水中冰川冰帽約 69%、地下水約 30%）
++ 海水：1000×97%＝970 公升。
++ 淡水：1000－970＝30 公升。
++ 冰川冰帽：30×69%≈20.7 公升，約 20 公升。
++ 地下水：30×30%＝9 公升。
++ 剩下河川、湖泊等地表水約 30×1%＝0.3 公升，不到 1 公升。
+* 1000 公升的水裡，最容易取用的河川湖泊不到 1 公升，所以淡水必須珍惜，地下水也不能超抽。
+< 七年級/地理/臺灣的水文
+< 八年級/理化/熱對物質的影響
 ## 地貌的改變與平衡 | 康軒九上 5-2｜翰林（114學年度）九上5-2
 - 風化：原地破碎分解。
 - 侵蝕：外力挖走。
@@ -3267,25 +3380,45 @@ LESSONS.push(`
 + 海岸線內縮。
 * 一處攔截影響下游整個系統。
 ? 上游常見地形？ => V 形谷 || U 形谷 || 沖積扇必然 || 沙丘
-~ 下切作用強。
+~ 上游坡度大、流速快，河流向下切蝕，河谷又窄又深呈 V 字形。U 形谷是冰河侵蝕形成的；沙丘是風的堆積地形。
 ? 河口常見堆積地形？ => 三角洲 || 峽谷 || 冰斗 || 火山口
-~ 流速變慢沉積。
+~ 河口坡度平緩、流速變慢，泥沙大量沉積形成三角洲。峽谷是侵蝕地形，冰斗是冰河地形，火山口和河流無關。
 ? 植物根撐裂岩石屬？ => 風化 || 侵蝕 || 搬運 || 堆積
-~ 原地破壞。
+~ 植物根在岩縫中變粗把岩石撐裂，岩石仍留在原地，所以是風化。侵蝕必須有流水、風等外力把碎屑帶離原地。
 ? 岩石受日曬雨淋在原地崩解稱？ => 風化 || 搬運 || 堆積 || 噴發
-~ 不涉及移動。
+~ 岩石在原地因日曬雨淋、熱脹冷縮而崩解，沒有被移走，就是風化。搬運和堆積都牽涉碎屑移到別處。
 ? 河水帶走碎屑稱？ => 搬運作用 || 風化 || 成岩 || 變質
-~ 由水風冰。
+~ 河水把碎屑從一地帶到另一地，就是搬運作用。成岩和變質是岩石形成或改變的過程，不是把碎屑帶走。
 ? 河流出山口流速驟減形成？ => 沖積扇 || V 形谷 || 海蝕洞 || 冰河槽
-~ 堆積。
+~ 河流出山口坡度突然變緩、流速驟減，砂石堆成扇形，稱沖積扇。V 形谷在上游；海蝕洞由海浪造成；冰河槽由冰河造成。
 ? 海浪侵蝕形成的地形？ => 海蝕平臺與海蝕崖 || 沙丘 || 鐘乳石 || 三角洲
-~ 波浪作用。
+~ 海浪不斷拍打，使岸邊岩石蝕退成陡峭的海蝕崖，崖下留下平坦的海蝕平臺。三角洲是沉積地形，鐘乳石是石灰岩溶蝕的產物。
 ? 石灰岩地區被含 CO₂ 的水溶解形成？ => 鐘乳石洞 || 火山 || 峽灣 || 黃土
-~ 化學風化。
+~ 雨水溶有二氧化碳成為弱酸，能溶解石灰岩中的碳酸鈣，日積月累形成鐘乳石洞。火山、峽灣、黃土的成因都和溶蝕無關。
 ? 河流的曲流處，外側（凹岸）主要發生？ => 侵蝕作用 || 沉積作用 || 火山作用 || 完全沒有變化
-~ 曲流外側流速較快，以侵蝕為主；內側流速慢，以沉積為主。
+~ 曲流外側凹岸水流較快、衝擊力強，以侵蝕為主，河岸陡且水深。選沉積是把兩岸搞反了，內側凸岸流速慢才以沉積為主。
 ? 沙漠中常見的蕈狀岩，主要是由什麼作用造成？ => 風的侵蝕 || 河流的沉積 || 冰河的沉積 || 火山噴發
-~ 風夾帶沙粒磨蝕岩石下部，形成上寬下窄的蕈狀岩。
+~ 沙漠風強，風夾帶的沙粒多在近地面，磨蝕岩石下部較多，形成上寬下窄的蕈狀岩。沙漠缺水，河流和冰河作用都很小。
+> 地表的樣子一直在改變，主要靠四個接連的作用：風化、侵蝕、搬運、沉積。風化是岩石在原地被破壞，例如熱脹冷縮、植物根撐裂、雨水溶解；侵蝕是流水、風、冰河、海浪把岩屑從原地挖走。分辨的關鍵是「有沒有離開原地」：原地碎裂是風化，被帶走是侵蝕。
+> 被帶走的碎屑會隨流水、風或冰河搬運，等到流速或風速變慢、搬不動了就沉積下來。所以地形和「速度」息息相關：流速快的地方以侵蝕為主，流速慢的地方以沉積為主。抓住這個想法，就能解釋河流上、中、下游的各種地形。
+> 河流上游坡度大、流速快，向下切的力量強，形成 V 形谷；河流出山口時坡度驟減，碎屑堆成扇狀的沖積扇；中下游河道彎曲成曲流，外側凹岸流速快被侵蝕，內側凸岸流速慢而沉積；到河口流速更慢，泥沙堆積成三角洲。U 形谷是冰河造成的，不要和 V 形谷搞混。
+> 海岸、石灰岩地區和沙漠也有特別的地形：海浪拍打形成海蝕崖、海蝕平臺、海蝕洞；含二氧化碳的雨水溶解石灰岩，形成鐘乳石洞；沙漠的風夾帶沙粒磨蝕岩石下部，形成蕈狀岩。侵蝕和沉積原本維持動態平衡，但築水庫、攔砂壩或抽砂會切斷泥沙來源，使下游海岸後退。
+^ 河流上游到河口的地形示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 235"><defs><marker id="g9-r1-u24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker><marker id="g9-r2-u24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="g9-r3-u24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><polygon points="5,110 35,30 65,110" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><polygon points="45,110 75,30 105,110" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><polygon points="85,110 115,30 145,110" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><text x="20" y="130" font-size="12" fill="#146c55">山地</text><path d="M35,40 Q60,70 95,85 L130,110" fill="none" stroke="#3b7ddd" stroke-width="4"/><path d="M130,110 L192,88 A66,66 0 0 1 178,158 Z" fill="#f6efdc" stroke="#c0392b" stroke-width="1.2"/><path d="M130,110 C160,125 170,70 200,80 S225,160 255,130 S300,85 325,130 L345,140" fill="none" stroke="#3b7ddd" stroke-width="4"/><rect x="345" y="20" width="55" height="190" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="372" y="40" font-size="13" fill="#3b7ddd" text-anchor="middle">海</text><polygon points="330,128 347,112 347,170" fill="#f6efdc" stroke="#c0392b" stroke-width="1.2"/><text x="10" y="18" font-size="12" fill="#17332b">上游：坡陡流急，下切成 V 形谷</text><line x1="95" y1="26" x2="95" y2="70" stroke="#17332b" stroke-width="1" marker-end="url(#g9-r1-u24)"/><text x="150" y="178" font-size="12" fill="#c0392b">出山口：沖積扇</text><line x1="175" y1="165" x2="170" y2="140" stroke="#c0392b" stroke-width="1" marker-end="url(#g9-r2-u24)"/><text x="205" y="60" font-size="12" fill="#3b7ddd">中下游：曲流</text><line x1="225" y1="64" x2="218" y2="95" stroke="#3b7ddd" stroke-width="1" marker-end="url(#g9-r3-u24)"/><text x="250" y="200" font-size="12" fill="#c0392b">河口：三角洲</text><line x1="300" y1="190" x2="333" y2="150" stroke="#c0392b" stroke-width="1" marker-end="url(#g9-r2-u24)"/><text x="10" y="225" font-size="12" fill="#17332b">示意圖：越往下游坡度越緩、流速越慢，沉積越多</text></svg>
+^ 曲流：外側凹岸侵蝕、內側凸岸沉積｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230"><defs><marker id="g9-q1-u25" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><path d="M190,40 L110,40 A80,80 0 0 0 110,200 L190,200 L190,170 L110,170 A50,50 0 0 1 110,70 L190,70 Z" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><ellipse cx="52" cy="120" rx="5" ry="22" fill="#f6efdc" stroke="#c0392b" stroke-width="1.2"/><line x1="180" y1="55" x2="130" y2="55" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-q1-u25)"/><path d="M60,62 A72,72 0 0 0 40,120" fill="none" stroke="#3b7ddd" stroke-width="2.5" marker-end="url(#g9-q1-u25)"/><line x1="130" y1="185" x2="180" y2="185" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-q1-u25)"/><line x1="20" y1="120" x2="74" y2="120" stroke="#17332b" stroke-width="1" stroke-dasharray="3 3"/><text x="10" y="124" font-size="12" fill="#17332b">A</text><text x="77" y="112" font-size="12" fill="#17332b">A′</text><text x="2" y="30" font-size="12" fill="#c0392b">凹岸（外側）</text><text x="80" y="138" font-size="12" fill="#146c55">凸岸</text><text x="80" y="152" font-size="12" fill="#146c55">（內側）</text><text x="200" y="24" font-size="13" fill="#17332b" font-weight="bold">A–A′ 剖面</text><polygon points="205,50 215,50 220,150 260,145 300,125 340,100 375,75 385,62 395,55 395,160 205,160" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><polygon points="216,70 220,150 260,145 300,125 340,100 375,75 379,70" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.2"/><text x="208" y="44" font-size="12" fill="#17332b">A</text><text x="380" y="48" font-size="12" fill="#17332b">A′</text><text x="205" y="182" font-size="12" fill="#c0392b">A 凹岸：水深、流速快、侵蝕</text><text x="205" y="202" font-size="12" fill="#146c55">A′ 凸岸：水淺、流速慢、沉積</text><text x="10" y="222" font-size="12" fill="#17332b">示意圖：外側侵蝕、內側沉積，曲流越來越彎</text></svg>
+! 實驗：坡度會影響流水搬運沙土的能力嗎？
++ 在長槽中鋪上同樣厚度的沙土，槽的末端接一片平板。
++ 把長槽墊高成緩坡，從頂端倒下 500 mL 水，記錄沙土被沖走的量和堆積位置；再把長槽墊成陡坡重做一次。
++ 操縱變因：長槽坡度；控制變因：水量、倒水速度、沙土種類與厚度。
++ 結果：坡度越陡，被沖走的沙土越多、越遠；沙土都在坡度變緩的平板交界處堆成扇形。
+* 結論：流速越快，侵蝕和搬運能力越強；流速一變慢就沉積，這正是沖積扇和三角洲的成因。
+! 一條曲流的甲岸在彎道外側、乙岸在彎道內側。若要設置需要深水的渡船碼頭，以及選擇較安全、不易被沖毀的住宅地點，各應選哪一岸？
++ 彎道外側（甲岸，凹岸）水流較快、衝擊河岸，以侵蝕為主，河岸陡、水較深。
++ 彎道內側（乙岸，凸岸）水流較慢，泥沙沉積形成沙洲，水較淺。
++ 碼頭需要水深，船才能靠岸，所以選甲岸，但要加做護岸工程。
++ 住宅怕河岸被侵蝕後退，所以選乙岸較安全。
+* 先判斷流速快慢，就能推出侵蝕或沉積，再依需求選擇位置。
+< 九年級/地球科學/地球上的水
+< 七年級/地理/臺灣的地形
 ## 地球上的岩石 | 康軒九上 5-3｜翰林（114學年度）九上5-3
 - 火成岩：岩漿冷卻。
 - 沉積岩：沉積膠結，常有層理、化石。
@@ -3299,25 +3432,45 @@ LESSONS.push(`
 + 玄武岩。
 * 冷卻快晶體小。
 ? 大理岩由什麼變質？ => 石灰岩 || 花岡岩 || 砂岩 || 玄武岩
-~ 再結晶。
+~ 石灰岩主要成分是碳酸鈣，受高溫高壓再結晶就成為大理岩。花岡岩、砂岩、玄武岩變質後都不會成為大理岩。
 ? 花岡岩晶體大因？ => 地下緩慢冷卻 || 地表快速冷卻 || 高壓變質 || 沉積壓密
-~ 晶體有時間長。
+~ 岩漿在地底深處冷卻很慢，礦物有足夠時間長大，所以花岡岩晶體粗大。地表快速冷卻形成細小晶體，是玄武岩的特徵。
 ? 化石最常在？ => 沉積岩 || 火成岩 || 變質岩 || 礦物熔漿
-~ 保存條件好。
+~ 生物遺骸被泥沙覆蓋、壓密成岩，形狀得以保存，所以化石多在沉積岩。火成岩來自高溫岩漿，變質岩經高溫高壓，化石多被破壞。
 ? 岩漿在地表快速冷卻形成？ => 玄武岩等噴出岩 || 花岡岩 || 大理岩 || 砂岩
-~ 晶體細小。
+~ 岩漿噴出地表後很快冷卻，晶體來不及長大，形成玄武岩等噴出岩。花岡岩是地下緩慢冷卻；大理岩、砂岩都不是岩漿形成的。
 ? 砂粒膠結而成的岩石？ => 砂岩 || 花岡岩 || 大理岩 || 安山岩
-~ 沉積岩。
+~ 砂粒經壓密、膠結形成砂岩，屬於沉積岩。花岡岩、安山岩是火成岩，大理岩是變質岩，成因都不是砂粒膠結。
 ? 大理岩遇稀鹽酸會？ => 冒泡（CO₂） || 不反應 || 燃燒 || 變藍
-~ 含碳酸鈣。
+~ 大理岩含碳酸鈣，和稀鹽酸反應產生二氧化碳而冒泡。選不反應的人忽略了大理岩由石灰岩變質而來，成分仍是碳酸鈣。
 ? 玻璃原料石英的主要成分？ => 二氧化矽 || 碳酸鈣 || 氯化鈉 || 氧化鐵
-~ 常見礦物。
+~ 石英的主要成分是二氧化矽（SiO₂），是製造玻璃的原料。碳酸鈣是石灰岩的成分，氯化鈉是食鹽，氧化鐵是鐵鏽的成分。
 ? 岩石是由什麼組成？ => 礦物 || 細胞 || 分子晶格唯一 || 金屬元素單質
-~ 一種或多種。
+~ 岩石是由一種或多種礦物組成的集合體，例如花岡岩由石英、長石、雲母組成。細胞是生物的構造單位，和岩石無關。
 ? 頁岩受到高溫高壓變質後，形成？ => 板岩 || 大理岩 || 花岡岩 || 玄武岩
-~ 頁岩變質成板岩，石灰岩變質才是大理岩。
+~ 頁岩顆粒很細，受高溫高壓後變質成板岩，常能劈成薄片。大理岩是石灰岩變質而成，選它是把兩種原岩搞混了。
 ? 臺灣北部大屯火山群的岩石主要是？ => 安山岩 || 花岡岩 || 大理岩 || 頁岩
-~ 大屯火山群由安山岩質岩漿噴出形成。
+~ 大屯火山群由安山岩質岩漿噴出冷卻形成，岩石以安山岩為主。花岡岩是深成岩；大理岩、頁岩都不是火山作用形成的。
+> 岩石是由一種或多種礦物組成的，例如花岡岩含石英、長石、雲母。依照形成方式，岩石分成三大類：火成岩、沉積岩、變質岩。判斷岩石種類時，要先想「它是怎麼來的」，再看外觀特徵，而不是死背名稱。
+> 火成岩由岩漿冷卻凝固而成。岩漿在地底深處慢慢冷卻，礦物有足夠時間長大，晶體顆粒粗大，例如花岡岩；岩漿噴出地表後快速冷卻，晶體細小，有時還留下氣孔，例如玄武岩、安山岩。口訣：冷卻越慢，晶體越大。澎湖多玄武岩，大屯火山群多安山岩，金門則有花岡岩。
+> 沉積岩是碎屑或生物遺骸沉積後，經過壓密和膠結變硬而成，常見一層一層的層理，也最常保存化石。依顆粒大小分：礫岩最粗、砂岩次之、頁岩最細；石灰岩主要成分是碳酸鈣，滴稀鹽酸會冒出二氧化碳氣泡。
+> 變質岩是原有岩石受到高溫高壓，礦物重新排列或再結晶而成，但沒有熔化。石灰岩變質成大理岩（花蓮太魯閣很多），頁岩變質成板岩。三類岩石可以互相轉換：被風化侵蝕變成沉積物，受高溫高壓變成變質岩，熔融後再冷卻又成火成岩，這就是岩石循環。
+^ 岩石循環：三大類岩石可以互相轉換｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 232"><defs><marker id="g9-k1-u26" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="82" y1="86" x2="164" y2="32" stroke="#17332b" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="70" y="52" font-size="12" fill="#17332b">風化、侵蝕</text><line x1="236" y1="32" x2="325" y2="86" stroke="#146c55" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="300" y="52" font-size="12" fill="#146c55">壓密、膠結</text><line x1="329" y1="114" x2="297" y2="182" stroke="#3b7ddd" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="318" y="155" font-size="12" fill="#3b7ddd">高溫高壓</text><line x1="239" y1="196" x2="155" y2="196" stroke="#c0392b" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="200" y="220" font-size="12" fill="#c0392b" text-anchor="middle">熔融</text><line x1="111" y1="182" x2="72" y2="114" stroke="#c0392b" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="30" y="160" font-size="12" fill="#c0392b">冷卻凝固</text><line x1="94" y1="110" x2="245" y2="184" stroke="#3b7ddd" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="150" y="135" font-size="12" fill="#3b7ddd">高溫高壓</text><line x1="267" y1="182" x2="204" y2="38" stroke="#17332b" stroke-width="1.8" marker-end="url(#g9-k1-u26)"/><text x="250" y="132" font-size="12" fill="#17332b">風化、侵蝕</text><rect x="171.5" y="10" width="57" height="26" rx="6" fill="#f6efdc" stroke="#17332b" stroke-width="1.5"/><text x="200" y="28" font-size="13" fill="#17332b" text-anchor="middle">沉積物</text><rect x="306.5" y="86" width="57" height="26" rx="6" fill="#f6efdc" stroke="#146c55" stroke-width="1.5"/><text x="335" y="104" font-size="13" fill="#146c55" text-anchor="middle">沉積岩</text><rect x="246.5" y="182" width="57" height="26" rx="6" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="275" y="200" font-size="13" fill="#3b7ddd" text-anchor="middle">變質岩</text><rect x="103" y="182" width="44" height="26" rx="6" fill="#fbe7e4" stroke="#c0392b" stroke-width="1.5"/><text x="125" y="200" font-size="13" fill="#c0392b" text-anchor="middle">岩漿</text><rect x="33.5" y="86" width="57" height="26" rx="6" fill="#fbe7e4" stroke="#c0392b" stroke-width="1.5"/><text x="62" y="104" font-size="13" fill="#c0392b" text-anchor="middle">火成岩</text></svg>
+^ 火成岩：深成岩與噴出岩的形成位置｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="g9-k2-u27" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="g9-k3-u27" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><rect x="0" y="95" width="400" height="145" fill="#f6efdc" stroke="#17332b" stroke-width="1"/><polygon points="130,95 185,40 215,40 270,95" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><ellipse cx="200" cy="195" rx="70" ry="25" fill="#fbe7e4" stroke="#c0392b" stroke-width="1.5"/><path d="M197,170 L197,40 M203,170 L203,40" fill="none" stroke="#c0392b" stroke-width="2"/><path d="M215,42 Q240,60 262,90" fill="none" stroke="#c0392b" stroke-width="3"/><text x="200" y="200" font-size="12" fill="#c0392b" text-anchor="middle">岩漿庫</text><text x="280" y="40" font-size="13" fill="#c0392b" font-weight="bold">噴出岩</text><text x="280" y="56" font-size="12" fill="#c0392b">地表快速冷卻</text><text x="280" y="120" font-size="12" fill="#c0392b">晶體細小</text><text x="280" y="136" font-size="12" fill="#c0392b">可能有氣孔</text><text x="280" y="152" font-size="12" fill="#c0392b">例：玄武岩、安山岩</text><line x1="278" y1="60" x2="258" y2="82" stroke="#c0392b" stroke-width="1" marker-end="url(#g9-k2-u27)"/><text x="10" y="160" font-size="13" fill="#3b7ddd" font-weight="bold">深成岩</text><text x="10" y="176" font-size="12" fill="#3b7ddd">地底緩慢冷卻</text><text x="10" y="192" font-size="12" fill="#3b7ddd">晶體粗大</text><text x="10" y="208" font-size="12" fill="#3b7ddd">例：花岡岩</text><line x1="95" y1="185" x2="128" y2="192" stroke="#3b7ddd" stroke-width="1" marker-end="url(#g9-k3-u27)"/><text x="10" y="90" font-size="12" fill="#17332b">地表</text><text x="10" y="232" font-size="12" fill="#17332b">示意圖：冷卻越慢，晶體越大</text></svg>
+! 實驗：用稀鹽酸檢驗哪些岩石含碳酸鈣
++ 準備石灰岩、大理岩、花岡岩、石英砂岩小塊，戴護目鏡，各滴 2～3 滴稀鹽酸。
++ 操縱變因：岩石種類；控制變因：鹽酸濃度、滴數、岩塊大小。
++ 結果：石灰岩和大理岩表面冒出氣泡，花岡岩和石英砂岩幾乎不冒泡。
++ 把冒出的氣體通入澄清石灰水，石灰水變混濁，證明是二氧化碳。
+* 結論：碳酸鈣遇酸產生二氧化碳，冒泡表示岩石含碳酸鈣；大理岩由石灰岩變質而來，所以成分仍是碳酸鈣。
+! 某地找到三種岩石：X 有明顯層理並含貝殼化石，滴稀鹽酸會冒泡；Y 是 X 受板塊擠壓、高溫高壓後形成，晶體重新結晶，滴酸也冒泡，但看不到化石；Z 晶體粗大，肉眼可見石英、長石、雲母，沒有層理也沒有氣孔。X、Y、Z 各是什麼岩石？
++ X：有層理、含化石是沉積岩的特徵，滴酸冒泡表示含碳酸鈣，所以是石灰岩。
++ Y：由 X 受高溫高壓再結晶、沒有熔化，是變質岩；原岩是石灰岩，所以是大理岩。
++ Y 的化石在再結晶時被破壞，所以看不到。
++ Z：晶體粗大表示岩漿在地底緩慢冷卻，是深成的火成岩，礦物組合符合花岡岩。
+* 由成因推特徵：層理和化石是沉積岩，再結晶而沒熔化是變質岩，晶體大小看冷卻快慢。
+< 九年級/地球科學/地貌的改變與平衡
+< 八年級/理化/常見的酸、鹼性物質
 ## 地球構造與板塊運動 | 康軒九上 6-1｜翰林（114學年度）九上6-1
 - 地殼、地函、地核。
 - 岩石圈分成板塊。
@@ -3331,25 +3484,44 @@ LESSONS.push(`
 + 並累積應力產生地震。
 * 山和地震是同一擠壓的結果。
 ? 中洋脊屬哪種邊界？ => 張裂 || 聚合 || 錯動 || 沒有邊界
-~ 新地殼生成。
+~ 中洋脊位於兩板塊互相分離處，岩漿上湧冷卻形成新的海洋地殼，屬張裂型邊界。聚合型邊界才會形成海溝。
 ? 支持大陸漂移的證據舉一？ => 兩岸化石相似 || 兩岸時區相同 || 兩洲人口相似 || 海水顏色一樣
-~ 曾相連。
+~ 南美洲和非洲兩岸發現相同的古生物化石，表示兩洲過去曾相連。時區、人口、海水顏色都和大陸是否曾相連無關。
 ? 地球最外層固體？ => 地殼 || 地函 || 外核 || 內核
-~ 最薄。
+~ 地球最外層的固體圈層是地殼，也是最薄的一層。地函在地殼之下；外核是液態，內核雖然是固態卻在最深處。
 ? 地球內部由外而內？ => 地殼、地函、地核 || 地函、地殼、地核 || 地核、地函、地殼 || 地殼、地核、地函
-~ 分層。
+~ 由外而內依序是地殼、地函、地核。選「地函、地殼、地核」是把最外兩層順序弄反了。
 ? 提出大陸漂移說的是？ => 韋格納 || 達爾文 || 牛頓 || 哈伯
-~ 盤古大陸。
+~ 韋格納提出大陸漂移說，認為各洲曾連成盤古大陸。達爾文提出演化論，牛頓提出運動定律，哈伯發現宇宙膨脹。
 ? 板塊指的是？ => 地殼與上部地函的堅硬部分 || 只有海水 || 地核 || 大氣層
-~ 岩石圈。
+~ 板塊是岩石圈的一部分，包含地殼和地函最上部堅硬的部分。地核、海水、大氣都不是板塊。
 ? 海溝多形成於？ => 聚合型邊界 || 張裂邊界 || 錯動邊界 || 板塊中央
-~ 隱沒。
+~ 海溝在聚合型邊界，密度較大的海洋板塊隱沒到另一板塊下方，形成深長的海溝。張裂型邊界形成中洋脊或裂谷。
 ? 板塊運動的可能驅動力？ => 地函熱對流 || 潮汐 || 季風 || 太陽風
-~ 熱能。
+~ 地函物質受熱上升、冷卻下沉形成熱對流，被認為能帶動上方板塊移動。潮汐、季風、太陽風都作用不到地球內部。
 ? 地球內部唯一呈液態的圈層是？ => 外核 || 內核 || 地殼 || 地函
-~ 地核分為液態的外核和固態的內核。
+~ 外核是液態，內核和地殼、地函都是固態。內核溫度雖然更高，但壓力極大，所以仍是固態。
 ? 東非大裂谷屬於哪一種板塊邊界？ => 張裂型 || 聚合型 || 錯動型 || 不是板塊邊界
-~ 東非大裂谷是陸地上板塊張裂的地方。
+~ 東非大裂谷是陸地上兩側板塊互相拉開的地方，地殼下陷形成裂谷，屬張裂型邊界。聚合型是互相擠壓，會形成山脈或海溝。
+> 地球內部由外而內分成地殼、地函、地核。地殼最薄，海洋地殼約數公里、大陸地殼約數十公里；地函最厚，延伸到約 2900 公里深；地核又分成液態的外核和固態的內核。科學家沒有挖到地心，是靠分析地震波在地球內部傳播的變化推測出這些分層。
+> 地殼加上地函最上部堅硬的部分合稱岩石圈，岩石圈破裂成好幾大塊，就是板塊。板塊下方的地函物質較軟、可以緩慢流動，地函受熱產生對流，可能就是推動板塊移動的力量。板塊每年只移動幾公分，但經過幾百萬年就能大幅改變海陸分布。
+> 1912 年韋格納提出大陸漂移說，認為各大陸曾連成一塊盤古大陸，證據包括：南美洲東岸和非洲西岸海岸線吻合、兩岸有相同的古生物化石和岩層、古代冰河留下的痕跡。後來又發現中洋脊兩側的岩石越遠越老，支持海底擴張說，最後發展成板塊構造學說。
+> 板塊交界分三種：張裂型邊界兩板塊互相分離，岩漿上湧產生新地殼，例如中洋脊、東非大裂谷；聚合型邊界兩板塊互相擠壓，常形成海溝、山脈、火山和地震，例如臺灣；錯動型邊界兩板塊水平錯開，例如美國聖安德列斯斷層。地震和火山多集中在板塊邊界附近。
+^ 地球內部分層示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><circle cx="105" cy="118" r="100" fill="#f6efdc" stroke="#17332b" stroke-width="4"/><circle cx="105" cy="118" r="55" fill="#fbe7e4" stroke="#c0392b" stroke-width="1.5"/><circle cx="105" cy="118" r="19" fill="#f2c9c3" stroke="#c0392b" stroke-width="1.5"/><text x="105" y="122" font-size="11" fill="#c0392b" text-anchor="middle">內核</text><line x1="175" y1="48" x2="222" y2="16" stroke="#17332b" stroke-width="1"/><line x1="155" y1="73" x2="222" y2="58" stroke="#17332b" stroke-width="1"/><line x1="143" y1="123" x2="222" y2="114" stroke="#c0392b" stroke-width="1"/><line x1="117" y1="130" x2="222" y2="156" stroke="#c0392b" stroke-width="1"/><text x="225" y="22" font-size="12" fill="#17332b">地殼：最外層、最薄</text><text x="225" y="37" font-size="12" fill="#17332b">（約 5～70 公里）</text><text x="225" y="64" font-size="12" fill="#17332b">地函：最厚的一層</text><text x="225" y="79" font-size="12" fill="#17332b">（深到約 2900 公里）</text><text x="225" y="120" font-size="12" fill="#c0392b">外核：液態</text><text x="225" y="135" font-size="12" fill="#c0392b">（約 2900～5100 公里）</text><text x="225" y="162" font-size="12" fill="#c0392b">內核：固態</text><text x="225" y="177" font-size="12" fill="#c0392b">（約 5100～6370 公里）</text><text x="10" y="234" font-size="12" fill="#17332b">示意圖：地殼實際比圖中更薄</text></svg>
+^ 三種板塊邊界示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 238"><defs><marker id="g9-p1-u28" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="g9-p2-u28" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><text x="65" y="18" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">張裂型</text><polygon points="5,110 5,80 55,70 62,62 62,110" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><polygon points="68,110 68,62 75,70 125,80 125,110" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><line x1="40" y1="95" x2="10" y2="95" stroke="#17332b" stroke-width="2" marker-end="url(#g9-p2-u28)"/><line x1="90" y1="95" x2="120" y2="95" stroke="#17332b" stroke-width="2" marker-end="url(#g9-p2-u28)"/><line x1="65" y1="150" x2="65" y2="70" stroke="#c0392b" stroke-width="2.5" marker-end="url(#g9-p1-u28)"/><text x="65" y="165" font-size="12" fill="#c0392b" text-anchor="middle">岩漿上湧</text><text x="65" y="185" font-size="12" fill="#17332b" text-anchor="middle">中洋脊、裂谷</text><text x="65" y="201" font-size="12" fill="#17332b" text-anchor="middle">產生新地殼</text><text x="200" y="18" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">聚合型</text><polygon points="135,80 205,80 255,140 245,145 197,92 135,92" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><polygon points="209,80 227,62 235,50 243,62 265,70 265,140 257,140 211,86" fill="#f6efdc" stroke="#17332b" stroke-width="1.5"/><line x1="150" y1="72" x2="185" y2="72" stroke="#17332b" stroke-width="2" marker-end="url(#g9-p2-u28)"/><line x1="262" y1="110" x2="237" y2="110" stroke="#17332b" stroke-width="2" marker-end="url(#g9-p2-u28)"/><text x="175" y="118" font-size="12" fill="#3b7ddd" text-anchor="middle">海溝</text><line x1="187" y1="112" x2="205" y2="86" stroke="#3b7ddd" stroke-width="1"/><text x="240" y="44" font-size="12" fill="#17332b" text-anchor="middle">山脈、火山</text><text x="200" y="185" font-size="12" fill="#17332b" text-anchor="middle">板塊互相擠壓</text><text x="200" y="201" font-size="12" fill="#17332b" text-anchor="middle">例：臺灣</text><text x="335" y="18" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">錯動型（俯視）</text><rect x="280" y="40" width="55" height="100" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><rect x="335" y="40" width="55" height="100" fill="#f6efdc" stroke="#17332b" stroke-width="1.5"/><line x1="335" y1="30" x2="335" y2="150" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 3"/><line x1="307" y1="125" x2="307" y2="60" stroke="#17332b" stroke-width="2" marker-end="url(#g9-p2-u28)"/><line x1="363" y1="55" x2="363" y2="120" stroke="#17332b" stroke-width="2" marker-end="url(#g9-p2-u28)"/><text x="335" y="185" font-size="12" fill="#17332b" text-anchor="middle">兩板塊水平錯開</text><text x="335" y="201" font-size="12" fill="#17332b" text-anchor="middle">不生成也不消失</text><text x="10" y="230" font-size="12" fill="#17332b">示意圖：箭頭表示板塊移動方向</text></svg>
+! 實驗：用熱對流模擬板塊被推動
++ 燒杯裝水，撒入少量木屑，水面輕放兩片薄保麗龍片，只在杯底中央用酒精燈加熱。
++ 操縱變因：杯底是否加熱；控制變因：水量、木屑量、保麗龍片位置。
++ 結果：不加熱時木屑和薄片幾乎不動；加熱後中央的水帶著木屑上升，到水面向兩側流，在杯邊冷卻下沉，形成循環，兩片保麗龍也被推向兩側分開。
+* 結論：受熱不均會產生對流，並帶動上方物體移動，可用來說明地函熱對流推動板塊、在中洋脊處使板塊張裂分離。
+! 在某中洋脊測得：脊頂岩石剛形成，距中洋脊 100 公里處的海底岩石年齡為 200 萬年。(1) 這一側的板塊平均每年移動幾公分？(2) 兩側板塊每年共分開幾公分？(3) 為什麼岩石離中洋脊越遠越老？
++ 100 公里＝100×1000×100＝10000000 公分。
++ (1) 10000000 公分÷2000000 年＝5 公分／年。
++ (2) 兩側各以 5 公分／年往外移，共分開 5×2＝10 公分／年。
++ (3) 岩漿在中洋脊上湧冷卻成新地殼，新地殼被推向兩側，較早形成的被推得較遠，所以越遠越老。
+* 中洋脊是張裂型邊界，岩石年齡由脊頂向兩側對稱變老，就是海底擴張最有力的證據。
+< 九年級/地球科學/地球上的岩石
+< 八年級/理化/熱的傳播方式
 ## 岩層記錄的地球歷史 | 康軒九上 6-2｜翰林（114學年度）九上6-2
 - 疊置定律：下老上新。
 - 截切：切割者較新。
@@ -3363,25 +3535,47 @@ LESSONS.push(`
 + A→B→斷層→C。
 * 被切的一定比切它的老。
 ? 恐龍屬哪一代？ => 中生代 || 古生代 || 新生代 || 前寒武紀
-~ 爬蟲類時代。
+~ 恐龍生存於中生代，中生代因此稱為爬蟲類時代，約 6600 萬年前恐龍滅絕。新生代是哺乳類時代，古生代則有三葉蟲。
 ? 三葉蟲？ => 古生代 || 中生代 || 新生代 || 現代
-~ 標準化石。
+~ 三葉蟲只生存在古生代，而且分布很廣，是古生代代表性的指準化石。中生代代表是恐龍和菊石，新生代是哺乳類。
 ? 岩層倒轉前通常下層較？ => 老 || 新 || 一樣老 || 無法判斷永遠
-~ 沉積順序。
+~ 先沉積的在下面，所以岩層倒轉之前下層比上層老。只有經過劇烈褶皺倒轉，順序才會顛倒，並不是「永遠無法判斷」。
 ? 未倒轉的岩層通常？ => 下老上新 || 上老下新 || 同時 || 左老右新
-~ 疊置定律。
+~ 依疊置定律，沒有倒轉的岩層下老上新，先沉積的被後沉積的蓋住。選「上老下新」是把順序弄反；岩層年代也不是左右排列。
 ? 切過岩層的岩脈年代？ => 比被切的岩層新 || 比較老 || 同時 || 無關
-~ 截切關係。
+~ 岩脈是岩漿侵入已存在的岩層形成的，被切的岩層必須先存在，所以岩脈比較新，這就是截切定律。
 ? 人類出現於？ => 新生代 || 中生代 || 古生代 || 太古代
-~ 最晚。
+~ 人類出現在新生代，而且很晚近才出現。中生代是恐龍時代，古生代以三葉蟲、魚類為代表，當時都還沒有人類。
 ? 判斷年代良好的指準化石需？ => 分布廣、生存時間短 || 分布窄、生存久 || 很少見 || 只在一地
-~ 利於對比。
+~ 分布廣才能在各地找到來比對；生存時間短才能精確指出某段時期。生存很久的生物出現在很多年代的地層，無法用來判斷年代。
 ? 中生代末大滅絕的主角之一？ => 恐龍 || 三葉蟲 || 猛瑪象 || 始祖人
-~ 約 6600 萬年前。
+~ 約 6600 萬年前中生代末發生大滅絕，恐龍因此滅絕。三葉蟲在古生代末就消失了；猛瑪象是新生代的生物。
 ? 未倒轉的岩層由下而上為 A、B、C，岩脈 D 切穿 A、B 但沒有切穿 C，由老到新的順序是？ => A、B、D、C || D、A、B、C || C、B、A、D || A、D、B、C
-~ 下老上新；D 切過 A、B，比兩者新，但被 C 覆蓋，比 C 老。
+~ 疊置定律得 A 最老、C 最新；D 切過 A、B，比 B 新；D 被 C 蓋住，比 C 老，所以是 A、B、D、C。選 D 最老是只看位置、沒看截切。
 ? 地質年代由老到新的順序是？ => 古生代、中生代、新生代 || 新生代、中生代、古生代 || 中生代、古生代、新生代 || 古生代、新生代、中生代
-~ 古生代最老，其次是中生代，新生代最新。
+~ 古生代最老（約 5.4 億年前開始），其次中生代（約 2.5 億年前），新生代最新（約 6600 萬年前至今）。古、中、新就是由老到新。
+> 岩層就像地球的日記，判讀它靠兩個原則。第一是疊置定律：沉積物一層一層往上堆，所以沒有倒轉的岩層一定是下面老、上面新。第二是截切定律：斷層、岩脈切過某些岩層，表示那些岩層先存在、後來才被切，所以「切人的比被切的新」。
+> 判讀順序的技巧：先用疊置定律排出各層先後，再找哪些地層被斷層或岩脈切過、哪些沒有。被切過的層比斷層老；蓋在斷層上方、沒被切到的層比斷層新。地層之間凹凸不平的面表示曾經被侵蝕。常見錯誤是看到岩脈在下面就以為它最老，其實要看它切穿了誰。
+> 化石可以幫忙比對不同地方岩層的年代。適合當指準化石（標準化石）的生物，要分布範圍廣、生存時間短，這樣只要找到它，就能判斷岩層屬於哪個時期。例如三葉蟲代表古生代，恐龍和菊石代表中生代。
+> 地質年代由老到新分成前寒武紀、古生代、中生代、新生代。古生代約從 5.4 億年前開始，三葉蟲繁盛；中生代約 2.5 億年前開始，是恐龍的時代；約 6600 萬年前恐龍滅絕，進入新生代，哺乳類興盛，人類出現得最晚。要知道岩石確切的年齡，則用放射性定年法測量。
+^ 岩層剖面：用疊置和截切排出先後｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236"><polygon points="20,160 165.714,160 180,200 20,200" fill="#e9dcc0" stroke="#17332b" stroke-width="1"/><polygon points="20,125 153.214,125 165.714,160 20,160" fill="#d7e9dc" stroke="#17332b" stroke-width="1"/><polygon points="20,40 122.857,40 153.214,125 20,125" fill="#f6eed9" stroke="#17332b" stroke-width="1"/><polygon points="172.857,180 300,180 300,200 180,200" fill="#e9dcc0" stroke="#17332b" stroke-width="1"/><polygon points="160.357,145 300,145 300,180 172.857,180" fill="#d7e9dc" stroke="#17332b" stroke-width="1"/><polygon points="122.857,40 300,40 300,145 160.357,145" fill="#f6eed9" stroke="#17332b" stroke-width="1"/><polygon points="20,40 20,84 40,92 60,84 80,92 100,84 120,92 140,84 160,92 180,84 200,92 220,84 240,92 260,84 280,92 300,84 300,40" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><polygon points="240,200 252,200 250,140 254,90 250,40 238,40 242,90 238,140" fill="#fbe7e4" stroke="#c0392b" stroke-width="1.5"/><line x1="141.429" y1="92" x2="180" y2="200" stroke="#17332b" stroke-width="3"/><text x="60" y="185" font-size="13" fill="#17332b" font-weight="bold">A</text><text x="60" y="147" font-size="13" fill="#17332b" font-weight="bold">B</text><text x="60" y="112" font-size="13" fill="#17332b" font-weight="bold">C</text><text x="200" y="195" font-size="13" fill="#17332b" font-weight="bold">A</text><text x="200" y="167" font-size="13" fill="#17332b" font-weight="bold">B</text><text x="200" y="125" font-size="13" fill="#17332b" font-weight="bold">C</text><text x="100" y="68" font-size="13" fill="#3b7ddd" font-weight="bold">D</text><text x="256" y="60" font-size="13" fill="#c0392b" font-weight="bold">E</text><text x="170.571" y="140" font-size="13" fill="#17332b" font-weight="bold">F</text><text x="20" y="32" font-size="12" fill="#17332b">地表</text><text x="306" y="60" font-size="12" fill="#3b7ddd">D：最上層</text><text x="306" y="92" font-size="12" fill="#3b7ddd">～ 侵蝕面</text><text x="306" y="124" font-size="12" fill="#c0392b">E：岩脈</text><text x="306" y="156" font-size="12" fill="#17332b">F：斷層</text><text x="306" y="188" font-size="12" fill="#17332b">A、B、C</text><text x="306" y="204" font-size="12" fill="#17332b">沉積岩層</text><text x="10" y="228" font-size="12" fill="#146c55">由老到新：A→B→C→F→侵蝕→D→E</text></svg>
+^ 地質年代與代表生物（示意）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 222"><defs><marker id="g9-t1-u29" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="10" y="40" width="100" height="34" fill="#eceeed" stroke="#17332b" stroke-width="1.2"/><text x="60" y="62" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">前寒武紀</text><rect x="110" y="40" width="100" height="34" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><text x="160" y="62" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">古生代</text><rect x="210" y="40" width="90" height="34" fill="#e8f3ec" stroke="#17332b" stroke-width="1.2"/><text x="255" y="62" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">中生代</text><rect x="300" y="40" width="90" height="34" fill="#e3eefb" stroke="#17332b" stroke-width="1.2"/><text x="345" y="62" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">新生代</text><line x1="10" y1="74" x2="10" y2="84" stroke="#17332b" stroke-width="1.5"/><text x="10" y="98" font-size="11" fill="#17332b">約 46 億年前</text><line x1="110" y1="74" x2="110" y2="84" stroke="#17332b" stroke-width="1.5"/><text x="110" y="112" font-size="11" fill="#17332b" text-anchor="middle">約 5.4 億</text><line x1="210" y1="74" x2="210" y2="84" stroke="#17332b" stroke-width="1.5"/><text x="210" y="98" font-size="11" fill="#17332b" text-anchor="middle">約 2.5 億</text><line x1="300" y1="74" x2="300" y2="84" stroke="#17332b" stroke-width="1.5"/><text x="300" y="112" font-size="11" fill="#17332b" text-anchor="middle">約 6600 萬</text><line x1="390" y1="74" x2="390" y2="84" stroke="#17332b" stroke-width="1.5"/><text x="390" y="98" font-size="11" fill="#17332b" text-anchor="end">現在</text><text x="60" y="140" font-size="12" fill="#146c55" text-anchor="middle">生命出現</text><text x="60" y="156" font-size="12" fill="#146c55" text-anchor="middle">多為單細胞</text><text x="160" y="140" font-size="12" fill="#146c55" text-anchor="middle">三葉蟲繁盛</text><text x="160" y="156" font-size="12" fill="#146c55" text-anchor="middle">魚類出現</text><text x="255" y="140" font-size="12" fill="#146c55" text-anchor="middle">恐龍、菊石</text><text x="255" y="156" font-size="12" fill="#146c55" text-anchor="middle">爬蟲類時代</text><text x="345" y="140" font-size="12" fill="#146c55" text-anchor="middle">哺乳類興盛</text><text x="345" y="156" font-size="12" fill="#146c55" text-anchor="middle">人類出現</text><line x1="10" y1="24" x2="380" y2="24" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-t1-u29)"/><text x="10" y="18" font-size="12" fill="#17332b">由老到新 →</text><text x="10" y="190" font-size="12" fill="#c0392b">中生代末（約 6600 萬年前）恐龍滅絕</text><text x="10" y="212" font-size="12" fill="#17332b">示意圖：時間長短不是實際比例（前寒武紀其實最長）</text></svg>
+! 實驗：模擬沉積，驗證疊置定律
++ 在透明寶特瓶中裝半瓶水，依序倒入紅色沙、白色沙、黑色沙，每倒一種都等它完全沉澱再倒下一種。
++ 操縱變因：倒入沙子的先後順序；控制變因：每次倒入的沙量、沉澱時間、瓶中水量。
++ 結果：最先倒入的紅色沙在最下層，最後倒入的黑色沙在最上層；換一個順序重做，層序也跟著倒入順序改變。
++ 再用竹籤從上往下插穿三層，留下的孔洞穿過所有沙層，代表岩脈比三層都新。
+* 結論：先沉積的在下、後沉積的在上，這就是疊置定律；能切穿岩層的構造一定比被切的岩層新。
+! 圖中由下而上為沉積岩層 A、B、C；斷層 F 切過 A、B、C，但沒有切過上方的 D；D 與下方岩層之間有凹凸不平的侵蝕面；岩脈 E 切穿 A、B、C、D。請由老到新排出各事件。
++ 疊置定律：A 最老，其次 B，再來 C。
++ F 切過 A、B、C，所以 F 發生在 C 沉積之後。
++ 侵蝕面切平了 C 和斷層的頂部，所以侵蝕發生在 F 之後。
++ D 蓋在侵蝕面上、沒有被 F 切到，所以 D 比 F 和侵蝕都新。
++ E 切穿 A～D 全部岩層，E 最新。
++ 順序：A→B→C→F→侵蝕→D→E。
+* 先用疊置排岩層，再用截切把斷層、岩脈插進去：被切的老、切人的新，蓋在上面沒被切的又更新。
+< 九年級/地球科學/地球上的岩石
+< 七年級/生物/持續改變的生命
 ## 臺灣的板塊和地震 | 康軒九上 6-3｜翰林（114學年度）九上6-3
 - 震源是破裂起點，震央是正上方地表。
 - 規模表示釋放能量，只有一值。
@@ -3395,25 +3589,46 @@ LESSONS.push(`
 + 全地震只有一個。
 * 一個講源頭、一個講感受。
 ? 震度通常離震央越遠？ => 越小 || 越大 || 不變 || 忽大忽小規律
-~ 能量衰減。
+~ 地震波向外傳播時能量逐漸衰減，所以通常離震央越遠、震度越小。不過鬆軟的盆地沉積層可能把搖晃放大，所以說「通常」。
 ? 擠壓環境常見斷層？ => 逆斷層 || 正斷層 || 沒有斷層 || 張裂裂谷
-~ 上盤上升。
+~ 擠壓力把上盤沿斷層面往上推，形成逆斷層，臺灣最常見。正斷層是受張力拉開，上盤往下滑；張裂裂谷也是拉張形成的。
 ? 地震時首要動作？ => 趴下掩護穩住 || 搭電梯逃生 || 衝到陽臺 || 站在書櫃旁
-~ 避免掉落物傷害。
+~ 地震時最常見的傷害來自掉落物和倒下的家具，所以先趴下、躲在堅固桌下掩護、穩住。搭電梯可能受困，陽臺和書櫃旁都危險。
 ? 臺灣位在哪兩板塊交界？ => 歐亞板塊與菲律賓海板塊 || 太平洋與南極 || 非洲與印度 || 北美與南美
-~ 聚合。
+~ 臺灣位在歐亞板塊和菲律賓海板塊的聚合交界，板塊擠壓造成山脈隆起和頻繁地震。其他選項的板塊都不在臺灣附近交界。
 ? 地震規模代表？ => 地震釋放能量大小 || 某地搖晃程度 || 深度 || 時間長短
-~ 單一地震一個規模。
+~ 規模由地震釋放的總能量決定，一次地震只有一個數值。「某地搖晃程度」是震度，選它是把規模和震度搞混了。
 ? 震源正上方地表稱？ => 震央 || 震度 || 斷層面 || 震波
-~ 定位。
+~ 震源正上方的地表位置稱為震央，用來表示地震發生的地點。震度是搖晃程度，斷層面是岩層錯動的面，都不是位置。
 ? 震度是指？ => 某地感受的搖晃強弱 || 能量總量 || 震源深度 || 地震次數
-~ 各地不同。
+~ 震度描述某地實際感受到的搖晃強弱，同一次地震各地不同。能量總量是規模，震源深度是另一項數據。
 ? 1999 年臺灣大地震稱為？ => 九二一地震 || 零二零六地震 || 四零三地震 || 三三一地震
-~ 車籠埔斷層。
+~ 1999 年 9 月 21 日發生在南投集集附近的大地震，由車籠埔斷層錯動造成，稱為九二一地震。零二零六是 2016 年的美濃地震。
 ? 正斷層通常形成於哪種受力環境？ => 張力（拉張） || 擠壓 || 水平錯動 || 完全沒有受力
-~ 張力使上盤沿斷層面下滑，形成正斷層。
+~ 張力把岩層往兩側拉開，上盤失去支撐沿斷層面往下滑，形成正斷層。擠壓形成的是逆斷層，水平錯動形成的是平移斷層。
 ? 同一次地震，臺北震度 3 級、花蓮震度 5 級，這次地震的規模？ => 只有一個值，兩地相同 || 花蓮的規模較大 || 臺北的規模較大 || 規模就等於震度
-~ 規模代表地震釋放的能量，只有一個值；震度才會因地而異。
+~ 規模代表地震本身釋放的能量，一次只有一個值；兩地數值不同的是震度。選花蓮規模較大，是把震度誤當成規模。
+> 地震是地下岩層受到板塊擠壓或拉張，累積的能量超過岩石能承受的限度，岩層突然破裂錯動，能量以地震波向四周傳出而造成的。岩層破裂的起點叫震源，震源正上方的地表位置叫震央，震源到震央的距離就是震源深度。
+> 規模和震度最容易搞混。規模表示地震釋放能量的大小，一次地震只有一個規模；震度表示各地感受到的搖晃程度，同一次地震各地不同。通常離震央越近、震源越淺，震度越大。臺灣的震度分為 0 到 7 級，5、6 級又分強、弱。規模每增加 1，釋放的能量約變為 32 倍。
+> 岩層破裂錯動的面叫斷層面，斷層面上方的岩塊叫上盤、下方的叫下盤。受張力時上盤沿斷層面往下滑，形成正斷層；受擠壓時上盤往上推，形成逆斷層；兩側岩塊水平錯開則是平移斷層。臺灣受板塊擠壓，以逆斷層最多，九二一地震就是車籠埔斷層錯動造成的。
+> 臺灣位在歐亞板塊和菲律賓海板塊的交界，菲律賓海板塊每年約以 8 公分的速度向西北推擠，使臺灣的山脈持續隆起，也讓地震非常頻繁。地震無法準確預測，所以平時要準備避難包、固定家具；地震發生時就地「趴下、掩護、穩住」，不要搭電梯，也不要急著往外衝。
+^ 震源、震央與震源深度示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><circle cx="200" cy="160" r="35" fill="none" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="200" cy="160" r="70" fill="none" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="4 3"/><circle cx="200" cy="160" r="92" fill="none" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="4 3"/><rect x="0" y="0" width="400" height="62" fill="#ffffff" stroke="none" stroke-width="0"/><line x1="0" y1="62" x2="400" y2="62" stroke="#17332b" stroke-width="2"/><text x="10" y="56" font-size="12" fill="#17332b">地表</text><line x1="160" y1="62" x2="235" y2="245" stroke="#17332b" stroke-width="1.5" stroke-dasharray="8 4"/><text x="242" y="236" font-size="12" fill="#17332b">斷層面</text><polygon points="200,148 204,157 214,158 206,164 209,174 200,168 191,174 194,164 186,158 196,157" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="218" y="170" font-size="12" fill="#c0392b">震源（岩層破裂的起點）</text><line x1="200" y1="62" x2="200" y2="146" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 3"/><text x="206" y="110" font-size="12" fill="#c0392b">震源深度</text><circle cx="200" cy="62" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="200" y="50" font-size="12" fill="#c0392b" text-anchor="middle">震央</text><polygon points="60,62 60,45 70,36 80,45 80,62" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><text x="70" y="28" font-size="11" fill="#17332b" text-anchor="middle">較遠：震度較小</text><polygon points="290,62 290,45 300,36 310,45 310,62" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><text x="300" y="28" font-size="11" fill="#17332b" text-anchor="middle">較近：震度較大</text><text x="5" y="222" font-size="11" fill="#c0392b">震央＝震源正上方的地表</text><text x="5" y="238" font-size="11" fill="#3b7ddd">虛線：地震波向外傳</text></svg>
+^ 三種斷層：正斷層、逆斷層、平移斷層｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225"><defs><marker id="g9-f1-u30" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><polygon points="5,40 55,40 75,140 5,140" fill="#e8f3ec" stroke="#146c55" stroke-width="1.2"/><polygon points="58,55 125,55 125,140 75,140" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><polygon points="5,80 63,80 66.6,98 5,98" fill="#d9c7a3" stroke="#17332b" stroke-width="1"/><polygon points="66,95 125,95 125,113 69.6,113" fill="#d9c7a3" stroke="#17332b" stroke-width="1"/><line x1="55" y1="40" x2="75" y2="140" stroke="#c0392b" stroke-width="2.5"/><text x="25" y="130" font-size="12" fill="#146c55">下盤</text><text x="95" y="130" font-size="12" fill="#17332b">上盤</text><text x="65" y="18" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">正斷層</text><line x1="35" y1="160" x2="5" y2="160" stroke="#17332b" stroke-width="2" marker-end="url(#g9-f1-u30)"/><line x1="95" y1="160" x2="125" y2="160" stroke="#17332b" stroke-width="2" marker-end="url(#g9-f1-u30)"/><text x="65" y="165" font-size="12" fill="#17332b" text-anchor="middle">張力</text><text x="65" y="185" font-size="12" fill="#c0392b" text-anchor="middle">上盤往下滑</text><polygon points="140,40 190,40 210,140 140,140" fill="#e8f3ec" stroke="#146c55" stroke-width="1.2"/><polygon points="187,25 260,25 260,140 210,140" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><polygon points="140,80 198,80 201.6,98 140,98" fill="#d9c7a3" stroke="#17332b" stroke-width="1"/><polygon points="195,65 260,65 260,83 198.6,83" fill="#d9c7a3" stroke="#17332b" stroke-width="1"/><line x1="187" y1="25" x2="210" y2="140" stroke="#c0392b" stroke-width="2.5"/><text x="160" y="130" font-size="12" fill="#146c55">下盤</text><text x="230" y="130" font-size="12" fill="#17332b">上盤</text><text x="200" y="18" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">逆斷層</text><line x1="140" y1="160" x2="170" y2="160" stroke="#17332b" stroke-width="2" marker-end="url(#g9-f1-u30)"/><line x1="260" y1="160" x2="230" y2="160" stroke="#17332b" stroke-width="2" marker-end="url(#g9-f1-u30)"/><text x="200" y="165" font-size="12" fill="#17332b" text-anchor="middle">擠壓</text><text x="200" y="185" font-size="12" fill="#c0392b" text-anchor="middle">上盤往上推</text><text x="335" y="18" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">平移斷層（俯視）</text><rect x="275" y="40" width="60" height="100" fill="#e8f3ec" stroke="#146c55" stroke-width="1.2"/><rect x="335" y="40" width="60" height="100" fill="#f6efdc" stroke="#17332b" stroke-width="1.2"/><line x1="335" y1="32" x2="335" y2="148" stroke="#c0392b" stroke-width="2.5"/><line x1="275" y1="80" x2="335" y2="80" stroke="#8a6d3b" stroke-width="5"/><line x1="335" y1="105" x2="395" y2="105" stroke="#8a6d3b" stroke-width="5"/><text x="305" y="72" font-size="11" fill="#17332b" text-anchor="middle">道路</text><line x1="300" y1="130" x2="300" y2="100" stroke="#17332b" stroke-width="2" marker-end="url(#g9-f1-u30)"/><line x1="370" y1="60" x2="370" y2="90" stroke="#17332b" stroke-width="2" marker-end="url(#g9-f1-u30)"/><text x="335" y="185" font-size="12" fill="#c0392b" text-anchor="middle">水平錯開</text><text x="10" y="215" font-size="12" fill="#17332b">臺灣受板塊擠壓，逆斷層最多（例：車籠埔斷層）</text></svg>
+! 實驗：用黏土模擬斷層的形成
++ 把三種顏色的黏土各壓成厚片，疊成三層，用刀斜斜切開，分成左右兩塊（斜面上方那塊當上盤）。
++ 第一次把兩塊往兩側拉開，第二次把兩塊往中間推擠，觀察上盤怎麼移動、色層如何錯開。
++ 操縱變因：受力方向（拉張或擠壓）；控制變因：黏土層數和厚度、切面角度、施力大小。
++ 結果：拉開時上盤沿切面往下滑，色層上盤較低；推擠時上盤沿切面往上爬，色層上盤較高。
+* 結論：張力形成正斷層，擠壓形成逆斷層；臺灣受板塊擠壓，所以逆斷層最多。
+! 甲地震規模 7.0，震央在外海，震源深度 50 公里；乙地震規模 6.0，震央就在某城市，震源深度 10 公里。(1) 哪一次地震釋放的能量較大？約幾倍？(2) 這座城市感受到的震度，一定是甲地震較大嗎？
++ 規模代表釋放的能量，甲比乙大 1 級。
++ 規模每增加 1，能量約變為 32 倍，所以甲約是乙的 32 倍。
++ 震度看的是當地搖晃程度，和距震央遠近、震源深淺有關。
++ 乙的震央就在城市、震源又淺，甲遠在外海且較深，能量傳到城市時已衰減很多。
++ 所以城市的震度不一定是甲較大，乙反而可能更大。
+* 規模比的是地震本身的能量，震度比的是各地的感受，兩者要分開判斷。
+< 九年級/地球科學/地球構造與板塊運動
+< 八年級/理化/波的傳播
 ## 我們的宇宙 | 康軒九上 7-1｜翰林（114學年度）九上7-1
 - 光年是距離單位。
 - 太陽系位在銀河系。
@@ -3427,25 +3642,43 @@ LESSONS.push(`
 + 不是時間。
 * 看遠處等於看過去。
 ? 最大行星？ => 木星 || 土星 || 地球 || 海王星
-~ 氣體巨行星。
+~ 木星是太陽系最大的行星，直徑約為地球的 11 倍，屬類木行星。土星第二大；海王星雖是類木行星，但比木星小得多。
 ? 月球自己發光嗎？ => 不會 || 會 || 只有滿月時會 || 只有背面會
-~ 反射陽光。
+~ 月球本身不會發光，月光是它反射的陽光，滿月也一樣。只有恆星（如太陽）會自行發光發熱。
 ? 地球屬類地或類木？ => 類地 || 類木 || 矮行星 || 衛星
-~ 岩石構成。
+~ 地球由岩石構成、體積較小、密度較大，屬類地行星。類木行星主要由氣體構成；矮行星和衛星是另外的分類。
 ? 太陽系中心是？ => 太陽 || 地球 || 月球 || 木星
-~ 恆星。
+~ 太陽系以太陽為中心，八大行星都繞太陽公轉。地球是行星，月球是地球的衛星，木星雖大也是繞太陽轉的行星。
 ? 光年是？ => 距離單位 || 時間單位 || 速度單位 || 亮度單位
-~ 光走一年的距離。
+~ 光年是光在一年內傳播的距離，約 9.5×10¹² 公里，是距離單位。名稱裡有「年」，最容易被誤認為時間單位。
 ? 太陽系八大行星由內而外第三顆？ => 地球 || 火星 || 金星 || 水星
-~ 水金地火。
+~ 由內而外是水星、金星、地球、火星，第三顆是地球。選金星或火星是把順序記錯，可用口訣「水金地火木土天海」。
 ? 太陽所在的星系？ => 銀河系 || 仙女座星系 || 大麥哲倫雲 || 獵戶星雲
-~ 銀河。
+~ 太陽是銀河系中上千億顆恆星之一。仙女座星系是銀河系外的另一個星系；獵戶星雲是銀河系內的星雲。
 ? 恆星的特徵？ => 自行發光發熱 || 只反射光 || 繞行星轉 || 固體岩石
-~ 核融合。
+~ 恆星核心進行核融合，會自行發光發熱。只反射光的是行星和衛星；恆星不繞行星轉，也不是固體岩石。
 ? 下列何者屬於類木行星？ => 土星 || 火星 || 金星 || 水星
-~ 類木行星有木星、土星、天王星、海王星。
+~ 類木行星是木星、土星、天王星、海王星，體積大、以氣體為主。火星、金星、水星都是靠近太陽的類地行星。
 ? 1 光年約等於多少距離？ => 約 9.5×10¹² 公里 || 約 30 萬公里 || 約 1.5×10⁸ 公里 || 約 365 公里
-~ 3×10⁵ km/s×約 3.15×10⁷ 秒≈9.5×10¹² 公里。
+~ 光速約 3×10⁵ km/s，一年約 3.15×10⁷ 秒，相乘約 9.5×10¹² 公里。1.5×10⁸ 公里是地球到太陽的距離，30 萬公里是光 1 秒走的距離。
+> 宇宙中天體的大小和距離都非常大，所以天文學用特別的單位。光年是光在一年中走的距離，約 9.5 兆公里（9.5×10¹² 公里），它是距離單位，不是時間單位。另一個常用單位是天文單位，約等於地球到太陽的平均距離，約 1.5 億公里。
+> 光走路需要時間，所以我們看到的天體都是它「過去」的樣子。太陽光約 8 分鐘到地球，我們看到的是約 8 分鐘前的太陽；距離 10 光年的恆星，看到的是它 10 年前發出的光。看得越遠，等於看到越久以前的宇宙。
+> 恆星會自己發光發熱，能量來自核心的核融合，太陽就是一顆恆星；行星、衛星本身不發光，要反射陽光才看得到，例如月球。太陽系以太陽為中心，八大行星由內而外是水星、金星、地球、火星、木星、土星、天王星、海王星，可以記「水金地火木土天海」。
+> 八大行星分兩類：靠近太陽的水、金、地、火是類地行星，體積小、密度大，由岩石構成；外側的木、土、天、海是類木行星，體積大、密度小，主要由氣體構成，而且都有環。最大的是木星。太陽系屬於銀河系，銀河系有上千億顆恆星，而宇宙中還有無數像銀河系這樣的星系。
+^ 太陽系八大行星（大小、距離非實際比例）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 212"><circle cx="-25" cy="85" r="60" fill="#f6efdc" stroke="#c0392b" stroke-width="2"/><text x="8" y="160" font-size="12" fill="#c0392b">太陽</text><circle cx="58" cy="85" r="3" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="58" y="125" font-size="13" fill="#17332b" text-anchor="middle">水</text><circle cx="78" cy="85" r="5" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="78" y="125" font-size="13" fill="#17332b" text-anchor="middle">金</text><circle cx="100" cy="85" r="5" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="100" y="125" font-size="13" fill="#17332b" text-anchor="middle">地</text><circle cx="121" cy="85" r="4" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="121" y="125" font-size="13" fill="#17332b" text-anchor="middle">火</text><circle cx="180" cy="85" r="18" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="180" y="125" font-size="13" fill="#17332b" text-anchor="middle">木</text><circle cx="240" cy="85" r="15" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="240" y="125" font-size="13" fill="#17332b" text-anchor="middle">土</text><circle cx="300" cy="85" r="9" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="300" y="125" font-size="13" fill="#17332b" text-anchor="middle">天</text><circle cx="350" cy="85" r="9" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="350" y="125" font-size="13" fill="#17332b" text-anchor="middle">海</text><ellipse cx="240" cy="85" rx="25" ry="5" fill="none" stroke="#17332b" stroke-width="1.2"/><circle cx="140" cy="80" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="142.2" cy="84" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="144.4" cy="88" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="146.6" cy="81" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="148.8" cy="85" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="151" cy="89" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="153.2" cy="82" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="155.4" cy="86" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><circle cx="157.6" cy="90" r="1.2" fill="#17332b" stroke="#17332b" stroke-width="0.5"/><text x="146" y="140" font-size="11" fill="#17332b" text-anchor="middle">小行星帶</text><polyline points="52,58 52,52 127,52 127,58" fill="none" stroke="#146c55" stroke-width="1.5"/><text x="90" y="44" font-size="12" fill="#146c55" text-anchor="middle">類地行星</text><text x="90" y="28" font-size="11" fill="#146c55" text-anchor="middle">岩石、體積小</text><polyline points="158,58 158,52 362,52 362,58" fill="none" stroke="#3b7ddd" stroke-width="1.5"/><text x="260" y="44" font-size="12" fill="#3b7ddd" text-anchor="middle">類木行星</text><text x="260" y="28" font-size="11" fill="#3b7ddd" text-anchor="middle">氣體為主、體積大、有環</text><text x="60" y="180" font-size="13" fill="#17332b">由內而外：水金地火木土天海</text><text x="60" y="202" font-size="12" fill="#17332b">示意圖：大小與距離都不是實際比例</text></svg>
+! 實驗：月球為什麼看得見？
++ 在暗室中把一顆白色乒乓球（月球）和一顆通電的小燈泡（恆星）放在桌上，旁邊放一支手電筒（太陽）。
++ 先打開手電筒照向乒乓球，觀察兩者；再關掉手電筒，觀察兩者。
++ 操縱變因：有沒有外來光照射；控制變因：觀察距離、房間亮度、球和燈泡的位置。
++ 結果：手電筒打開時兩者都看得見；關掉後乒乓球消失在黑暗中，小燈泡仍然發亮。
+* 結論：恆星自己發光，行星和衛星靠反射陽光才看得到，所以月光其實是反射的太陽光。
+! 做一個太陽系比例模型：把太陽到地球的距離（1 天文單位≈1.5×10⁸ 公里）縮成 1 公尺。木星距太陽約 5.2 天文單位、海王星約 30 天文單位，各要放在離太陽多遠？最近的恆星比鄰星約 4.2 光年，又要放多遠？（1 光年≈9.5×10¹² 公里）
++ 1 天文單位對應 1 公尺，所以木星放在 5.2 公尺、海王星放在 30 公尺處。
++ 比鄰星距離：4.2×9.5×10¹²≈4.0×10¹³ 公里。
++ 換成天文單位：4.0×10¹³÷1.5×10⁸≈2.7×10⁵ 天文單位。
++ 模型中要放在約 2.7×10⁵ 公尺，也就是約 270 公里外。
+* 整個太陽系模型只要約 30 公尺，最近的恆星卻在約 270 公里外，所以恆星之間的距離改用光年表示。
+< 八年級/理化/光的傳播與光速
 ## 轉動的地球 | 康軒九上 7-2｜翰林（114學年度）九上7-2
 - 自轉由西向東，造成日夜。
 - 公轉一年一圈。
@@ -3459,25 +3692,44 @@ LESSONS.push(`
 + 受熱多。
 * 北半球冬季反而較近太陽。
 ? 春分晝夜？ => 幾乎等長 || 晝長夜短很多 || 夜長晝短很多 || 永晝
-~ 直射赤道。
+~ 春分時太陽直射赤道，全球晝夜幾乎等長，各約 12 小時。晝長夜短是北半球夏季的情形；永晝只出現在極區。
 ? 冬至太陽直射？ => 南回歸線 || 北回歸線 || 赤道 || 北極圈
-~ 北半球晝短。
+~ 冬至時太陽直射南回歸線（南緯 23.5 度），北半球晝最短。直射北回歸線的是夏至，直射赤道的是春分和秋分。
 ? 星星東升西落因？ => 地球自轉 || 地球公轉 || 星星繞地球自身運動 || 月球自轉
-~ 視運動。
+~ 地球由西向東自轉，地面上的人看星星就像由東往西移動，這是視運動。公轉造成的是不同季節看到不同星座，不是每天東升西落。
 ? 地球自轉一周約？ => 一天 || 一月 || 一年 || 一小時
-~ 晝夜交替。
+~ 地球自轉一周約一天（24 小時），造成晝夜交替。一年是公轉一周；一個月約是月相變化的週期。
 ? 四季變化的主要原因？ => 地軸傾斜並公轉 || 距太陽遠近 || 月球遮蔽 || 自轉速度改變
-~ 直射角度變化。
+~ 地軸傾斜約 23.5 度，公轉時直射點在南北回歸線間移動，直射角度和晝長改變而產生四季。選「距太陽遠近」是最常見的迷思。
 ? 夏至時北半球？ => 晝最長 || 夜最長 || 晝夜等長 || 沒有白天
-~ 直射北回歸線。
+~ 夏至太陽直射北回歸線，北半球白晝最長、夜晚最短。夜最長是冬至；晝夜等長是春分、秋分。
 ? 地球自轉方向？ => 由西向東 || 由東向西 || 南向北 || 不固定
-~ 故日月東升。
+~ 地球由西向東自轉，所以太陽、月亮東升西落。如果由東向西轉，天體就會西升東落，和實際觀察不符。
 ? 北極星可用來辨認？ => 北方 || 南方 || 時間 || 月相
-~ 接近地軸延伸。
+~ 北極星幾乎在地軸往北延伸的方向上，整夜位置幾乎不變，可用來辨認北方。它不能用來判斷時間或月相。
 ? 臺灣夏至正午的太陽仰角比冬至正午？ => 較高 || 較低 || 一樣 || 太陽不會升起
-~ 夏至太陽直射北回歸線，臺灣正午太陽較高。
+~ 夏至直射北回歸線，離臺灣很近，正午太陽仰角接近 90 度；冬至直射南回歸線，離臺灣遠，仰角低，所以夏至較高。
 ? 北半球是夏季時，南半球是？ => 冬季 || 夏季 || 春季 || 沒有季節
-~ 太陽直射北半球時，南半球受到的陽光較斜，是冬季。
+~ 太陽直射北半球時北半球是夏季，南半球陽光斜射、晝短，正是冬季，南北半球季節相反。並不是全球同時是夏季。
+> 地球繞著地軸由西向東自轉，約一天轉一圈。面向太陽的半邊是白天，背向太陽的半邊是夜晚，所以自轉造成晝夜交替。因為地球由西向東轉，我們看到太陽、月亮和星星都是東升西落，這是地球自轉造成的視運動，不是天體真的繞著地球轉。
+> 北極星幾乎就在地軸往北延伸的方向上，所以地球自轉時它幾乎不動，其他星星則繞著它轉，因此可以用北極星辨認北方。在北半球看北極星的仰角約等於當地緯度，臺灣大約 22～25 度。
+> 地球繞太陽公轉一圈約一年。地軸和公轉軌道面的垂直線夾約 23.5 度，而且傾斜方向固定不變，所以公轉到不同位置時，陽光直射的位置在南、北回歸線之間來回移動：春分、秋分直射赤道，夏至直射北回歸線，冬至直射南回歸線。
+> 四季的成因是太陽直射角度和晝夜長短的變化，不是地球離太陽的遠近。北半球夏季陽光較直射，單位面積接收的能量多，白晝又長，所以炎熱；冬季則相反。其實北半球冬季時地球反而比較靠近太陽，這是最常見的迷思。北半球是夏季時，南半球正值冬季。
+^ 地球公轉與四季（北半球）示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236"><defs><marker id="g9-s1-u31" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#146c55"/></marker></defs><ellipse cx="200" cy="110" rx="150" ry="60" fill="none" stroke="#17332b" stroke-width="1.2"/><circle cx="200" cy="110" r="16" fill="#f6efdc" stroke="#c0392b" stroke-width="2"/><text x="178" y="115" font-size="12" fill="#c0392b" text-anchor="end">太陽</text><path d="M103.6,156.0 A150,60 0 0 0 161.2,168.0" fill="none" stroke="#146c55" stroke-width="2" marker-end="url(#g9-s1-u31)"/><path d="M296.4,64.0 A150,60 0 0 0 238.8,52.0" fill="none" stroke="#146c55" stroke-width="2" marker-end="url(#g9-s1-u31)"/><circle cx="50" cy="110" r="14" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><path d="M50,96 A14,14 0 0 0 50,124 Z" fill="#5b6b66" stroke="#3b7ddd" stroke-width="1"/><line x1="41.2275" y1="130.175" x2="58.7725" y2="89.8247" stroke="#c0392b" stroke-width="2"/><text x="60.7725" y="89.8247" font-size="10" fill="#c0392b">北</text><text x="50" y="145" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">夏至</text><text x="50" y="161" font-size="11" fill="#17332b" text-anchor="middle">6/21 前後</text><circle cx="350" cy="110" r="14" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><path d="M350,96 A14,14 0 0 1 350,124 Z" fill="#5b6b66" stroke="#3b7ddd" stroke-width="1"/><line x1="341.228" y1="130.175" x2="358.772" y2="89.8247" stroke="#c0392b" stroke-width="2"/><text x="360.772" y="89.8247" font-size="10" fill="#c0392b">北</text><text x="350" y="145" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">冬至</text><text x="350" y="161" font-size="11" fill="#17332b" text-anchor="middle">12/22 前後</text><circle cx="200" cy="50" r="14" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><path d="M186,50 A14,14 0 0 1 214,50 Z" fill="#5b6b66" stroke="#3b7ddd" stroke-width="1"/><line x1="191.228" y1="70.1753" x2="208.772" y2="29.8247" stroke="#c0392b" stroke-width="2"/><text x="210.772" y="29.8247" font-size="10" fill="#c0392b">北</text><text x="226" y="42" font-size="12" fill="#17332b">春分 3/21 前後</text><circle cx="200" cy="170" r="14" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><path d="M186,170 A14,14 0 0 0 214,170 Z" fill="#5b6b66" stroke="#3b7ddd" stroke-width="1"/><line x1="191.228" y1="190.175" x2="208.772" y2="149.825" stroke="#c0392b" stroke-width="2"/><text x="210.772" y="149.825" font-size="10" fill="#c0392b">北</text><text x="226" y="192" font-size="12" fill="#17332b">秋分 9/23 前後</text><text x="10" y="18" font-size="12" fill="#c0392b">地軸傾斜方向固定（約 23.5°）</text><text x="10" y="228" font-size="12" fill="#17332b">示意圖（北半球季節）；深色半邊為夜晚</text></svg>
+^ 太陽直射點在南北回歸線之間移動｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 215"><line x1="70" y1="48.9" x2="390" y2="48.9" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><line x1="70" y1="110" x2="390" y2="110" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><line x1="70" y1="171.1" x2="390" y2="171.1" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><text x="5" y="52.9" font-size="12" fill="#17332b">北回歸線</text><text x="5" y="114" font-size="12" fill="#17332b">赤道</text><text x="5" y="175.1" font-size="12" fill="#17332b">南回歸線</text><polyline points="70,110 73.2,106.163 76.4,102.342 79.6,98.551 82.8,94.805 86,91.1191 89.2,87.5076 92.4,83.9849 95.6,80.5649 98.8,77.261 102,74.0863 105.2,71.0534 108.4,68.1742 111.6,65.46 114.8,62.9216 118,60.5691 121.2,58.4116 124.4,56.4577 127.6,54.7151 130.8,53.1907 134,51.8904 137.2,50.8196 140.4,49.9822 143.6,49.3818 146.8,49.0206 150,48.9 153.2,49.0206 156.4,49.3818 159.6,49.9822 162.8,50.8196 166,51.8904 169.2,53.1907 172.4,54.7151 175.6,56.4577 178.8,58.4116 182,60.5691 185.2,62.9216 188.4,65.46 191.6,68.1742 194.8,71.0534 198,74.0863 201.2,77.261 204.4,80.5649 207.6,83.9849 210.8,87.5076 214,91.1191 217.2,94.805 220.4,98.551 223.6,102.342 226.8,106.163 230,110 233.2,113.837 236.4,117.658 239.6,121.449 242.8,125.195 246,128.881 249.2,132.492 252.4,136.015 255.6,139.435 258.8,142.739 262,145.914 265.2,148.947 268.4,151.826 271.6,154.54 274.8,157.078 278,159.431 281.2,161.588 284.4,163.542 287.6,165.285 290.8,166.809 294,168.11 297.2,169.18 300.4,170.018 303.6,170.618 306.8,170.979 310,171.1 313.2,170.979 316.4,170.618 319.6,170.018 322.8,169.18 326,168.11 329.2,166.809 332.4,165.285 335.6,163.542 338.8,161.588 342,159.431 345.2,157.078 348.4,154.54 351.6,151.826 354.8,148.947 358,145.914 361.2,142.739 364.4,139.435 367.6,136.015 370.8,132.492 374,128.881 377.2,125.195 380.4,121.449 383.6,117.658 386.8,113.837 390,110" fill="none" stroke="#c0392b" stroke-width="2.5"/><circle cx="70" cy="110" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="70" y="128" font-size="12" fill="#c0392b">春分</text><circle cx="150" cy="48.9" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="150" y="38.9" font-size="12" fill="#c0392b" text-anchor="middle">夏至</text><circle cx="230" cy="110" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="230" y="100" font-size="12" fill="#c0392b" text-anchor="middle">秋分</text><circle cx="310" cy="171.1" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="310" y="193.1" font-size="12" fill="#c0392b" text-anchor="middle">冬至</text><circle cx="390" cy="110" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="390" y="100" font-size="12" fill="#c0392b" text-anchor="end">春分</text><text x="5" y="24" font-size="13" fill="#17332b" font-weight="bold">太陽直射點一年中的移動</text><text x="5" y="206" font-size="12" fill="#17332b">春分、秋分直射赤道；夏至直射北回歸線；冬至直射南回歸線</text></svg>
+! 實驗：陽光照射角度和受熱多少有關嗎？
++ 兩支溫度計的感溫端各用相同的黑紙包住，放在桌上；用同一盞燈從同樣距離照射，一支讓燈光垂直照射，另一支讓燈光以約 30 度斜照。
++ 操縱變因：光線照射角度；控制變因：燈的功率、燈到溫度計的距離、照射時間 10 分鐘、黑紙和初溫。
++ 結果：垂直照射的溫度計升溫較多；用手電筒照方格紙也可看到，斜照時光斑面積變大、亮度較暗。
+* 結論：同樣的光斜照時分散到較大面積，單位面積得到的能量較少；陽光越直射受熱越多，所以夏季較熱。
+! 臺北約在北緯 25 度。正午太陽仰角＝90 度－（當地緯度與太陽直射點緯度相差的度數）。求臺北夏至、冬至、春分正午的太陽仰角，並說明為何夏季較熱。
++ 夏至直射北緯 23.5 度：相差 25－23.5＝1.5 度，仰角＝90－1.5＝88.5 度。
++ 冬至直射南緯 23.5 度：相差 25＋23.5＝48.5 度，仰角＝90－48.5＝41.5 度。
++ 春分直射赤道：相差 25 度，仰角＝90－25＝65 度。
++ 夏至正午太陽幾乎在頭頂，陽光最直射，加上白晝最長，所以受熱最多。
+* 直射點離當地越近，正午太陽越高；嘉義在北回歸線上，夏至正午太陽就在頭頂正上方。
+< 七年級/地理/位置、地圖與座標系統
+< 九年級/地球科學/我們的宇宙
 ## 日地月相對運動 | 康軒九上 7-3｜翰林（114學年度）九上7-3
 - 月相由日月地相對位置造成。
 - 約 29.5 天一週期。
@@ -3491,25 +3743,45 @@ LESSONS.push(`
 + 若進入地影則月食。
 * 軌道有傾角，不是每月都食。
 ? 日食時誰在中間？ => 月球 || 地球 || 太陽 || 金星
-~ 擋住太陽。
+~ 日食是月球運行到太陽和地球之間，擋住射向地球的陽光，所以月球在中間，發生在朔。地球在中間的是月食。
 ? 一天通常幾次滿潮？ => 兩次 || 一次 || 四次 || 零次
-~ 地球兩側鼓起。
+~ 地球面向月球和背向月球的兩側海水都會鼓起，地球自轉一圈經過兩次鼓起處，所以一天通常有兩次滿潮。
 ? 上弦月出現在農曆？ => 約初七、初八 || 約十五、十六 || 約初一 || 約二十二、二十三
-~ 右半亮（北半球）。
+~ 初七、初八月球繞到地球側面，看到右半邊亮的上弦月。十五、十六是滿月，二十二、二十三是下弦月，初一是新月。
 ? 月食發生時誰在中間？ => 地球 || 月球 || 太陽 || 火星
-~ 地影遮月。
+~ 月食時地球在太陽和月球中間，月球進入地球的影子而變暗。月球在中間的是日食；太陽、火星不會在日地月之間。
 ? 滿月通常在農曆？ => 十五前後 || 初一 || 初七 || 廿三
-~ 日地月近一直線。
+~ 十五前後月球在地球背向太陽的一側，亮面全朝向地球，是滿月。初一是新月，初七是上弦月，廿三是下弦月。
 ? 潮汐主要由何者引力造成？ => 月球（與太陽） || 木星 || 風 || 海底火山
-~ 引潮力。
+~ 潮汐主要由月球引力造成，太陽引力也有影響但較小。木星太遠；風和海底火山只會造成波浪或海嘯，不是週期性的潮汐。
 ? 月相週期約？ => 29.5 天 || 1 天 || 7 天 || 365 天
-~ 朔望月。
+~ 從新月到下一次新月約 29.5 天，稱為朔望月。1 天是地球自轉一圈，365 天是公轉一圈，7 天約只是四分之一個週期。
 ? 大潮發生於？ => 朔、望 || 上弦、下弦 || 每天中午 || 冬至當天唯一
-~ 日月引力疊加。
+~ 朔、望時日月地排成一直線，太陽和月球引力方向一致而疊加，潮差最大，是大潮。上弦、下弦引力互相垂直，是小潮。
 ? 從地球上總是只看到月球的同一面，原因是？ => 月球自轉週期等於公轉週期 || 月球不會自轉 || 月球自轉速度非常快 || 地球擋住了另一面
-~ 月球自轉一圈的時間和繞地球一圈相同，所以同一面朝向地球。
+~ 月球自轉一圈的時間和繞地球公轉一圈相同（約 27.3 天），所以總是同一面朝向地球。月球其實有自轉，並不是不轉。
 ? 發生月食時，看到的月相一定是？ => 滿月 || 新月 || 上弦月 || 下弦月
-~ 月食時地球在日月中間，正是望（滿月）的位置。
+~ 月食時地球在日月中間，月球位在背對太陽的一側，正是望的位置，所以一定是滿月。新月時月球在日地之間，只可能發生日食。
+> 月球本身不發光，永遠有一半被太陽照亮。月球繞地球公轉時，日、地、月的相對位置不斷改變，我們從地球看到月球亮面的多少也跟著改變，這就是月相。月相不是地球的影子遮住月球造成的，這是很常見的錯誤想法。
+> 月相變化的週期約 29.5 天，和農曆一個月差不多。農曆初一月球在日地之間，亮面背對地球，叫朔（新月）；初七、初八看到右半邊亮的上弦月；十五、十六月球在地球另一側，亮面全朝向地球，叫望（滿月）；二十二、二十三看到左半邊亮的下弦月。
+> 日食和月食都是三者排成一直線時發生的。日食時月球在中間，月球擋住太陽，一定發生在朔（初一）；月食時地球在中間，月球進入地球的影子，一定發生在望（十五前後）。月球軌道和地球公轉軌道面有約 5 度的夾角，所以不是每個月都會發生日食或月食。
+> 潮汐主要是月球（其次是太陽）的引力造成的，地球面向月球和背向月球的兩側海水鼓起，所以大部分地方一天約有兩次滿潮、兩次乾潮。朔和望時日、月引力方向一致，潮差最大，叫大潮；上弦和下弦時日、月引力方向垂直，潮差最小，叫小潮。
+^ 月相成因示意圖：亮面永遠朝向太陽｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 238"><defs><marker id="g9-m1-u32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#146c55"/></marker><marker id="g9-m2-u32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs><circle cx="120" cy="120" r="75" fill="none" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><path d="M188.0,88.3 A75,75 0 0 0 155.2,53.8" fill="none" stroke="#146c55" stroke-width="2" marker-end="url(#g9-m1-u32)"/><circle cx="120" cy="120" r="14" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><path d="M120,106 A14,14 0 0 0 120,134 Z" fill="#5b6b66" stroke="#3b7ddd" stroke-width="1"/><text x="120" y="150" font-size="12" fill="#3b7ddd" text-anchor="middle">地球</text><circle cx="195" cy="120" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><path d="M195,110 A10,10 0 0 1 195,130 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="195" y="146" font-size="12" fill="#17332b" text-anchor="middle">朔</text><circle cx="120" cy="45" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><path d="M120,35 A10,10 0 0 1 120,55 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="136" y="42" font-size="12" fill="#17332b">上弦</text><circle cx="45" cy="120" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><path d="M45,110 A10,10 0 0 1 45,130 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="45" y="146" font-size="12" fill="#17332b" text-anchor="middle">望</text><circle cx="120" cy="195" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><path d="M120,185 A10,10 0 0 1 120,205 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="136" y="204" font-size="12" fill="#17332b">下弦</text><line x1="282" y1="60" x2="228" y2="60" stroke="#c0392b" stroke-width="1.5" marker-end="url(#g9-m2-u32)"/><line x1="282" y1="100" x2="228" y2="100" stroke="#c0392b" stroke-width="1.5" marker-end="url(#g9-m2-u32)"/><line x1="282" y1="140" x2="228" y2="140" stroke="#c0392b" stroke-width="1.5" marker-end="url(#g9-m2-u32)"/><line x1="282" y1="180" x2="228" y2="180" stroke="#c0392b" stroke-width="1.5" marker-end="url(#g9-m2-u32)"/><text x="255" y="40" font-size="12" fill="#c0392b" text-anchor="middle">陽光</text><text x="300" y="24" font-size="11" fill="#17332b">地球上看到的樣子</text><circle cx="312" cy="50" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><text x="328" y="48" font-size="12" fill="#17332b">新月（朔）</text><text x="328" y="63" font-size="11" fill="#146c55">農曆初一</text><circle cx="312" cy="98" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><path d="M312,88 A10,10 0 0 1 312,108 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="328" y="96" font-size="12" fill="#17332b">上弦月</text><text x="328" y="111" font-size="11" fill="#146c55">初七、八</text><circle cx="312" cy="146" r="10" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="328" y="144" font-size="12" fill="#17332b">滿月（望）</text><text x="328" y="159" font-size="11" fill="#146c55">十五、十六</text><circle cx="312" cy="194" r="10" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><path d="M312,184 A10,10 0 0 0 312,204 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="328" y="192" font-size="12" fill="#17332b">下弦月</text><text x="328" y="207" font-size="11" fill="#146c55">廿二、廿三</text><text x="5" y="232" font-size="11" fill="#17332b">示意圖（北半球、由北極上方俯視）：月球逆時針繞地球</text></svg>
+^ 日食與月食時日、地、月的位置｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 238"><circle cx="30" cy="55" r="26" fill="#f6efdc" stroke="#c0392b" stroke-width="2"/><text x="30" y="97" font-size="12" fill="#c0392b" text-anchor="middle">太陽</text><polygon points="205,49 205,61 318,58 318,52" fill="#d9dedb" stroke="none" stroke-width="0"/><circle cx="200" cy="55" r="7" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><text x="200" y="81" font-size="12" fill="#17332b" text-anchor="middle">月球</text><circle cx="330" cy="55" r="16" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="330" y="89" font-size="12" fill="#3b7ddd" text-anchor="middle">地球</text><line x1="56" y1="33" x2="330" y2="47" stroke="#c0392b" stroke-width="0.8" stroke-dasharray="3 3"/><line x1="56" y1="77" x2="330" y2="63" stroke="#c0392b" stroke-width="0.8" stroke-dasharray="3 3"/><text x="80" y="25" font-size="13" fill="#17332b" font-weight="bold">日食：月球在中間，擋住陽光（朔）</text><circle cx="30" cy="165" r="26" fill="#f6efdc" stroke="#c0392b" stroke-width="2"/><text x="30" y="207" font-size="12" fill="#c0392b" text-anchor="middle">太陽</text><polygon points="214,149 214,181 345,174 345,156" fill="#d9dedb" stroke="none" stroke-width="0"/><circle cx="200" cy="165" r="16" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="200" y="199" font-size="12" fill="#3b7ddd" text-anchor="middle">地球</text><circle cx="330" cy="165" r="7" fill="#5b6b66" stroke="#17332b" stroke-width="1.2"/><text x="330" y="191" font-size="12" fill="#17332b" text-anchor="middle">月球</text><text x="80" y="135" font-size="13" fill="#17332b" font-weight="bold">月食：地球在中間，月球進入地影（望）</text><text x="10" y="232" font-size="11" fill="#17332b">示意圖：灰色為影子；大小與距離非實際比例</text></svg>
+! 實驗：用檯燈和白球模擬月相
++ 暗室中只開一盞檯燈當太陽，自己的頭當地球，手拿白色保麗龍球當月球，手臂伸直、把球舉得比頭稍高。
++ 原地逆時針慢慢轉一圈，讓球依序位在檯燈方向、左側、背對檯燈、右側，觀察球上被照亮的部分。
++ 操縱變因：球（月球）和檯燈（太陽）的相對位置；控制變因：檯燈位置和亮度、球的大小、手臂長度。
++ 結果：球在檯燈方向時看不到亮面（朔）；轉 90 度看到半邊亮（上弦）；背對檯燈時看到整面亮（望）；再轉 90 度看到另外半邊亮（下弦）。若背對檯燈時球被頭的影子擋住，就是在模擬月食。
+* 結論：月相是日、地、月相對位置改變，使我們看到月球亮面多少不同而造成的，不是地球影子遮住月球。
+! 某天晚上看到下弦月。(1) 這天大約是農曆幾日？(2) 大約再過幾天是朔？那時有機會發生日食還是月食？(3) 這天的潮汐是大潮還是小潮？
++ (1) 下弦月左半邊亮（北半球），約在農曆二十二、二十三日。
++ (2) 從下弦到朔約四分之一個週期：29.5÷4≈7.4 天，約一週後是朔。
++ 朔時月球在日地之間，若三者正好排成一直線，就可能發生日食；月食只會在望發生。
++ (3) 下弦時日、月引力方向約成直角，作用部分抵消，潮差小，是小潮。
+* 先確定月相在週期中的位置，就能推出日期、可能的日食或月食、大潮或小潮，三者都由日地月相對位置決定。
+< 九年級/地球科學/轉動的地球
+< 九年級/理化/圓周運動與萬有引力
 @九年級/地球科學/下
 ## 大氣的組成和結構 | 康軒九下 3-1｜翰林（114學年度）九下3-1
 - 氮、氧為主。
@@ -3524,25 +3796,45 @@ LESSONS.push(`
 + 飛行平穩。
 * 溫度結構決定空氣穩不穩。
 ? 天氣變化主要在哪層？ => 對流層 || 平流層 || 中氣層 || 增溫層
-~ 水氣與對流多。
+~ 對流層集中了大部分水氣，又下暖上冷容易對流，雲、雨、颱風等天氣現象都在這裡。平流層氣流平穩，幾乎沒有天氣變化。
 ? 臭氧層功能？ => 吸收紫外線 || 產生降雨 || 反射無線電波唯一 || 提供氧氣呼吸主要
-~ 保護生物。
+~ 臭氧層吸收大部分太陽紫外線，避免過量紫外線傷害生物。降雨發生在對流層；我們呼吸的是氧氣 O₂，不是臭氧 O₃。
 ? 海拔越高氣壓？ => 越低 || 越高 || 不變 || 忽高忽低
-~ 空氣稀薄。
+~ 越往高處，上方的空氣越少、越稀薄，氣壓就越低。選「越高」是忘了氣壓來自上方空氣的重量。
 ? 離地面最近的大氣層？ => 對流層 || 平流層 || 中氣層 || 增溫層
-~ 天氣現象。
+~ 對流層是最靠近地面的一層，我們就生活在其中。往上依序是平流層、中氣層、增溫層。
 ? 對流層氣溫隨高度？ => 遞減 || 遞增 || 不變 || 先增後減
-~ 約每公里降 6.5°C。
+~ 對流層主要靠地面加熱，離地面越遠越冷，氣溫隨高度遞減。平流層和增溫層才是氣溫隨高度遞增。
 ? 臭氧層位於？ => 平流層 || 對流層 || 地表 || 增溫層外
-~ 20～30 公里。
+~ 臭氧層位於平流層約 20～30 公里高處。選對流層是把臭氧層和天氣現象搞混了；增溫層外已接近太空。
 ? 飛機長程巡航多在？ => 平流層下部附近 || 地表 || 外太空 || 增溫層上部
-~ 氣流穩定。
+~ 平流層下部附近氣流平穩、雲少，又在大部分天氣現象之上，飛行平穩。地表不是巡航高度，增溫層上部空氣太稀薄。
 ? 乾燥空氣中含量第二多的氣體？ => 氧氣 || 氮氣 || 氬氣 || 二氧化碳
-~ 約 21%。
+~ 乾燥空氣中氮氣約 78% 最多，氧氣約 21% 第二多，氬氣不到 1%，二氧化碳更少。選氮氣是把「第一多」當成答案。
 ? 極光主要發生在大氣的哪一層？ => 增溫層 || 對流層 || 平流層 || 中氣層
-~ 太陽帶電粒子在高空增溫層與氣體作用而發光。
+~ 太陽送來的帶電粒子在極區高空的增溫層撞擊氣體，使氣體發光，形成極光。對流層是天氣現象的範圍，和極光無關。
 ? 對流層中高度每上升 1 公里，氣溫平均約下降？ => 6.5°C || 65°C || 0.65°C || 不會改變
-~ 對流層氣溫隨高度遞減，平均每公里約降 6.5°C。
+~ 對流層平均每升高 1 公里氣溫約降 6.5 °C，例如地面 26 °C，4 公里高約 0 °C。65 °C 和 0.65 °C 是小數點位置錯了。
+> 大氣主要由氮氣（約 78%）和氧氣（約 21%）組成，其餘約 1% 包括氬氣、二氧化碳等；水氣含量則隨時間、地點變化很大。二氧化碳和水氣雖然量少，卻能吸收熱，和天氣、氣候的關係非常密切。
+> 科學家依「氣溫隨高度的變化」把大氣分成四層。最底層是對流層，越高越冷，平均每升高 1 公里約降 6.5 °C；上面是平流層，因臭氧吸收紫外線而越高越暖；再上是中氣層，越高越冷；最外是增溫層，越高越熱，極光就發生在這裡。
+> 天氣現象幾乎都發生在對流層，因為大部分水氣都在這一層，而且下暖上冷，地面受熱的空氣容易上升形成對流，產生雲和雨。平流層上暖下冷，空氣不易上下翻動、氣流平穩，所以長程客機常在對流層頂到平流層下部附近飛行。
+> 平流層中約 20～30 公里高處臭氧較多，稱為臭氧層，它吸收大部分太陽紫外線，保護地表生物。另外，越往高處，上方的空氣越少，所以海拔越高氣壓越低、空氣越稀薄，登高山容易缺氧，從平地帶上山的密封零食包會鼓起來。
+^ 大氣分層與氣溫隨高度的變化｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="g9-a1-u33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs><line x1="60" y1="210" x2="256" y2="210" stroke="#17332b" stroke-width="1.5"/><line x1="60" y1="210" x2="60" y2="25.2" stroke="#17332b" stroke-width="1.5"/><line x1="60" y1="210" x2="60" y2="214" stroke="#17332b" stroke-width="1"/><text x="60" y="224" font-size="11" fill="#17332b" text-anchor="middle">-100</text><line x1="130" y1="210" x2="130" y2="214" stroke="#17332b" stroke-width="1"/><text x="130" y="224" font-size="11" fill="#17332b" text-anchor="middle">-50</text><line x1="200" y1="210" x2="200" y2="214" stroke="#17332b" stroke-width="1"/><text x="200" y="224" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="256" y1="210" x2="256" y2="214" stroke="#17332b" stroke-width="1"/><text x="256" y="224" font-size="11" fill="#17332b" text-anchor="middle">40</text><text x="56" y="214" font-size="11" fill="#17332b" text-anchor="end">0</text><text x="56" y="194.2" font-size="11" fill="#17332b" text-anchor="end">12</text><text x="56" y="131.5" font-size="11" fill="#17332b" text-anchor="end">50</text><text x="56" y="73.75" font-size="11" fill="#17332b" text-anchor="end">85</text><text x="56" y="32.5" font-size="11" fill="#17332b" text-anchor="end">110</text><text x="158" y="238" font-size="12" fill="#17332b" text-anchor="middle">氣溫（°C）</text><text x="4" y="20" font-size="12" fill="#17332b">高度（公里）</text><rect x="60" y="160.5" width="196" height="16.5" fill="#eef3fb" stroke="none" stroke-width="0"/><text x="62.8" y="172.75" font-size="11" fill="#3b7ddd">臭氧層</text><line x1="60" y1="190.2" x2="256" y2="190.2" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><line x1="60" y1="127.5" x2="256" y2="127.5" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><line x1="60" y1="69.75" x2="256" y2="69.75" stroke="#17332b" stroke-width="1" stroke-dasharray="4 3"/><polyline points="221,210 121.6,190.2 121.6,177 197.2,127.5 74,69.75 95,45 153.8,28.5" fill="none" stroke="#c0392b" stroke-width="2.5" marker-end="url(#g9-a1-u33)"/><text x="264" y="204.1" font-size="12" fill="#17332b" font-weight="bold">對流層</text><text x="264" y="218.1" font-size="11" fill="#146c55">越高越冷</text><text x="264" y="156.85" font-size="12" fill="#17332b" font-weight="bold">平流層</text><text x="264" y="170.85" font-size="11" fill="#c0392b">越高越暖</text><text x="264" y="103.45" font-size="12" fill="#17332b" font-weight="bold">中氣層</text><text x="264" y="117.45" font-size="11" fill="#146c55">越高越冷</text><text x="264" y="52.3" font-size="12" fill="#17332b" font-weight="bold">增溫層</text><text x="264" y="66.3" font-size="11" fill="#c0392b">越高越熱、極光</text></svg>
+! 實驗：密封空瓶從高山帶回平地會怎樣？
++ 在海拔約 3000 公尺的山上，把一個空寶特瓶的瓶蓋旋緊；另在平地也旋緊一個相同的空瓶作對照。
++ 把兩個瓶子都帶回平地，比較瓶身形狀。
++ 操縱變因：旋緊瓶蓋時的海拔高度；控制變因：瓶子種類、瓶內只有空氣、比較時的溫度相近。
++ 結果：在山上旋緊的瓶子回到平地被壓扁；在平地旋緊的瓶子形狀不變。
+* 結論：海拔越高氣壓越低；山上封入的低壓空氣回到平地，外面的大氣壓力較大，就把瓶子壓扁了。
+! 探空氣球測得：地面 25 °C、高 8 公里處 −27 °C、高 30 公里處 −40 °C、高 45 公里處 −5 °C。(1) 地面到 8 公里，平均每升高 1 公里氣溫降幾度？(2) 30～45 公里屬於哪一層？為什麼越高越暖？
++ (1) 溫度差：25－(－27)＝52 °C。
++ 52÷8＝6.5，平均每公里降 6.5 °C，越高越冷，符合對流層的特徵。
++ (2) 30 公里到 45 公里，氣溫由 −40 °C 升到 −5 °C，越高越暖。
++ 這個高度在對流層頂之上、約 50 公里之下，是平流層。
++ 平流層中的臭氧吸收太陽紫外線而放熱，所以上層較暖。
+* 判斷大氣分層的依據是「氣溫隨高度遞增或遞減」，不是背各層的高度數字。
+< 八年級/理化/空氣的組成
+< 八年級/理化/壓力
 ## 天氣變化 | 康軒九下 3-2｜翰林（114學年度）九下3-2
 - 風由高壓吹向低壓。
 - 北半球高壓順時針輻散。
@@ -3556,25 +3848,45 @@ LESSONS.push(`
 + 沿海要注意大風。
 * 密度就像坡度。
 ? 低壓中心天氣？ => 多雲雨 || 晴朗乾燥 || 降雪必然 || 無風
-~ 空氣上升。
+~ 低壓中心四周空氣向內輻合後上升，上升冷卻使水氣凝結成雲，所以多雲雨。晴朗乾燥是高壓的天氣。
 ? 高壓中心空氣？ => 下沉、晴朗 || 上升、多雨 || 不動 || 向內輻合
-~ 不易成雲。
+~ 高壓中心空氣下沉，下沉時溫度升高、不易凝結成雲，所以天氣晴朗。上升多雨、向內輻合都是低壓的特徵。
 ? 北半球低壓風轉向？ => 逆時針 || 順時針 || 不旋轉 || 直線吹向高壓
-~ 科氏力。
+~ 北半球風受地球自轉影響向右偏，吹向低壓中心的風因此形成逆時針旋轉。順時針是北半球高壓向外吹出的方向。
 ? 風是由什麼驅動？ => 氣壓差 || 月球 || 地震 || 濕度為零
-~ 高壓流向低壓。
+~ 空氣由氣壓高處流向氣壓低處形成風，氣壓差是風的成因。月球影響潮汐；地震和濕度都不是風的動力。
 ? 等壓線越密代表風力？ => 越強 || 越弱 || 無風 || 方向固定
-~ 氣壓梯度大。
+~ 等壓線越密，代表短距離內氣壓差越大，空氣流得越快，風力越強。選越弱是把等壓線疏密和風力的關係弄反了。
 ? 北半球高壓氣流旋轉方向？ => 順時針向外 || 逆時針向內 || 順時針向內 || 不旋轉
-~ 科氏力。
+~ 北半球高壓中心空氣下沉後向外吹散，受地球自轉影響右偏，形成順時針向外的氣流。逆時針向內是北半球低壓。
 ? 相對濕度 100% 表示？ => 空氣水氣已飽和 || 沒有水氣 || 正在下冰雹 || 氣溫 100 度
-~ 易凝結。
+~ 相對濕度 100% 表示空氣中的水氣已達該溫度的飽和量，再降溫或再增加水氣就會凝結。它和氣溫 100 度、下冰雹都無關。
 ? 天氣圖上 H 代表？ => 高壓中心 || 低壓中心 || 颱風眼必然 || 濕度
-~ L 為低壓。
+~ 天氣圖上 H 代表高氣壓中心，L 代表低氣壓中心。颱風是強烈低氣壓，不是用 H 表示；濕度也不用 H 標示。
 ? 空氣中水氣量不變而氣溫下降時，相對濕度會？ => 升高 || 降低 || 不變 || 變為零
-~ 氣溫降低時飽和水氣量變小，相對濕度就升高。
+~ 相對濕度＝實際水氣量÷飽和水氣量。水氣量不變時降溫，飽和水氣量（分母）變小，相對濕度就升高。選降低是把分母變化看反了。
 ? 臺灣冬季盛行的季風是？ => 東北季風 || 西南季風 || 東南季風 || 西北季風
-~ 冬季大陸冷高壓使臺灣吹東北季風，夏季則吹西南季風。
+~ 冬季亞洲大陸冷高壓的空氣向外吹出，受地球自轉偏轉，吹到臺灣成為東北季風。西南季風是夏季吹的，方向剛好相反。
+> 空氣有重量，壓在單位面積上的力就是氣壓。各地受熱不同，氣壓也不同；空氣會從氣壓高的地方流向氣壓低的地方，這就是風。天氣圖用等壓線把氣壓相同的地方連起來，等壓線越密，表示短距離內氣壓差越大，風就越強，就像等高線越密坡越陡。
+> 高氣壓中心的空氣向下沉，到地面後向外吹散；下沉的空氣溫度升高、不易凝結，所以多半晴朗。低氣壓中心四周的空氣向內輻合，再上升冷卻，水氣凝結成雲，所以多雲雨。口訣：「高壓晴、低壓雨」。
+> 受地球自轉影響，北半球的風會往右偏。所以北半球高氣壓的風是順時針向外吹出，低氣壓的風是逆時針向內吹入；南半球方向剛好相反。颱風是強烈的低氣壓，在北半球也是逆時針旋轉。
+> 相對濕度表示空氣中的水氣量占同溫度下飽和水氣量的百分比。氣溫越高，空氣能容納的水氣越多；水氣量不變而氣溫下降時，相對濕度會升高，到 100% 就飽和，水氣開始凝結成露、霧或雲。
+> 海陸風和季風都和陸地、海洋的比熱不同有關。白天陸地升溫快，陸上空氣上升形成低壓，風從海吹向陸，叫海風；晚上陸地降溫快，風改由陸吹向海，叫陸風。放大到一整個季節就是季風：臺灣冬季吹東北季風，夏季吹西南季風。
+^ 北半球高氣壓與低氣壓的風向｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220"><defs><marker id="g9-h1-u34" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="g9-h2-u34" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><circle cx="100" cy="85" r="30" fill="none" stroke="#17332b" stroke-width="1"/><circle cx="100" cy="85" r="60" fill="none" stroke="#17332b" stroke-width="1"/><text x="100" y="92" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="bold">H</text><line x1="131.82" y1="103.82" x2="131.82" y2="129.82" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-h1-u34)"/><line x1="81.1802" y1="116.82" x2="55.1802" y2="116.82" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-h1-u34)"/><line x1="68.1802" y1="66.1802" x2="68.1802" y2="40.1802" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-h1-u34)"/><line x1="118.82" y1="53.1802" x2="144.82" y2="53.1802" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-h1-u34)"/><circle cx="300" cy="85" r="30" fill="none" stroke="#17332b" stroke-width="1"/><circle cx="300" cy="85" r="60" fill="none" stroke="#17332b" stroke-width="1"/><text x="300" y="92" font-size="20" fill="#3b7ddd" text-anchor="middle" font-weight="bold">L</text><line x1="331.82" y1="129.82" x2="331.82" y2="103.82" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-h2-u34)"/><line x1="255.18" y1="116.82" x2="281.18" y2="116.82" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-h2-u34)"/><line x1="268.18" y1="40.1802" x2="268.18" y2="66.1802" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-h2-u34)"/><line x1="344.82" y1="53.1802" x2="318.82" y2="53.1802" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-h2-u34)"/><text x="100" y="170" font-size="12" fill="#c0392b" text-anchor="middle">高氣壓：順時針向外吹出</text><text x="100" y="186" font-size="12" fill="#c0392b" text-anchor="middle">中心空氣下沉，多晴朗</text><text x="300" y="170" font-size="12" fill="#3b7ddd" text-anchor="middle">低氣壓：逆時針向內吹入</text><text x="300" y="186" font-size="12" fill="#3b7ddd" text-anchor="middle">中心空氣上升，多雲雨</text><text x="10" y="212" font-size="12" fill="#17332b">北半球俯視示意圖；圓圈為等壓線，越密風越強</text></svg>
+^ 海風與陸風的成因｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210"><defs><marker id="g9-l1-u35" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="5" y="120" width="95" height="30" fill="#e8dcc0" stroke="#17332b" stroke-width="1.2"/><rect x="100" y="125" width="95" height="25" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.2"/><text x="52" y="142" font-size="12" fill="#17332b" text-anchor="middle">陸地</text><text x="147" y="142" font-size="12" fill="#3b7ddd" text-anchor="middle">海洋</text><line x1="175" y1="110" x2="35" y2="110" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-l1-u35)"/><text x="105" y="104" font-size="13" fill="#3b7ddd" text-anchor="middle" font-weight="bold">海風</text><line x1="30" y1="105" x2="30" y2="50" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-l1-u35)"/><line x1="35" y1="40" x2="170" y2="40" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-l1-u35)"/><line x1="175" y1="48" x2="175" y2="100" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-l1-u35)"/><text x="52" y="165" font-size="12" fill="#c0392b" text-anchor="middle">升溫快→低壓</text><text x="147" y="165" font-size="12" fill="#17332b" text-anchor="middle">升溫慢→高壓</text><text x="100" y="22" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">白天</text><circle cx="185" cy="20" r="9" fill="#f6efdc" stroke="#c0392b" stroke-width="1.5"/><rect x="205" y="120" width="95" height="30" fill="#e8dcc0" stroke="#17332b" stroke-width="1.2"/><rect x="300" y="125" width="95" height="25" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.2"/><text x="252" y="142" font-size="12" fill="#17332b" text-anchor="middle">陸地</text><text x="347" y="142" font-size="12" fill="#3b7ddd" text-anchor="middle">海洋</text><line x1="235" y1="110" x2="375" y2="110" stroke="#146c55" stroke-width="2" marker-end="url(#g9-l1-u35)"/><text x="305" y="104" font-size="13" fill="#146c55" text-anchor="middle" font-weight="bold">陸風</text><line x1="375" y1="105" x2="375" y2="50" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-l1-u35)"/><line x1="370" y1="40" x2="235" y2="40" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-l1-u35)"/><line x1="230" y1="48" x2="230" y2="100" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-l1-u35)"/><text x="252" y="165" font-size="12" fill="#17332b" text-anchor="middle">降溫快→高壓</text><text x="347" y="165" font-size="12" fill="#c0392b" text-anchor="middle">降溫慢→低壓</text><text x="300" y="22" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">夜晚</text><text x="10" y="200" font-size="12" fill="#17332b">陸地比熱小、升溫降溫都快；地面的風由高壓吹向低壓</text></svg>
+! 實驗：用沙和水模擬海風
++ 兩個相同的盒子分別裝等質量的乾沙（陸地）和水（海洋），各插一支溫度計，並排放在同一盞燈下照射 15 分鐘。
++ 操縱變因：盒中物質（沙或水）；控制變因：質量、初溫、燈的功率和距離、照射時間。
++ 結果：沙的溫度上升得比水多；在兩盒交界上方點一支線香（須有老師在旁），貼近盒面的煙從水那一側飄向沙那一側。
+* 結論：陸地比熱小、升溫快，上方空氣受熱上升形成低壓，地面的風便由海吹向陸，這就是白天的海風。
+! 30 °C 時飽和水氣量約 30 g/m³，某空氣實際含水氣 21 g/m³。(1) 相對濕度多少？(2) 若水氣量不變，夜晚降溫到 20 °C（飽和水氣量約 17 g/m³），會發生什麼事？約有多少水氣凝結？
++ 相對濕度＝實際水氣量÷飽和水氣量×100%。
++ (1) 21÷30×100%＝70%。
++ (2) 20 °C 時空氣最多只能容納約 17 g/m³ 的水氣，比實際的 21 g/m³ 少。
++ 空氣已達飽和，相對濕度為 100%，多出的約 21－17＝4 g/m³ 水氣凝結成露或霧。
+* 水氣量不變時，降溫使飽和水氣量變小、相對濕度升高，降到飽和以下就會凝結；清晨起霧、冰飲料杯外壁出水都是這個原理。
+< 九年級/地球科學/大氣的組成和結構
+< 八年級/理化/熱量與比熱
 ## 氣團和鋒面 | 康軒九下 3-3｜翰林（114學年度）九下3-3
 - 氣團是性質均勻的大範圍空氣。
 - 鋒面是冷暖氣團交界。
@@ -3588,25 +3900,45 @@ LESSONS.push(`
 + 之後氣溫下降。
 * 冷空氣重，往下鑽。
 ? 臺灣梅雨季約幾月？ => 五、六月 || 一、二月 || 九、十月 || 七、八月
-~ 滯留鋒徘徊。
+~ 每年五、六月，北方冷氣團和南方暖濕氣團勢力相當，形成滯留鋒在臺灣附近徘徊，帶來梅雨。七、八月主要是颱風和午後雷陣雨。
 ? 夏季常受哪個高壓影響？ => 太平洋高壓 || 西伯利亞高壓 || 大陸冷高壓北方唯一 || 赤道低壓
-~ 炎熱晴朗。
+~ 夏季臺灣常受太平洋高壓籠罩，空氣下沉，天氣炎熱晴朗。西伯利亞高壓（大陸冷高壓）是冬季的主角。
 ? 暖鋒推進後氣溫？ => 升高 || 降低 || 不變 || 先降到零下
-~ 暖氣團取代。
+~ 暖鋒是暖氣團較強，推進後暖空氣取代原本的冷空氣，氣溫因此升高。氣溫下降是冷鋒通過後的特徵。
 ? 冷暖氣團交界稱？ => 鋒面 || 颱風眼 || 氣旋中心 || 等高線
-~ 常有雲雨。
+~ 冷、暖兩種氣團的交界面稱為鋒面，附近暖空氣被抬升，常有雲雨。等高線是地形圖用的線，和氣團無關。
 ? 冬季影響臺灣的主要氣團源地？ => 西伯利亞（蒙古） || 赤道太平洋 || 印度洋 || 南極
-~ 冷高壓。
+~ 冬季影響臺灣的冷氣團來自西伯利亞、蒙古一帶的大陸冷高壓，又冷又乾。赤道太平洋、印度洋形成的是暖濕氣團。
 ? 冷鋒通過後？ => 氣溫下降、風向轉北 || 氣溫上升 || 放晴且更熱必然 || 無變化
-~ 冷空氣推進。
+~ 冷鋒通過後，冷氣團取代暖氣團，氣溫下降，北半球風向多轉為偏北。選氣溫上升是把冷鋒和暖鋒搞混了。
 ? 滯留鋒的特徵？ => 移動緩慢、陰雨持續 || 快速通過 || 萬里無雲 || 只下雪
-~ 梅雨。
+~ 滯留鋒兩側氣團勢力相當，移動緩慢，雲雨帶停在同一地區，陰雨持續多天，梅雨就是例子。快速通過是冷鋒的特點。
 ? 氣團是指？ => 性質相近的大範圍空氣 || 一朵雲 || 一陣風 || 一場雨
-~ 溫濕均勻。
+~ 氣團是範圍很廣、溫度和濕度大致均勻的大團空氣。一朵雲、一陣風、一場雨都只是天氣現象，範圍也小得多。
 ? 天氣圖上的冷鋒符號是？ => 線上畫有三角形 || 線上畫有半圓形 || 三角形和半圓形在線的兩側交錯 || 只有一條虛線
-~ 冷鋒用三角形，暖鋒用半圓形，滯留鋒兩者交錯在兩側。
+~ 冷鋒符號是在線上畫三角形，指向前進方向；暖鋒畫半圓形；三角形和半圓形交錯在線兩側的是滯留鋒。
 ? 在海洋上形成的氣團通常較？ => 潮濕 || 乾燥 || 寒冷 || 不含水氣
-~ 海洋上水氣充足，形成的氣團較潮濕。
+~ 海洋上水氣充足，在海上形成的氣團含水氣多，較潮濕。冷暖要看緯度高低，乾濕才看海陸，選寒冷是把兩個條件搞混了。
+> 氣團是範圍很大、溫度和濕度大致均勻的一大團空氣。它的性質由形成的地方決定：在高緯度形成的較冷，在低緯度形成的較暖；在大陸上形成的較乾燥，在海洋上形成的較潮濕。例如冬季的大陸冷氣團來自西伯利亞、蒙古一帶，又冷又乾；夏季的太平洋高壓則暖濕。
+> 性質不同的冷、暖氣團相遇時，交界面稱為鋒面。冷空氣密度大，總是在下方；暖空氣密度小，被抬升到上方。暖空氣上升冷卻，水氣凝結成雲雨，所以鋒面附近常有雲雨。判斷鋒面天氣，就看哪一方的氣團比較強、往哪裡推。
+> 冷氣團較強、推著暖氣團走的是冷鋒。冷空氣像楔子插到暖空氣下方，暖空氣被迅速抬升，常產生積雨雲、陣雨或雷雨；冷鋒通過後氣溫下降、風向轉為偏北，天氣逐漸轉晴。暖氣團較強的是暖鋒，暖空氣緩緩爬升到冷空氣上方，常有範圍大、持續的層狀雲和小雨，通過後氣溫升高。
+> 冷、暖氣團勢力相當時，鋒面移動很慢，稱為滯留鋒，會帶來長時間的降雨。臺灣每年五、六月的梅雨就是滯留鋒造成的。天氣圖上冷鋒畫三角形、暖鋒畫半圓形，符號畫在鋒面前進方向那一側；滯留鋒則三角形和半圓形交錯畫在線的兩側。
+^ 冷鋒與暖鋒的剖面示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 222"><defs><marker id="g9-c1-u36" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker><marker id="g9-c2-u36" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs><line x1="5" y1="180" x2="195" y2="180" stroke="#17332b" stroke-width="2"/><line x1="205" y1="180" x2="395" y2="180" stroke="#17332b" stroke-width="2"/><polygon points="5,180 5,100 40,110 80,140 115,180" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="12" y="165" font-size="12" fill="#3b7ddd">冷空氣</text><line x1="40" y1="150" x2="75" y2="150" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-c1-u36)"/><line x1="125" y1="172" x2="88" y2="100" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-c2-u36)"/><text x="130" y="160" font-size="12" fill="#c0392b">暖空氣</text><path d="M56,78 Q60,60 66,54 L50,42 L112,42 L94,54 Q100,60 104,78 Z" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><text x="80" y="70" font-size="11" fill="#17332b" text-anchor="middle">積雨雲</text><line x1="66" y1="82" x2="62" y2="98" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="78" y1="82" x2="74" y2="98" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="90" y1="82" x2="86" y2="98" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><text x="100" y="22" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">冷鋒</text><text x="100" y="198" font-size="12" fill="#17332b" text-anchor="middle">坡陡、積雨雲、雷陣雨</text><text x="100" y="214" font-size="12" fill="#3b7ddd" text-anchor="middle">通過後氣溫下降</text><polygon points="395,180 395,110 300,145 215,180" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1.5"/><text x="345" y="158" font-size="12" fill="#3b7ddd">冷空氣</text><line x1="318" y1="172" x2="355" y2="172" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-c1-u36)"/><line x1="230" y1="165" x2="380" y2="95" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-c2-u36)"/><text x="222" y="138" font-size="12" fill="#c0392b">暖空氣</text><ellipse cx="285" cy="72" rx="24" ry="7" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="325" cy="72" rx="24" ry="7" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="362" cy="72" rx="24" ry="7" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><line x1="285" y1="80" x2="282" y2="100" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="330" y1="80" x2="327" y2="100" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><text x="300" y="22" font-size="13" fill="#17332b" text-anchor="middle" font-weight="bold">暖鋒</text><text x="300" y="198" font-size="12" fill="#17332b" text-anchor="middle">坡緩、層狀雲、綿綿細雨</text><text x="300" y="214" font-size="12" fill="#c0392b" text-anchor="middle">通過後氣溫上升</text><text x="300" y="48" font-size="11" fill="#c0392b" text-anchor="middle">暖空氣緩緩爬升</text></svg>
+^ 天氣圖上的鋒面符號｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 208"><text x="10" y="44" font-size="13" fill="#3b7ddd" font-weight="bold">冷鋒</text><line x1="90" y1="40" x2="380" y2="40" stroke="#3b7ddd" stroke-width="2.5"/><polygon points="100,40 114,40 107,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="140,40 154,40 147,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="180,40 194,40 187,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="220,40 234,40 227,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="260,40 274,40 267,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="300,40 314,40 307,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="340,40 354,40 347,28" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><text x="10" y="94" font-size="13" fill="#c0392b" font-weight="bold">暖鋒</text><line x1="90" y1="90" x2="380" y2="90" stroke="#c0392b" stroke-width="2.5"/><path d="M100,90 A7,7 0 0 1 114,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M140,90 A7,7 0 0 1 154,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M180,90 A7,7 0 0 1 194,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M220,90 A7,7 0 0 1 234,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M260,90 A7,7 0 0 1 274,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M300,90 A7,7 0 0 1 314,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M340,90 A7,7 0 0 1 354,90 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="10" y="144" font-size="13" fill="#17332b" font-weight="bold">滯留鋒</text><line x1="90" y1="140" x2="380" y2="140" stroke="#3b7ddd" stroke-width="2.5"/><polygon points="100,140 114,140 107,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="140,140 154,140 147,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="180,140 194,140 187,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="220,140 234,140 227,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="260,140 274,140 267,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="300,140 314,140 307,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><polygon points="340,140 354,140 347,128" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1"/><path d="M120,140 A7,7 0 0 0 134,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M160,140 A7,7 0 0 0 174,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M200,140 A7,7 0 0 0 214,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M240,140 A7,7 0 0 0 254,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M280,140 A7,7 0 0 0 294,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M320,140 A7,7 0 0 0 334,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><path d="M360,140 A7,7 0 0 0 374,140 Z" fill="#c0392b" stroke="#c0392b" stroke-width="1"/><text x="10" y="180" font-size="12" fill="#17332b">三角形、半圓形畫在鋒面前進的方向那一側</text><text x="10" y="198" font-size="12" fill="#17332b">滯留鋒兩種符號交錯畫在線的兩側，移動很慢</text></svg>
+! 實驗：冷水和溫水相遇時怎麼移動？
++ 透明水箱中間插一片隔板，一側倒入加藍色色素的冷水，另一側倒入加紅色色素的溫水，兩側水量相同。
++ 輕輕抽起隔板，從側面觀察兩種顏色的水如何移動。
++ 操縱變因：兩側的水溫；控制變因：水量、色素用量、水箱大小。
++ 結果：藍色冷水沿箱底鑽到溫水下方，紅色溫水被擠到上方，中間形成一個斜斜的交界面。
+* 結論：冷的流體密度大會沉到下方、暖的被抬升到上方，大氣中冷暖氣團相遇也是如此，這個交界面就是鋒面。
+! 某地一天的觀測紀錄：08 時 25 °C、吹南風、晴；11 時 26 °C、吹西南風、多雲；14 時突然下雷陣雨、氣溫迅速下降；17 時 18 °C、吹北風、雨停轉晴。(1) 什麼鋒面通過？大約何時？(2) 說明判斷理由。
++ 08～11 時氣溫高、吹偏南風，是鋒面前方的暖空氣。
++ 14 時出現短時間的雷陣雨，表示暖空氣被迅速抬升，產生積雨雲。
++ 之後氣溫從 26 °C 降到 18 °C，風向由偏南轉為北風，表示冷空氣取代了暖空氣。
++ 所以是冷鋒，大約在 14 時前後通過。
+* 冷鋒的三個線索：短時間強降雨、通過後氣溫下降、北半球風向轉為偏北。
+< 九年級/地球科學/天氣變化
+< 八年級/理化/質量與密度的測量
 ## 臺灣的氣象災害 | 康軒九下 3-4｜翰林（114學年度）九下3-4
 - 颱風、梅雨、寒潮、乾旱。
 - 颱風眼下沉氣流、較平靜。
@@ -3620,25 +3952,46 @@ LESSONS.push(`
 + 不宜外出。
 * 平靜只是中場。
 ? 北半球颱風旋轉方向？ => 逆時針 || 順時針 || 不旋轉 || 忽左忽右
-~ 低壓。
+~ 颱風是北半球的強烈低氣壓，四周空氣向中心吹入時受地球自轉影響右偏，形成逆時針旋轉。順時針是南半球颱風的方向。
 ? 冬季低溫災害稱？ => 寒害（寒潮） || 熱浪 || 焚風 || 梅雨
-~ 影響農漁。
+~ 冬季強烈冷氣團南下使氣溫驟降，稱為寒潮，對農作物、養殖魚類造成的損害叫寒害。熱浪、焚風是高溫，梅雨是降雨。
 ? 土石流三條件？ => 鬆散土石、足夠水、陡坡 || 平地、乾燥、植被茂密 || 低溫、無雨、岩盤完整 || 海邊、無風、沙灘
-~ 缺一不易發生。
+~ 土石流需要大量鬆散土石、足夠的水和陡坡，三者同時具備才容易發生。植被茂密、岩盤完整的地方反而不易發生。
 ? 颱風生成地區主要是？ => 熱帶海洋 || 寒帶陸地 || 沙漠 || 高山
-~ 需溫暖海水。
+~ 颱風需要溫暖的海水（約 26 °C 以上）提供大量水氣和熱量，所以生成在熱帶海洋。寒帶陸地、沙漠、高山都缺少暖海面的水氣。
 ? 颱風眼中的天氣？ => 風雨較小 || 最強風雨 || 降雪 || 龍捲必然
-~ 下沉氣流。
+~ 颱風眼內是下沉氣流，不易成雲，風雨較小，有時能看到藍天。最強的風雨在颱風眼周圍的眼牆，選它是把眼和眼牆搞混了。
 ? 造成高溫乾燥、可能損害作物的地形風？ => 焚風 || 寒潮 || 梅雨 || 信風
-~ 越山下沉增溫。
+~ 空氣越過山脈沿背風坡下沉，被壓縮而增溫、濕度又低，形成高溫乾燥的焚風，會使作物枯萎。寒潮是低溫，梅雨是降雨。
 ? 防颱措施何者適當？ => 清理排水溝、儲備用水 || 到海邊觀浪 || 登山露營 || 拆除窗戶
-~ 降低風險。
+~ 清理排水溝可避免積水淹水，儲備用水以防停水，都能降低颱風的風險。到海邊觀浪可能被大浪捲走，登山露營可能遇到土石流。
 ? 長期少雨造成缺水稱？ => 乾旱 || 寒害 || 土石流 || 海嘯
-~ 水資源不足。
+~ 長期降雨偏少，水庫和河川水量不足造成缺水，稱為乾旱。寒害是低溫災害；海嘯由海底地震引起，和降雨無關。
 ? 颱風中心的氣壓與周圍相比？ => 很低 || 很高 || 一樣 || 為零
-~ 颱風是強烈的熱帶低氣壓，中心氣壓最低。
+~ 颱風是強烈的熱帶低氣壓，中心氣壓最低，四周空氣才會往中心吹入。中心氣壓只是比周圍低很多，不可能為零。
 ? 颱風登陸後強度通常會減弱，主要原因是？ => 失去溫暖海面的水氣供應，又受地形破壞 || 陸地上水氣比海洋多 || 陸地溫度比海面高很多 || 登陸後氣壓降低
-~ 颱風靠暖海面提供水氣能量，上陸後能量來源減少。
+~ 颱風的能量來自暖海面蒸發的水氣，登陸後水氣供應減少，加上高山地形破壞結構，強度通常減弱。陸地的水氣其實比海洋少。
+> 颱風是在熱帶海洋上形成的強烈低氣壓，靠溫暖海面蒸發的大量水氣供應能量，水氣凝結時放出的熱讓它越來越強。北半球颱風的風是逆時針向中心旋轉吹入，中心氣壓最低。颱風登陸後失去暖海面的水氣供應，又受高山地形破壞，強度通常會減弱。
+> 颱風中心有直徑數十公里的颱風眼，那裡是下沉氣流，風雨很小，有時還看得到藍天；颱風眼周圍的眼牆是積雨雲最旺盛、風雨最強的地方。颱風眼通過時看似平靜，但另一側眼牆很快就到，而且風向會反轉，所以絕對不能趁機外出。
+> 颱風和梅雨的豪雨容易造成淹水和土石流。土石流要同時具備三個條件：大量鬆散的土石、充足的水、足夠的坡度，缺一個就不容易發生。山區居民在豪雨時要提早撤離，平地要清理排水溝、準備飲用水和手電筒。
+> 臺灣其他的氣象災害還有：冬季強烈冷氣團南下造成寒潮，使農作物和養殖魚類凍傷死亡，稱為寒害；長期少雨形成乾旱缺水；空氣越過山脈後沿背風坡下沉增溫，形成高溫乾燥的焚風，會使作物枯萎，臺東就常出現焚風。
+^ 颱風剖面示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="g9-y1-u37" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker><marker id="g9-y2-u37" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#146c55"/></marker></defs><rect x="0" y="195" width="400" height="25" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1"/><text x="10" y="213" font-size="12" fill="#3b7ddd">溫暖海面：提供大量水氣</text><rect x="140" y="50" width="44" height="145" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="162" cy="50" rx="30" ry="14" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="216" y="50" width="44" height="145" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="238" cy="50" rx="30" ry="14" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="80" cy="120" rx="24" ry="14" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="60" y="120" width="40" height="75" fill="#ffffff" stroke="none" stroke-width="0"/><ellipse cx="320" cy="120" rx="24" ry="14" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="300" y="120" width="40" height="75" fill="#ffffff" stroke="none" stroke-width="0"/><ellipse cx="40" cy="150" rx="24" ry="14" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="20" y="150" width="40" height="45" fill="#ffffff" stroke="none" stroke-width="0"/><ellipse cx="360" cy="150" rx="24" ry="14" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="340" y="150" width="40" height="45" fill="#ffffff" stroke="none" stroke-width="0"/><line x1="200" y1="60" x2="200" y2="170" stroke="#146c55" stroke-width="2" marker-end="url(#g9-y2-u37)"/><text x="200" y="190" font-size="12" fill="#146c55" text-anchor="middle" font-weight="bold">颱風眼</text><line x1="10" y1="185" x2="130" y2="185" stroke="#17332b" stroke-width="1.8" marker-end="url(#g9-y1-u37)"/><line x1="390" y1="185" x2="270" y2="185" stroke="#17332b" stroke-width="1.8" marker-end="url(#g9-y1-u37)"/><line x1="162" y1="170" x2="162" y2="70" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-y1-u37)"/><line x1="238" y1="170" x2="238" y2="70" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-y1-u37)"/><line x1="150" y1="30" x2="90" y2="30" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-y1-u37)"/><line x1="250" y1="30" x2="310" y2="30" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-y1-u37)"/><text x="200" y="16" font-size="12" fill="#146c55" text-anchor="middle">眼內：下沉氣流、風雨小</text><text x="268" y="80" font-size="12" fill="#c0392b">眼牆：上升最旺盛</text><text x="268" y="96" font-size="12" fill="#c0392b">風雨最強</text><text x="5" y="100" font-size="12" fill="#17332b">螺旋雨帶</text><text x="10" y="236" font-size="11" fill="#17332b">剖面示意圖：低層空氣向中心吹入，在眼牆上升</text></svg>
+^ 焚風的成因示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="g9-n1-u38" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker><marker id="g9-n2-u38" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs><polygon points="80,180 200,50 320,180" fill="#e8f3ec" stroke="#146c55" stroke-width="1.5"/><line x1="0" y1="180" x2="400" y2="180" stroke="#17332b" stroke-width="1.5"/><line x1="10" y1="168" x2="75" y2="168" stroke="#3b7ddd" stroke-width="2.2" marker-end="url(#g9-n1-u38)"/><text x="12" y="160" font-size="12" fill="#3b7ddd">西風</text><line x1="95" y1="162" x2="182" y2="72" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-n1-u38)"/><line x1="218" y1="72" x2="305" y2="162" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-n2-u38)"/><ellipse cx="135" cy="70" rx="19.8" ry="9.9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="122.4" cy="72.7" rx="11.7" ry="8.1" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="148.5" cy="72.7" rx="11.7" ry="8.1" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="113.4" y="70" width="43.2" height="8.1" fill="#ffffff" stroke="none"/><line x1="125" y1="82" x2="120" y2="100" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="138" y1="82" x2="133" y2="100" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><line x1="151" y1="82" x2="146" y2="100" stroke="#3b7ddd" stroke-width="1.2" stroke-dasharray="3 3"/><text x="200" y="40" font-size="12" fill="#146c55" text-anchor="middle">中央山脈（示意）</text><text x="5" y="200" font-size="12" fill="#3b7ddd">迎風坡：上升冷卻、成雲降雨</text><text x="225" y="200" font-size="12" fill="#c0392b">背風坡：下沉增溫</text><text x="225" y="216" font-size="12" fill="#c0392b">變得乾燥高溫＝焚風</text><text x="5" y="216" font-size="11" fill="#17332b">臺灣海峽一側</text><text x="330" y="170" font-size="12" fill="#17332b">臺東</text><text x="10" y="234" font-size="11" fill="#17332b">颱風中心在臺灣北方時，吹偏西風，臺東易出現焚風</text></svg>
+! 實驗：哪些條件會讓土石流更容易發生？
++ 準備三個相同的斜槽，裝入等量、同種的鬆散沙土，坡度都墊成 30 度，分別倒入 0、200、500 mL 的水。
++ 操縱變因：水量；控制變因：坡度、沙土種類和數量、倒水位置。結果：水越多，沙土越容易整團滑下、衝得越遠。
++ 再把水量固定為 500 mL，坡度改為 15 度和 30 度比較，操縱變因變成坡度。
++ 結果：坡度越陡，沙土越容易滑動，衝出的距離也越遠；若槽內是黏在一起的硬土塊，就幾乎不會滑動。
+* 結論：鬆散土石、足夠水量、陡坡三者缺一不可，豪雨使水量大增，所以颱風、梅雨期間山區最容易發生土石流。
+! 北半球颱風逆時針旋轉。當颱風中心位在臺灣北方海面時，臺灣大致吹什麼方向的風？為什麼這時臺東容易出現焚風？
++ 逆時針旋轉時，颱風中心南側的風是由西往東吹。
++ 臺灣在颱風中心的南側，所以吹偏西風。
++ 西風從臺灣海峽吹來，在中央山脈西側的迎風坡上升冷卻，水氣凝結降雨。
++ 越過山脈後沿東側背風坡下沉，空氣被壓縮而增溫，又已失去水氣而變乾。
++ 臺東正在背風坡，於是出現高溫乾燥的焚風。
+* 先用逆時針判斷各方位的風向，再看風從哪一側翻越山脈，背風的那一側就可能出現焚風。
+< 九年級/地球科學/氣團和鋒面
+< 七年級/地理/臺灣的氣候
 ## 海洋與大氣的交互作用 | 康軒九下 4-1｜翰林（114學年度）九下4-1
 - 洋流受風帶驅動。
 - 黑潮是暖流經臺灣東側。
@@ -3652,25 +4005,45 @@ LESSONS.push(`
 + 養分少、魚少。
 * 海氣互相牽動。
 ? 黑潮屬暖流或寒流？ => 暖流 || 寒流 || 深層流 || 潮汐流
-~ 由低緯向北。
+~ 黑潮從低緯度的熱帶海域往北流到較高緯度，水溫比周圍高，屬於暖流。寒流是由高緯度流向低緯度，例如日本東方的親潮。
 ? 海洋比熱大使沿海溫差？ => 較小 || 較大 || 相同 || 無限大
-~ 調節。
+~ 海水比熱大，吸收或放出熱量時溫度變化小，所以沿海的日溫差、年溫差都比內陸小。選較大是把比熱的作用弄反了。
 ? 聖嬰指海溫異常？ => 偏高 || 偏低 || 不變 || 結冰
-~ 赤道中東太平洋。
+~ 聖嬰現象是赤道中、東太平洋海水溫度異常偏高。海溫異常偏低的是反聖嬰現象。
 ? 洋流主要由什麼推動？ => 風（及密度差） || 地震 || 月光 || 海底生物
-~ 表層風驅流。
+~ 表層洋流主要由長期吹拂的盛行風推動，再加上溫度、鹽度造成的密度差。地震可能引起海嘯，但不會形成長期的洋流。
 ? 聖嬰現象發生在？ => 赤道東太平洋 || 北極海 || 地中海 || 印度北部陸地
-~ 海溫異常。
+~ 聖嬰現象發生在赤道東太平洋（南美洲祕魯外海一帶），表層海溫異常升高。北極海、地中海都不在赤道太平洋。
 ? 反聖嬰指東太平洋海溫？ => 偏低 || 偏高 || 不變 || 沸騰
-~ 相反現象。
+~ 反聖嬰和聖嬰相反，東風增強，東太平洋冷水湧升變強，海溫異常偏低。選偏高是把聖嬰和反聖嬰搞混了。
 ? 臺灣東側的主要暖流？ => 黑潮 || 親潮 || 秘魯涼流 || 本格拉涼流
-~ 由南向北。
+~ 黑潮是流經臺灣東側的暖流，由南向北。親潮是日本東北方的寒流，祕魯涼流和本格拉涼流分別在南美洲和非洲西岸。
 ? 海洋對氣候的作用？ => 調節氣溫 || 使氣溫劇變 || 不吸收熱 || 阻止降雨
-~ 比熱大。
+~ 海洋比熱大，能吸收、儲存大量熱量，再由洋流把熱帶到各地，有調節氣溫的作用。海洋使氣溫變化變小，不是劇變。
 ? 聖嬰年時，赤道東太平洋（祕魯沿岸）的湧升流會？ => 減弱，漁獲量減少 || 增強，漁獲量增加 || 完全不受影響 || 增強，使海溫下降
-~ 聖嬰時東太平洋海溫偏高、湧升流減弱，養分減少使漁獲變少。
+~ 聖嬰時東風減弱、暖水東移，祕魯沿岸冷水湧升減弱，帶上來的養分變少，浮游生物和魚群減少，漁獲量下降。
 ? 洋流在調節氣候上的作用之一，是把熱量從低緯度帶往？ => 高緯度 || 赤道 || 地心 || 太空
-~ 暖流把熱帶的熱量帶往高緯度，使溫差變小。
+~ 暖流從熱帶流向高緯度，把熱量帶到較冷的地方，使高低緯度的溫差變小，例如北大西洋暖流使西歐冬季較溫和。
+> 海水的比熱比陸地大，吸收或放出同樣的熱量，溫度變化較小。所以靠海的地方白天不會太熱、晚上不會太冷，日溫差和年溫差都比內陸小；夏天海洋吸熱、冬天放熱，海洋就像地球的大型調溫器。
+> 洋流是海水長時間朝固定方向的大規模流動，表層洋流主要由盛行風吹動，也和溫度、鹽度造成的密度差有關。從低緯度流向高緯度的叫暖流，從高緯度流向低緯度的叫寒流。洋流把熱量從低緯度帶到高緯度，讓地球南北的溫差變小。
+> 黑潮是流經臺灣東部海域的暖流，由南往北流，水溫較高、透明度高，因為浮游生物較少，海水看起來深藍近黑而得名。黑潮帶來溫暖的海水和洄游魚類，臺灣東部的鬼頭刀、鰹魚等漁業都和它有關。
+> 平常赤道太平洋吹東風（信風），把溫暖的表層海水吹向西太平洋，東太平洋的祕魯沿岸則有深層冷水湧升，帶來豐富的養分和魚群，所以祕魯是重要漁場。
+> 聖嬰現象發生時東風減弱，暖水往東回流，赤道中、東太平洋海溫異常偏高、湧升流減弱，祕魯漁獲減少、降雨增多，西太平洋則可能乾旱。反聖嬰時東風增強，東太平洋海溫異常偏低。海洋和大氣就這樣互相牽動。
+^ 正常年：東風強，暖水堆在西太平洋｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="g9-o1-u39" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker><marker id="g9-o2-u39" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="0" y="70" width="22" height="140" fill="#e8dcc0" stroke="#17332b" stroke-width="1"/><rect x="378" y="70" width="22" height="140" fill="#e8dcc0" stroke="#17332b" stroke-width="1"/><text x="4" y="64" font-size="11" fill="#17332b">印尼</text><text x="372" y="64" font-size="11" fill="#17332b">祕魯</text><polygon points="22,82 378,92 378,108 22,150" fill="#fbe7e4" stroke="#c0392b" stroke-width="1"/><polygon points="22,150 378,108 378,210 22,210" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1"/><line x1="350" y1="38" x2="70" y2="38" stroke="#17332b" stroke-width="2.5" marker-end="url(#g9-o2-u39)"/><text x="210" y="30" font-size="12" fill="#17332b" text-anchor="middle">東風（信風）強</text><ellipse cx="70" cy="58" rx="22" ry="11" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="56" cy="61" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="85" cy="61" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="46" y="58" width="48" height="9" fill="#ffffff" stroke="none"/><text x="30" y="118" font-size="12" fill="#c0392b">暖水堆積</text><text x="30" y="132" font-size="12" fill="#c0392b">多雨</text><line x1="355" y1="200" x2="355" y2="98" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-o1-u39)"/><text x="260" y="160" font-size="12" fill="#3b7ddd">冷水湧升</text><text x="260" y="174" font-size="12" fill="#3b7ddd">養分多、魚多</text><line x1="330" y1="46" x2="330" y2="82" stroke="#17332b" stroke-width="1.5" marker-end="url(#g9-o2-u39)"/><text x="270" y="66" font-size="11" fill="#17332b">下沉、少雨</text><text x="10" y="232" font-size="12" fill="#17332b">正常年（赤道太平洋剖面示意圖）</text></svg>
+^ 聖嬰年：東風減弱，暖水向東移｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="g9-o3-u40" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="g9-o4-u40" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="0" y="70" width="22" height="140" fill="#e8dcc0" stroke="#17332b" stroke-width="1"/><rect x="378" y="70" width="22" height="140" fill="#e8dcc0" stroke="#17332b" stroke-width="1"/><text x="4" y="64" font-size="11" fill="#17332b">印尼</text><text x="372" y="64" font-size="11" fill="#17332b">祕魯</text><polygon points="22,86 378,88 378,135 22,135" fill="#fbe7e4" stroke="#c0392b" stroke-width="1"/><polygon points="22,135 378,135 378,210 22,210" fill="#e3eefb" stroke="#3b7ddd" stroke-width="1"/><line x1="160" y1="38" x2="110" y2="38" stroke="#17332b" stroke-width="2" marker-end="url(#g9-o4-u40)"/><text x="140" y="30" font-size="12" fill="#17332b" text-anchor="middle">東風減弱</text><line x1="120" y1="112" x2="250" y2="112" stroke="#c0392b" stroke-width="2" marker-end="url(#g9-o3-u40)"/><text x="150" y="104" font-size="12" fill="#c0392b">暖水向東移</text><ellipse cx="300" cy="58" rx="22" ry="11" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="286" cy="61" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><ellipse cx="315" cy="61" rx="13" ry="9" fill="#ffffff" stroke="#17332b" stroke-width="1.2"/><rect x="276" y="58" width="48" height="9" fill="#ffffff" stroke="none"/><text x="250" y="160" font-size="12" fill="#c0392b">東太平洋海溫偏高</text><text x="250" y="174" font-size="12" fill="#c0392b">湧升減弱、多雨</text><line x1="355" y1="200" x2="355" y2="170" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#g9-o3-u40)"/><text x="30" y="160" font-size="12" fill="#17332b">西太平洋</text><text x="30" y="174" font-size="12" fill="#17332b">降雨減少、乾旱</text><text x="10" y="232" font-size="12" fill="#17332b">聖嬰年（赤道太平洋剖面示意圖）</text></svg>
+! 實驗：風能推動表層海水流動嗎？
++ 在大淺盤中裝水，水面撒上小紙屑，用吹風機的冷風從盤的一側貼著水面持續吹 1 分鐘，再關掉吹風機。
++ 操縱變因：有沒有風吹；控制變因：水量、紙屑數量、吹風機強度和角度。
++ 結果：不吹風時紙屑幾乎不動；吹風時紙屑順著風向移動，堆到下風處，再沿盤邊轉向流動；關掉吹風機後，堆在下風處的水和紙屑開始往回流。
+* 結論：表層洋流主要由盛行風吹動；風一減弱，被吹過去的海水就會往回流，就像聖嬰時東風減弱、暖水回流到東太平洋。
+! 聖嬰年時，為什麼南美洲祕魯沿岸常下大雨，而印尼、澳洲東部一帶卻容易乾旱？
++ 正常年：東風把暖水吹到西太平洋，西側海溫高、空氣上升多雨；東側冷水湧升、空氣下沉少雨。
++ 聖嬰年：東風減弱，暖水向東移到中、東太平洋。
++ 東太平洋海溫升高，空氣受熱上升，水氣凝結，祕魯沿岸降雨增多，甚至淹水。
++ 西太平洋的暖水減少，上升氣流減弱，降雨減少而乾旱，容易發生森林火災。
+* 哪裡海水暖，哪裡空氣就容易上升下雨；聖嬰把暖水的位置往東移，多雨區也跟著東移。
+< 八年級/理化/熱量與比熱
+< 九年級/地球科學/天氣變化
 ## 溫室效應與全球暖化 | 康軒九下 4-2｜翰林（114學年度）九下4-2
 - 溫室氣體吸收地表紅外輻射。
 - 水氣、CO₂、甲烷。
@@ -3684,23 +4057,43 @@ LESSONS.push(`
 + 支持再生能源。
 * 調適與減緩都需要。
 ? 沒有溫室效應地球會？ => 很冷 || 非常熱 || 溫度不變 || 沒有大氣
-~ 熱留不住。
+~ 沒有溫室效應，地面放出的熱會直接散到太空，地球平均氣溫約只有 −18 °C，非常寒冷。溫室效應讓平均氣溫維持在約 15 °C。
 ? 海平面上升原因舉一？ => 陸冰融化、海水熱膨脹 || 海水溫度下降收縮 || 南極冰增加 || 降雨減少唯一
-~ 兩者皆增水位。
+~ 陸地冰川融化流入海洋使海水變多，海水受熱體積膨脹，兩者都讓海平面上升。海水降溫會收縮，南極冰增加會讓海平面下降。
 ? 甲烷來源舉一？ => 牛隻腸胃發酵 || 太陽能板 || 風力發電機 || 植樹行光合作用
-~ 畜牧排放。
+~ 牛等反芻動物腸胃中的微生物發酵會產生甲烷並排出。太陽能板、風力發電機不燃燒燃料；植樹行光合作用是吸收二氧化碳。
 ? 下列何者是溫室氣體？ => 二氧化碳 || 氮氣 || 氧氣 || 氬氣
-~ 吸收紅外線。
+~ 二氧化碳能吸收地面放出的紅外線，是溫室氣體。氮氣、氧氣、氬氣雖然含量多，卻幾乎不吸收紅外線，不是溫室氣體。
 ? 大氣中 CO₂ 增加主因？ => 燃燒化石燃料 || 植物光合作用 || 海洋結冰 || 火箭發射唯一
-~ 人為排放。
+~ 人類燃燒煤、石油、天然氣等化石燃料，排放大量二氧化碳，是濃度增加的主因。植物行光合作用反而會吸收二氧化碳。
 ? 減緩暖化的做法？ => 節能減碳、使用再生能源 || 增加燃煤 || 砍伐森林 || 多開空車
-~ 降低排放。
+~ 節能減碳、使用太陽能和風力等再生能源，能減少溫室氣體排放，減緩暖化。燃煤、砍伐森林、多開空車都會增加二氧化碳。
 ? 溫室效應的原理？ => 吸收地面放出的紅外輻射再放出 || 反射所有陽光 || 阻止空氣流動使地球不轉 || 製造臭氧
-~ 保溫作用。
+~ 溫室氣體吸收地面放出的紅外輻射，再向四周放出，部分回到地面，使熱不易散失。它不是反射陽光，也和製造臭氧無關。
 ? 全球暖化可能造成？ => 極端天氣增加 || 冰川擴張 || 海平面下降 || 地震停止
-~ 熱浪與強降雨。
+~ 暖化使大氣的能量和水氣增加，熱浪、豪雨、乾旱等極端天氣變多。暖化會使冰川縮小、海平面上升，選冰川擴張正好相反。
 ? 冰川和海冰融化後，地表反射的陽光變少，對暖化的影響是？ => 加劇暖化 || 減緩暖化 || 沒有影響 || 使暖化停止
-~ 冰雪反射率高，融化後地表吸收更多陽光，溫度更高。
+~ 冰雪顏色白、反射陽光多；融化後露出深色的海面或地面，吸收更多陽光，溫度升高又讓更多冰融化，暖化因此加劇。
 ? 植樹造林有助於減緩全球暖化，原因是？ => 植物行光合作用吸收二氧化碳 || 植物會放出大量甲烷 || 樹木會反射全部陽光 || 樹木能製造冰
-~ 光合作用吸收大氣中的二氧化碳，減少溫室氣體。
+~ 植物行光合作用吸收大氣中的二氧化碳並把碳固定在體內，減少溫室氣體。植物不會大量放出甲烷，也無法製造冰。
+> 太陽光穿過大氣照到地面，地面吸熱變暖後，再以紅外線（熱輻射）向外放出。大氣中的溫室氣體會吸收這些紅外線，再向四面八方放出，其中一部分回到地面，讓熱不會一下子散失到太空，這就是溫室效應。它就像替地球蓋了一條被子。
+> 溫室效應本身不是壞事。如果完全沒有溫室效應，地球平均氣溫約只有 −18 °C，生物很難生存；有了自然的溫室效應，平均氣溫約 15 °C。主要的溫室氣體有水氣、二氧化碳、甲烷等；大氣中最多的氮氣和氧氣幾乎不吸收紅外線，不是溫室氣體。
+> 工業革命以後，人類大量燃燒煤、石油、天然氣等化石燃料，又砍伐森林，使大氣中的二氧化碳濃度明顯升高；畜牧業的牛隻腸胃發酵、垃圾掩埋場、稻田則會排放甲烷。溫室氣體增加使溫室效應增強，全球平均氣溫上升，稱為全球暖化。
+> 全球暖化的影響包括：陸地冰川融化流入海洋、海水受熱膨脹，使海平面上升；熱浪、豪雨、乾旱等極端天氣變多；冰雪融化後地表反射的陽光變少、吸收更多熱，又讓暖化加劇。因應方法分減緩（節能減碳、發展再生能源、植樹造林）和調適（加強防洪、調整作物）兩方面。
+^ 溫室效應示意圖｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225"><defs><marker id="g9-g1-u41" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="g9-g2-u41" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b7ddd"/></marker></defs><circle cx="30" cy="25" r="16" fill="#f6efdc" stroke="#c0392b" stroke-width="2"/><text x="52" y="22" font-size="12" fill="#c0392b">太陽</text><rect x="0" y="60" width="400" height="50" fill="#eef3fb" stroke="#3b7ddd" stroke-width="1"/><text x="285" y="82" font-size="12" fill="#3b7ddd">大氣中的溫室氣體</text><text x="285" y="99" font-size="12" fill="#3b7ddd">（水氣、CO₂、甲烷）</text><rect x="0" y="185" width="400" height="35" fill="#e8f3ec" stroke="#146c55" stroke-width="1"/><text x="200" y="210" font-size="12" fill="#146c55" text-anchor="middle">地面吸收陽光後變暖，再放出紅外線</text><line x1="30" y1="42" x2="100" y2="182" stroke="#c0392b" stroke-width="2.2" marker-end="url(#g9-g1-u41)"/><text x="20" y="150" font-size="12" fill="#c0392b">陽光</text><line x1="110" y1="182" x2="150" y2="10" stroke="#c0392b" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#g9-g1-u41)"/><text x="140" y="150" font-size="11" fill="#c0392b">部分反射</text><path d="M205,182 Q199,168 205,154 Q211,140 205,126 Q199,112 205,98" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-g2-u41)"/><text x="213" y="175" font-size="11" fill="#3b7ddd">紅外線</text><line x1="212" y1="95" x2="228" y2="12" stroke="#3b7ddd" stroke-width="1.5" marker-end="url(#g9-g2-u41)"/><text x="234" y="24" font-size="11" fill="#3b7ddd">部分散失到太空</text><path d="M260,98 Q266,112 260,126 Q254,140 260,154 Q266,168 260,182" fill="none" stroke="#3b7ddd" stroke-width="2" marker-end="url(#g9-g2-u41)"/><text x="270" y="140" font-size="11" fill="#3b7ddd">部分放回地面</text><text x="270" y="154" font-size="11" fill="#3b7ddd">使地面保溫</text></svg>
+^ 冰雪融化使暖化加劇的循環｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210"><defs><marker id="g9-b1-u42" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><rect x="20" y="20" width="150" height="44" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/><text x="95" y="39" font-size="12" fill="#c0392b" text-anchor="middle">全球氣溫上升</text><text x="95" y="55" font-size="12" fill="#c0392b" text-anchor="middle">（溫室氣體增加）</text><rect x="230" y="20" width="150" height="44" rx="6" fill="#ffffff" stroke="#3b7ddd" stroke-width="1.5"/><text x="305" y="39" font-size="12" fill="#3b7ddd" text-anchor="middle">冰川、海冰融化</text><text x="305" y="55" font-size="12" fill="#3b7ddd" text-anchor="middle">白色冰雪變少</text><rect x="230" y="130" width="150" height="44" rx="6" fill="#ffffff" stroke="#17332b" stroke-width="1.5"/><text x="305" y="149" font-size="12" fill="#17332b" text-anchor="middle">深色海面、地面露出</text><text x="305" y="165" font-size="12" fill="#17332b" text-anchor="middle">反射陽光變少</text><rect x="20" y="130" width="150" height="44" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="1.5"/><text x="95" y="149" font-size="12" fill="#c0392b" text-anchor="middle">吸收更多陽光</text><text x="95" y="165" font-size="12" fill="#c0392b" text-anchor="middle">溫度更高</text><line x1="172" y1="42" x2="228" y2="42" stroke="#17332b" stroke-width="2" marker-end="url(#g9-b1-u42)"/><line x1="305" y1="66" x2="305" y2="128" stroke="#17332b" stroke-width="2" marker-end="url(#g9-b1-u42)"/><line x1="228" y1="152" x2="172" y2="152" stroke="#17332b" stroke-width="2" marker-end="url(#g9-b1-u42)"/><line x1="95" y1="128" x2="95" y2="66" stroke="#17332b" stroke-width="2" marker-end="url(#g9-b1-u42)"/><text x="200" y="98" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="bold">循環加劇</text><text x="10" y="200" font-size="12" fill="#17332b">正回饋：結果又加強原因，所以暖化會越來越快</text></svg>
+! 實驗：二氧化碳較多的空氣，照光後升溫比較多嗎？
++ 取兩個相同的透明寶特瓶，甲瓶灌入二氧化碳（可用小蘇打加醋產生後導入），乙瓶是一般空氣，各插一支溫度計並密封。
++ 兩瓶並排，用同一盞燈從相同距離照射 20 分鐘，每 2 分鐘記錄溫度。
++ 操縱變因：瓶內氣體種類；控制變因：瓶子、燈的功率和距離、照射時間、初溫。
++ 結果：甲瓶（二氧化碳）的溫度上升得比乙瓶多。
+* 結論：二氧化碳能吸收熱輻射、留住熱，大氣中二氧化碳越多，保溫效果越強，地球就越暖。
+! 北極的海冰是浮在海上的冰，格陵蘭和南極大陸上的冰則壓在陸地上。如果兩者都融化，哪一種會讓海平面明顯上升？為什麼？（提示：用浮力的觀念想）
++ 海冰浮在海上，它排開的海水重量等於冰本身的重量，原本就已「占了」海中的體積。
++ 海冰融化成水後，重量不變，大約剛好填回原本排開的體積，所以海平面幾乎不變。
++ 陸地上的冰原本不在海裡，融化後流入海洋，使海水的總量增加，海平面就上升。
++ 再加上暖化使海水溫度升高、體積膨脹，也會讓海平面上升。
+* 判斷關鍵是冰原本在不在海裡：浮冰融化幾乎不改變海平面，陸冰流入海洋才會使海平面上升。
+< 九年級/地球科學/大氣的組成和結構
+< 八年級/理化/熱的傳播方式
 `);

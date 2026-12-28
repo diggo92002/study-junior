@@ -101,6 +101,7 @@ LESSONS.push(`
 + 22 + (−30) = −8，所以他在海平面下 8 公尺。
 + 和出發點相差：(−8) − (−18) = −8 + 18 = 10 公尺。
 * 先規定哪個方向是正，再用交換律把正負分開加，長串加減最不容易出錯。
+< 七年級/數學/負數與數線
 ## 整數的乘除與四則運算 | 康軒七上 1-3｜翰林（114學年度）七上1-3
 - 同號相乘除得正，異號得負。
 - 負數個數是奇數，乘積為負。
@@ -151,6 +152,7 @@ LESSONS.push(`
 + 最後 −2 − (−9) = −2 + 9 = 7。
 + 答案是 7。
 * 括號裡也要遵守先乘除後加減；每一步只做一件事，就不會亂。
+< 七年級/數學/整數的加減
 ## 指數記法與科學記號 | 康軒七上 1-4｜翰林（114學年度）七上1-4
 - aⁿ 表示 n 個 a 相乘。
 - (−2)² = 4，−2² = −4。
@@ -201,6 +203,7 @@ LESSONS.push(`
 + 乘除由左到右：(−8) × (−1) = 8，8 ÷ 4 = 2。
 + 最後相加：−16 + 2 = −14。
 * 順序是先次方、再乘除、後加減；算次方前先看清楚負號有沒有被括號包住。
+< 七年級/數學/整數的乘除與四則運算
 ## 因數與倍數 | 康軒七上 2-1｜翰林（114學年度）七上2-1
 - 整除時，除數是因數，被除數是倍數。
 - 質數只有 1 和本身兩個因數。
@@ -252,6 +255,7 @@ LESSONS.push(`
 + 25 = 5² 需要 2 個 5，但 a 只有 1 個 5，所以 25 不是 a 的因數。
 + 18、40、45、120 的次方都沒有超過，所以都是 a 的因數。
 * 因數就是從 a 的質因數裡挑一部分相乘，挑的個數不能比 a 有的還多。
+< 七年級/數學/整數的乘除與四則運算
 ## 最大公因數與最小公倍數 | 康軒七上 2-2｜翰林（114學年度）七上2-2
 - 最大公因數：共同因數中最大者。
 - 最小公倍數：共同倍數中最小者。
@@ -303,6 +307,7 @@ LESSONS.push(`
 + 糖果數 − 1 = 72，所以糖果至少有 72 + 1 = 73 顆。
 + 驗算：73 ÷ 6 = 12 餘 1、73 ÷ 8 = 9 餘 1、73 ÷ 9 = 8 餘 1。
 * 先把多出來的 1 顆拿掉，剩下的就能剛好裝完，問題就變成找最小公倍數。
+< 七年級/數學/因數與倍數
 ## 分數的四則運算 | 康軒七上 2-3｜翰林（114學年度）七上2-3
 - 加減要先通分。
 - 乘法：分子乘分子，分母乘分母。
@@ -353,6 +358,8 @@ LESSONS.push(`
 + 乘法：3/4 × 4/9 = 1/3。
 + 最後相減：3/2 − 1/3 = 9/6 − 2/6 = 7/6。
 * 分數的計算順序和整數一樣：括號、次方、乘除、加減，每一步算完就先約分。
+< 七年級/數學/最大公因數與最小公倍數
+< 七年級/數學/整數的乘除與四則運算
 ## 指數律 | 康軒七上 2-4｜翰林（114學年度）七上2-4
 - aᵐ × aⁿ = aᵐ⁺ⁿ。
 - aᵐ ÷ aⁿ = aᵐ⁻ⁿ（a 不為 0）。
@@ -403,6 +410,7 @@ LESSONS.push(`
 + 5²⁰ = (5²)¹⁰ = 25¹⁰。
 + 指數相同時，底數大的就大：16 < 25 < 27，所以 2⁴⁰ < 5²⁰ < 3³⁰。
 * 指數律可以倒過來用：先把指數化成一樣，比大小就只要比底數。
+< 七年級/數學/指數記法與科學記號
 ## 代數式的化簡 | 康軒七上 3-1｜翰林（114學年度）七上3-1
 - 用文字代表未知或變動的數。
 - 乘號常省略，數字寫在文字前。
@@ -453,6 +461,8 @@ LESSONS.push(`
 + 化簡結果是 x² − 2。
 + 代入 x = −3：(−3)² − 2 = 9 − 2 = 7。
 * 先化簡後 x 項剛好抵消，代入只要算一次；如果直接代入，要算很多步，容易出錯。
+< 七年級/數學/整數的乘除與四則運算
+< 七年級/數學/分數的四則運算
 ## 一元一次方程式 | 康軒七上 3-2｜翰林（114學年度）七上3-2
 - 只有一個未知數且次數是一。
 - 解：使等式成立的數。
@@ -503,6 +513,7 @@ LESSONS.push(`
 + 5x = 10，x = 2。
 + 驗算：(4 − 1)/3 − (2 − 2)/4 = 1 − 0 = 1，正確。
 * 去分母時每一項都要乘，分子要當成一個整體加上括號，前面的負號才不會漏乘。
+< 七年級/數學/代數式的化簡
 ## 一元一次方程式的應用 | 康軒七上 3-3｜翰林（114學年度）七上3-3
 - 步驟：設未知數、列式、解、檢查是否合理。
 - 找出題目中的等量關係。
@@ -555,6 +566,7 @@ LESSONS.push(`
 + 哥哥騎了 12 × 2 = 24 公里，所以相遇點距離甲地 24 公里。
 + 驗算：弟弟走了 6 × 3 = 18 公里，24 + 18 = 42，正確。
 * 相遇題的等量關係是「兩人路程和 = 全程」；先出發的人，時間要多算。
+< 七年級/數學/一元一次方程式
 @七年級/數學/下
 ## 二元一次方程式 | 康軒七下 1-1｜翰林（114學年度）七下1-1
 - 兩個未知數，次數都是一。
@@ -592,7 +604,7 @@ LESSONS.push(`
 > 為什麼一個二元一次方程式有無限多組解？因為兩個未知數只被一個條件綁住：x 隨便給一個值，就能算出對應的 y。例如 x + y = 6，x = 1 時 y = 5，x = 1.5 時 y = 4.5，x = −2 時 y = 8……永遠列不完。
 > 判斷一組數是不是解，就把 x、y 同時代入，看等號兩邊是否相等。(a, b) 代表 x = a、y = b，順序不能反；常見錯誤是把 x、y 代反，或只算出左邊就急著下結論。
 > 生活情境題常會限制解的範圍，例如硬幣枚數、人數一定是正整數（或 0 以上的整數），這時解就不再是無限多組。做法是讓係數較大的未知數從小到大一個一個代入，算出另一個是不是正整數，就能不漏不多地把解全部列出來。
-^ 2x + y = 7 的正整數解只有三組（紅點），其他的解都在虛線上｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><defs><marker id="m7bar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="24.4" y1="210" x2="164.8" y2="210" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar1)"/><line x1="40" y1="225.6" x2="40" y2="7.2" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar1)"/><text x="160.8" y="226" font-size="13" fill="#17332b">x</text><text x="46" y="13.2" font-size="13" fill="#17332b">y</text><text x="28" y="224" font-size="12" fill="#17332b">O</text><line x1="66" y1="207" x2="66" y2="213" stroke="#17332b"/><text x="66" y="225" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="92" y1="207" x2="92" y2="213" stroke="#17332b"/><text x="92" y="225" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="118" y1="207" x2="118" y2="213" stroke="#17332b"/><text x="118" y="225" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="144" y1="207" x2="144" y2="213" stroke="#17332b"/><text x="144" y="225" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="37" y1="184" x2="43" y2="184" stroke="#17332b"/><text x="34" y="188" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="37" y1="158" x2="43" y2="158" stroke="#17332b"/><text x="34" y="162" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="37" y1="132" x2="43" y2="132" stroke="#17332b"/><text x="34" y="136" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="37" y1="106" x2="43" y2="106" stroke="#17332b"/><text x="34" y="110" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="37" y1="80" x2="43" y2="80" stroke="#17332b"/><text x="34" y="84" font-size="11" fill="#17332b" text-anchor="end">5</text><line x1="37" y1="54" x2="43" y2="54" stroke="#17332b"/><text x="34" y="58" font-size="11" fill="#17332b" text-anchor="end">6</text><line x1="37" y1="28" x2="43" y2="28" stroke="#17332b"/><text x="34" y="32" font-size="11" fill="#17332b" text-anchor="end">7</text><line x1="40" y1="28" x2="131" y2="210" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="66" cy="80" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="74" y="74" font-size="13" fill="#c0392b" text-anchor="start">(1, 5)</text><circle cx="92" cy="132" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="100" y="126" font-size="13" fill="#c0392b" text-anchor="start">(2, 3)</text><circle cx="118" cy="184" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="126" y="178" font-size="13" fill="#c0392b" text-anchor="start">(3, 1)</text><text x="97.2" y="54" font-size="13" fill="#3b7ddd" text-anchor="start">2x + y = 7</text></svg>
+^ 2x + y = 7 的正整數解只有三組（紅點），其他的解都在虛線上｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><defs><marker id="m7bar1-u112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="24.4" y1="210" x2="164.8" y2="210" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar1-u112)"/><line x1="40" y1="225.6" x2="40" y2="7.2" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar1-u112)"/><text x="160.8" y="226" font-size="13" fill="#17332b">x</text><text x="46" y="13.2" font-size="13" fill="#17332b">y</text><text x="28" y="224" font-size="12" fill="#17332b">O</text><line x1="66" y1="207" x2="66" y2="213" stroke="#17332b"/><text x="66" y="225" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="92" y1="207" x2="92" y2="213" stroke="#17332b"/><text x="92" y="225" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="118" y1="207" x2="118" y2="213" stroke="#17332b"/><text x="118" y="225" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="144" y1="207" x2="144" y2="213" stroke="#17332b"/><text x="144" y="225" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="37" y1="184" x2="43" y2="184" stroke="#17332b"/><text x="34" y="188" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="37" y1="158" x2="43" y2="158" stroke="#17332b"/><text x="34" y="162" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="37" y1="132" x2="43" y2="132" stroke="#17332b"/><text x="34" y="136" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="37" y1="106" x2="43" y2="106" stroke="#17332b"/><text x="34" y="110" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="37" y1="80" x2="43" y2="80" stroke="#17332b"/><text x="34" y="84" font-size="11" fill="#17332b" text-anchor="end">5</text><line x1="37" y1="54" x2="43" y2="54" stroke="#17332b"/><text x="34" y="58" font-size="11" fill="#17332b" text-anchor="end">6</text><line x1="37" y1="28" x2="43" y2="28" stroke="#17332b"/><text x="34" y="32" font-size="11" fill="#17332b" text-anchor="end">7</text><line x1="40" y1="28" x2="131" y2="210" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="66" cy="80" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="74" y="74" font-size="13" fill="#c0392b" text-anchor="start">(1, 5)</text><circle cx="92" cy="132" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="100" y="126" font-size="13" fill="#c0392b" text-anchor="start">(2, 3)</text><circle cx="118" cy="184" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="126" y="178" font-size="13" fill="#c0392b" text-anchor="start">(3, 1)</text><text x="97.2" y="54" font-size="13" fill="#3b7ddd" text-anchor="start">2x + y = 7</text></svg>
 ! 3x + 2y = 20 的正整數解有哪些？
 + 移項得 2y = 20 − 3x，要讓 y 是整數，20 − 3x 必須是偶數，所以 x 要是偶數。
 + x = 2 時，2y = 14，y = 7。
@@ -607,6 +619,7 @@ LESSONS.push(`
 + 共 3 種湊法，硬幣總數分別是 14、10、6 枚。
 + 最少 6 枚（50 元 3 枚、10 元 3 枚）。
 * 先約分讓式子變簡單；「至少 1 枚」表示 x、y 都要是正整數，負數的情況要刪掉。
+< 七年級/數學/一元一次方程式
 ## 解二元一次聯立方程式 | 康軒七下 1-2｜翰林（114學年度）七下1-2
 - 聯立解要同時滿足兩式。
 - 代入消去法：用一個未知數表示另一個。
@@ -643,7 +656,7 @@ LESSONS.push(`
 > 解法的核心是「消去」：先想辦法消掉一個未知數，問題就回到七上學過的一元一次方程式。代入消去法適合某個式子已經寫成 y = … 或 x = …，或有未知數的係數是 1 或 −1，把它整個代進另一式即可。
 > 加減消去法適合兩式某個未知數的係數相同或相反：係數相同就相減，相反就相加。若不相同，先把兩式各乘上適當的數，讓係數變成一樣。乘的時候式子的每一項都要乘，常見錯誤是漏乘右邊的常數項。
 > 求出一個未知數後，代回較簡單的式子求另一個，最後把答案代回「兩個」原式驗算。也要認識特殊情形：兩式其實是同一個式子（例如一式是另一式的 2 倍）就有無限多組解；左邊成比例但右邊不成比例（例如 x + y = 3 與 x + y = 5）就沒有解。
-^ x + y = 10 與 x − y = 4 的交點 (7, 3)，就是聯立方程式的解｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240"><defs><marker id="m7bar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="25.8" y1="214" x2="236.6" y2="214" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar2)"/><line x1="36" y1="224.2" x2="36" y2="30.4" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar2)"/><text x="232.6" y="230" font-size="13" fill="#17332b">x</text><text x="42" y="36.4" font-size="13" fill="#17332b">y</text><text x="24" y="228" font-size="12" fill="#17332b">O</text><line x1="53" y1="211" x2="53" y2="217" stroke="#17332b"/><text x="53" y="229" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="70" y1="211" x2="70" y2="217" stroke="#17332b"/><text x="70" y="229" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="87" y1="211" x2="87" y2="217" stroke="#17332b"/><text x="87" y="229" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="104" y1="211" x2="104" y2="217" stroke="#17332b"/><text x="104" y="229" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="121" y1="211" x2="121" y2="217" stroke="#17332b"/><text x="121" y="229" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="138" y1="211" x2="138" y2="217" stroke="#17332b"/><text x="138" y="229" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="155" y1="211" x2="155" y2="217" stroke="#17332b"/><text x="155" y="229" font-size="11" fill="#17332b" text-anchor="middle">7</text><line x1="172" y1="211" x2="172" y2="217" stroke="#17332b"/><text x="172" y="229" font-size="11" fill="#17332b" text-anchor="middle">8</text><line x1="189" y1="211" x2="189" y2="217" stroke="#17332b"/><text x="189" y="229" font-size="11" fill="#17332b" text-anchor="middle">9</text><line x1="206" y1="211" x2="206" y2="217" stroke="#17332b"/><text x="206" y="229" font-size="11" fill="#17332b" text-anchor="middle">10</text><line x1="223" y1="211" x2="223" y2="217" stroke="#17332b"/><text x="223" y="229" font-size="11" fill="#17332b" text-anchor="middle">11</text><line x1="33" y1="197" x2="39" y2="197" stroke="#17332b"/><text x="30" y="201" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="33" y1="180" x2="39" y2="180" stroke="#17332b"/><text x="30" y="184" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="33" y1="163" x2="39" y2="163" stroke="#17332b"/><text x="30" y="167" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="33" y1="146" x2="39" y2="146" stroke="#17332b"/><text x="30" y="150" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="33" y1="129" x2="39" y2="129" stroke="#17332b"/><text x="30" y="133" font-size="11" fill="#17332b" text-anchor="end">5</text><line x1="33" y1="112" x2="39" y2="112" stroke="#17332b"/><text x="30" y="116" font-size="11" fill="#17332b" text-anchor="end">6</text><line x1="33" y1="95" x2="39" y2="95" stroke="#17332b"/><text x="30" y="99" font-size="11" fill="#17332b" text-anchor="end">7</text><line x1="33" y1="78" x2="39" y2="78" stroke="#17332b"/><text x="30" y="82" font-size="11" fill="#17332b" text-anchor="end">8</text><line x1="33" y1="61" x2="39" y2="61" stroke="#17332b"/><text x="30" y="65" font-size="11" fill="#17332b" text-anchor="end">9</text><line x1="33" y1="44" x2="39" y2="44" stroke="#17332b"/><text x="30" y="48" font-size="11" fill="#17332b" text-anchor="end">10</text><line x1="36" y1="44" x2="206" y2="214" stroke="#146c55" stroke-width="2"/><line x1="87" y1="231" x2="231.5" y2="86.5" stroke="#3b7ddd" stroke-width="2"/><circle cx="155" cy="163" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="165" y="168" font-size="13" fill="#c0392b" text-anchor="start">(7, 3)</text><line x1="155" y1="214" x2="155" y2="163" stroke="#c0392b" stroke-width="1" stroke-dasharray="5 4"/><line x1="36" y1="163" x2="155" y2="163" stroke="#c0392b" stroke-width="1" stroke-dasharray="5 4"/><text x="61" y="55.9" font-size="13" fill="#146c55" text-anchor="start">x + y = 10</text><text x="149.4" y="77.4" font-size="13" fill="#3b7ddd" text-anchor="start">x − y = 4</text></svg>
+^ x + y = 10 與 x − y = 4 的交點 (7, 3)，就是聯立方程式的解｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240"><defs><marker id="m7bar2-u113" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="25.8" y1="214" x2="236.6" y2="214" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar2-u113)"/><line x1="36" y1="224.2" x2="36" y2="30.4" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar2-u113)"/><text x="232.6" y="230" font-size="13" fill="#17332b">x</text><text x="42" y="36.4" font-size="13" fill="#17332b">y</text><text x="24" y="228" font-size="12" fill="#17332b">O</text><line x1="53" y1="211" x2="53" y2="217" stroke="#17332b"/><text x="53" y="229" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="70" y1="211" x2="70" y2="217" stroke="#17332b"/><text x="70" y="229" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="87" y1="211" x2="87" y2="217" stroke="#17332b"/><text x="87" y="229" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="104" y1="211" x2="104" y2="217" stroke="#17332b"/><text x="104" y="229" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="121" y1="211" x2="121" y2="217" stroke="#17332b"/><text x="121" y="229" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="138" y1="211" x2="138" y2="217" stroke="#17332b"/><text x="138" y="229" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="155" y1="211" x2="155" y2="217" stroke="#17332b"/><text x="155" y="229" font-size="11" fill="#17332b" text-anchor="middle">7</text><line x1="172" y1="211" x2="172" y2="217" stroke="#17332b"/><text x="172" y="229" font-size="11" fill="#17332b" text-anchor="middle">8</text><line x1="189" y1="211" x2="189" y2="217" stroke="#17332b"/><text x="189" y="229" font-size="11" fill="#17332b" text-anchor="middle">9</text><line x1="206" y1="211" x2="206" y2="217" stroke="#17332b"/><text x="206" y="229" font-size="11" fill="#17332b" text-anchor="middle">10</text><line x1="223" y1="211" x2="223" y2="217" stroke="#17332b"/><text x="223" y="229" font-size="11" fill="#17332b" text-anchor="middle">11</text><line x1="33" y1="197" x2="39" y2="197" stroke="#17332b"/><text x="30" y="201" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="33" y1="180" x2="39" y2="180" stroke="#17332b"/><text x="30" y="184" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="33" y1="163" x2="39" y2="163" stroke="#17332b"/><text x="30" y="167" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="33" y1="146" x2="39" y2="146" stroke="#17332b"/><text x="30" y="150" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="33" y1="129" x2="39" y2="129" stroke="#17332b"/><text x="30" y="133" font-size="11" fill="#17332b" text-anchor="end">5</text><line x1="33" y1="112" x2="39" y2="112" stroke="#17332b"/><text x="30" y="116" font-size="11" fill="#17332b" text-anchor="end">6</text><line x1="33" y1="95" x2="39" y2="95" stroke="#17332b"/><text x="30" y="99" font-size="11" fill="#17332b" text-anchor="end">7</text><line x1="33" y1="78" x2="39" y2="78" stroke="#17332b"/><text x="30" y="82" font-size="11" fill="#17332b" text-anchor="end">8</text><line x1="33" y1="61" x2="39" y2="61" stroke="#17332b"/><text x="30" y="65" font-size="11" fill="#17332b" text-anchor="end">9</text><line x1="33" y1="44" x2="39" y2="44" stroke="#17332b"/><text x="30" y="48" font-size="11" fill="#17332b" text-anchor="end">10</text><line x1="36" y1="44" x2="206" y2="214" stroke="#146c55" stroke-width="2"/><line x1="87" y1="231" x2="231.5" y2="86.5" stroke="#3b7ddd" stroke-width="2"/><circle cx="155" cy="163" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="165" y="168" font-size="13" fill="#c0392b" text-anchor="start">(7, 3)</text><line x1="155" y1="214" x2="155" y2="163" stroke="#c0392b" stroke-width="1" stroke-dasharray="5 4"/><line x1="36" y1="163" x2="155" y2="163" stroke="#c0392b" stroke-width="1" stroke-dasharray="5 4"/><text x="61" y="55.9" font-size="13" fill="#146c55" text-anchor="start">x + y = 10</text><text x="149.4" y="77.4" font-size="13" fill="#3b7ddd" text-anchor="start">x − y = 4</text></svg>
 ! 解 2x + 3y = 13、3x − y = 3。
 + 第二式 y 的係數是 −1，移項得 y = 3x − 3。
 + 代入第一式：2x + 3(3x − 3) = 13。
@@ -658,6 +671,8 @@ LESSONS.push(`
 + 代回 3x + 2y = 15：9 + 2y = 15，y = 3。
 + 驗算原式：4/2 + 3/3 = 3，9 − 2 × 2 = 5，都成立。
 * 有分數或括號時，先整理成 ax + by = c 的標準形，再看哪個未知數的係數相同或相反，就能直接消去。
+< 七年級/數學/二元一次方程式
+< 七年級/數學/代數式的化簡
 ## 二元一次聯立方程式的應用 | 康軒七下 1-3｜翰林（114學年度）七下1-3
 - 兩個未知量要兩個條件。
 - 先清楚設 x、y 代表什麼。
@@ -708,6 +723,8 @@ LESSONS.push(`
 + 兩式相減：y = 500，代回得 x = 700。
 + 驗算：600 = 600；800 = 2 × 400。答：甲 700 元、乙 500 元。
 * 給錢的人減少、收錢的人增加，兩人都要改；「2 倍」要乘在乙「給完之後」的錢上，所以要加括號。
+< 七年級/數學/解二元一次聯立方程式
+< 七年級/數學/一元一次方程式的應用
 ## 直角坐標平面 | 康軒七下 2-1｜翰林（114學年度）七下2-1
 - x 軸水平、y 軸鉛直，交點是原點。
 - 點記為 (x, y)，先橫後縱。
@@ -744,7 +761,7 @@ LESSONS.push(`
 > 點的坐標寫成 (x, y)，一定是「先橫後縱」：先寫左右的位置（x 坐標），再寫上下的位置（y 坐標）。(2, 3) 和 (3, 2) 是不同的點，順序寫反是最常見的錯誤。從原點出發，向右、向上為正，向左、向下為負。
 > 兩軸把平面分成四個象限：從右上開始，依逆時針方向是第一、二、三、四象限，坐標符號分別是 (+, +)、(−, +)、(−, −)、(+, −)。在 x 軸或 y 軸上的點（有一個坐標是 0）不屬於任何象限，這是很常考的陷阱。
 > 點到 x 軸的距離看「上下」離多遠，所以是 |y|；到 y 軸的距離看「左右」離多遠，所以是 |x|。記法是：到哪一軸的距離，就看「另一個」坐標。距離不會是負的，所以要取絕對值。同理，y 坐標相同的兩點連線是水平線，長度就是 x 坐標相減。
-^ 四個象限的符號；P(−3, 4) 到 x 軸距離 4（看 y），到 y 軸距離 3（看 x）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="m7bar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="76.8" y1="120" x2="327.6" y2="120" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar3)"/><line x1="200" y1="221.2" x2="200" y2="14.4" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar3)"/><text x="323.6" y="136" font-size="13" fill="#17332b">x</text><text x="206" y="20.4" font-size="13" fill="#17332b">y</text><text x="188" y="134" font-size="12" fill="#17332b">O</text><line x1="90" y1="117" x2="90" y2="123" stroke="#17332b"/><text x="90" y="135" font-size="11" fill="#17332b" text-anchor="middle">-5</text><line x1="112" y1="117" x2="112" y2="123" stroke="#17332b"/><text x="112" y="135" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="134" y1="117" x2="134" y2="123" stroke="#17332b"/><text x="134" y="135" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="156" y1="117" x2="156" y2="123" stroke="#17332b"/><text x="156" y="135" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="178" y1="117" x2="178" y2="123" stroke="#17332b"/><text x="178" y="135" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="222" y1="117" x2="222" y2="123" stroke="#17332b"/><text x="222" y="135" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="244" y1="117" x2="244" y2="123" stroke="#17332b"/><text x="244" y="135" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="266" y1="117" x2="266" y2="123" stroke="#17332b"/><text x="266" y="135" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="288" y1="117" x2="288" y2="123" stroke="#17332b"/><text x="288" y="135" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="310" y1="117" x2="310" y2="123" stroke="#17332b"/><text x="310" y="135" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="197" y1="208" x2="203" y2="208" stroke="#17332b"/><text x="194" y="212" font-size="11" fill="#17332b" text-anchor="end">-4</text><line x1="197" y1="186" x2="203" y2="186" stroke="#17332b"/><text x="194" y="190" font-size="11" fill="#17332b" text-anchor="end">-3</text><line x1="197" y1="164" x2="203" y2="164" stroke="#17332b"/><text x="194" y="168" font-size="11" fill="#17332b" text-anchor="end">-2</text><line x1="197" y1="142" x2="203" y2="142" stroke="#17332b"/><text x="194" y="146" font-size="11" fill="#17332b" text-anchor="end">-1</text><line x1="197" y1="98" x2="203" y2="98" stroke="#17332b"/><text x="194" y="102" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="197" y1="76" x2="203" y2="76" stroke="#17332b"/><text x="194" y="80" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="197" y1="54" x2="203" y2="54" stroke="#17332b"/><text x="194" y="58" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="197" y1="32" x2="203" y2="32" stroke="#17332b"/><text x="194" y="36" font-size="11" fill="#17332b" text-anchor="end">4</text><text x="235.2" y="49.6" font-size="12" fill="#146c55" text-anchor="start">第一象限</text><text x="235.2" y="64.6" font-size="12" fill="#146c55" text-anchor="start">(+, +)</text><text x="81.2" y="84.8" font-size="12" fill="#146c55" text-anchor="start">第二象限</text><text x="81.2" y="99.8" font-size="12" fill="#146c55" text-anchor="start">(−, +)</text><text x="81.2" y="172.8" font-size="12" fill="#146c55" text-anchor="start">第三象限</text><text x="81.2" y="187.8" font-size="12" fill="#146c55" text-anchor="start">(−, −)</text><text x="235.2" y="172.8" font-size="12" fill="#146c55" text-anchor="start">第四象限</text><text x="235.2" y="187.8" font-size="12" fill="#146c55" text-anchor="start">(+, −)</text><line x1="134" y1="32" x2="200" y2="32" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="134" y1="32" x2="134" y2="120" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="134" cy="32" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="72" y="26" font-size="13" fill="#c0392b" text-anchor="start">P(−3, 4)</text><text x="163" y="26" font-size="13" fill="#c0392b" text-anchor="start">3</text><text x="139" y="80" font-size="13" fill="#3b7ddd" text-anchor="start">4</text></svg>
+^ 四個象限的符號；P(−3, 4) 到 x 軸距離 4（看 y），到 y 軸距離 3（看 x）｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240"><defs><marker id="m7bar3-u114" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="76.8" y1="120" x2="327.6" y2="120" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar3-u114)"/><line x1="200" y1="221.2" x2="200" y2="14.4" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar3-u114)"/><text x="323.6" y="136" font-size="13" fill="#17332b">x</text><text x="206" y="20.4" font-size="13" fill="#17332b">y</text><text x="188" y="134" font-size="12" fill="#17332b">O</text><line x1="90" y1="117" x2="90" y2="123" stroke="#17332b"/><text x="90" y="135" font-size="11" fill="#17332b" text-anchor="middle">-5</text><line x1="112" y1="117" x2="112" y2="123" stroke="#17332b"/><text x="112" y="135" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="134" y1="117" x2="134" y2="123" stroke="#17332b"/><text x="134" y="135" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="156" y1="117" x2="156" y2="123" stroke="#17332b"/><text x="156" y="135" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="178" y1="117" x2="178" y2="123" stroke="#17332b"/><text x="178" y="135" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="222" y1="117" x2="222" y2="123" stroke="#17332b"/><text x="222" y="135" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="244" y1="117" x2="244" y2="123" stroke="#17332b"/><text x="244" y="135" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="266" y1="117" x2="266" y2="123" stroke="#17332b"/><text x="266" y="135" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="288" y1="117" x2="288" y2="123" stroke="#17332b"/><text x="288" y="135" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="310" y1="117" x2="310" y2="123" stroke="#17332b"/><text x="310" y="135" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="197" y1="208" x2="203" y2="208" stroke="#17332b"/><text x="194" y="212" font-size="11" fill="#17332b" text-anchor="end">-4</text><line x1="197" y1="186" x2="203" y2="186" stroke="#17332b"/><text x="194" y="190" font-size="11" fill="#17332b" text-anchor="end">-3</text><line x1="197" y1="164" x2="203" y2="164" stroke="#17332b"/><text x="194" y="168" font-size="11" fill="#17332b" text-anchor="end">-2</text><line x1="197" y1="142" x2="203" y2="142" stroke="#17332b"/><text x="194" y="146" font-size="11" fill="#17332b" text-anchor="end">-1</text><line x1="197" y1="98" x2="203" y2="98" stroke="#17332b"/><text x="194" y="102" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="197" y1="76" x2="203" y2="76" stroke="#17332b"/><text x="194" y="80" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="197" y1="54" x2="203" y2="54" stroke="#17332b"/><text x="194" y="58" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="197" y1="32" x2="203" y2="32" stroke="#17332b"/><text x="194" y="36" font-size="11" fill="#17332b" text-anchor="end">4</text><text x="235.2" y="49.6" font-size="12" fill="#146c55" text-anchor="start">第一象限</text><text x="235.2" y="64.6" font-size="12" fill="#146c55" text-anchor="start">(+, +)</text><text x="81.2" y="84.8" font-size="12" fill="#146c55" text-anchor="start">第二象限</text><text x="81.2" y="99.8" font-size="12" fill="#146c55" text-anchor="start">(−, +)</text><text x="81.2" y="172.8" font-size="12" fill="#146c55" text-anchor="start">第三象限</text><text x="81.2" y="187.8" font-size="12" fill="#146c55" text-anchor="start">(−, −)</text><text x="235.2" y="172.8" font-size="12" fill="#146c55" text-anchor="start">第四象限</text><text x="235.2" y="187.8" font-size="12" fill="#146c55" text-anchor="start">(+, −)</text><line x1="134" y1="32" x2="200" y2="32" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4"/><line x1="134" y1="32" x2="134" y2="120" stroke="#3b7ddd" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="134" cy="32" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="72" y="26" font-size="13" fill="#c0392b" text-anchor="start">P(−3, 4)</text><text x="163" y="26" font-size="13" fill="#c0392b" text-anchor="start">3</text><text x="139" y="80" font-size="13" fill="#3b7ddd" text-anchor="start">4</text></svg>
 ! 若點 P(a − 3, 2a + 4) 在 x 軸上，求 a、P 的坐標，以及 P 到 y 軸的距離。
 + x 軸上的點，y 坐標為 0：2a + 4 = 0。
 + a = −2。
@@ -757,6 +774,7 @@ LESSONS.push(`
 + 高 = 2 − (−4) = 6。
 + 面積 = 8 × 6 ÷ 2 = 24。
 * 在坐標平面求面積，先找水平或鉛直的邊當底，高就是另一點的「上下距離」或「左右距離」，用坐標相減就能算。
+< 七年級/數學/負數與數線
 ## 二元一次方程式的圖形 | 康軒七下 2-2｜翰林（114學年度）七下2-2
 - 圖形是一直線。
 - 找兩點即可畫線。
@@ -793,8 +811,8 @@ LESSONS.push(`
 > 因為「兩點決定一條直線」，畫圖只要找兩個解就夠了，最方便的是找它和兩軸的交點：令 x = 0，求出和 y 軸的交點；令 y = 0，求出和 x 軸的交點。最好再找第三點檢查，若三點不在一直線上，表示有地方算錯。
 > 兩種特殊直線要記清楚：x = k 表示 x 永遠是 k、y 可以任意，是一條鉛垂線（和 y 軸平行）；y = k 表示 y 永遠是 k，是一條水平線（和 x 軸平行）。常見錯誤是把 y = 3 畫成通過 (3, 0) 的鉛垂線。
 > 兩條直線的交點同時在兩條線上，所以交點坐標就是聯立方程式的解。兩線交於一點，恰有一組解；兩線平行沒有交點，無解；兩線重合，有無限多組解。這樣就能用圖形「看見」聯立方程式的解。
-^ 畫 x + 2y = 4：找兩軸交點 (0, 2)、(4, 0) 連線，再用 (2, 1) 驗算｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230"><defs><marker id="m7bar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="2" y1="190" x2="254" y2="190" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar4)"/><line x1="50" y1="238" x2="50" y2="46" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar4)"/><text x="250" y="206" font-size="13" fill="#17332b">x</text><text x="56" y="52" font-size="13" fill="#17332b">y</text><text x="38" y="204" font-size="12" fill="#17332b">O</text><line x1="20" y1="187" x2="20" y2="193" stroke="#17332b"/><text x="20" y="205" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="80" y1="187" x2="80" y2="193" stroke="#17332b"/><text x="80" y="205" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="110" y1="187" x2="110" y2="193" stroke="#17332b"/><text x="110" y="205" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="140" y1="187" x2="140" y2="193" stroke="#17332b"/><text x="140" y="205" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="170" y1="187" x2="170" y2="193" stroke="#17332b"/><text x="170" y="205" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="200" y1="187" x2="200" y2="193" stroke="#17332b"/><text x="200" y="205" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="230" y1="187" x2="230" y2="193" stroke="#17332b"/><text x="230" y="205" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="47" y1="220" x2="53" y2="220" stroke="#17332b"/><text x="44" y="224" font-size="11" fill="#17332b" text-anchor="end">-1</text><line x1="47" y1="160" x2="53" y2="160" stroke="#17332b"/><text x="44" y="164" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="47" y1="130" x2="53" y2="130" stroke="#17332b"/><text x="44" y="134" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="47" y1="100" x2="53" y2="100" stroke="#17332b"/><text x="44" y="104" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="47" y1="70" x2="53" y2="70" stroke="#17332b"/><text x="44" y="74" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="20" y1="115" x2="230" y2="220" stroke="#146c55" stroke-width="2"/><circle cx="50" cy="130" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><circle cx="170" cy="190" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><circle cx="110" cy="160" r="4" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1.5"/><text x="56" y="122" font-size="13" fill="#c0392b" text-anchor="start">(0, 2)</text><text x="166" y="180" font-size="13" fill="#c0392b" text-anchor="start">(4, 0)</text><text x="116" y="152" font-size="13" fill="#3b7ddd" text-anchor="start">(2, 1) 驗算</text><text x="158" y="91" font-size="13" fill="#146c55" text-anchor="start">x + 2y = 4</text></svg>
-^ x + y = 5 與 x − y = 1 交於 (3, 2)，交點就是聯立解｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240"><defs><marker id="m7bar5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="2" y1="200" x2="254" y2="200" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar5)"/><line x1="50" y1="248" x2="50" y2="26" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar5)"/><text x="250" y="216" font-size="13" fill="#17332b">x</text><text x="56" y="32" font-size="13" fill="#17332b">y</text><text x="38" y="214" font-size="12" fill="#17332b">O</text><line x1="20" y1="197" x2="20" y2="203" stroke="#17332b"/><text x="20" y="215" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="80" y1="197" x2="80" y2="203" stroke="#17332b"/><text x="80" y="215" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="110" y1="197" x2="110" y2="203" stroke="#17332b"/><text x="110" y="215" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="140" y1="197" x2="140" y2="203" stroke="#17332b"/><text x="140" y="215" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="170" y1="197" x2="170" y2="203" stroke="#17332b"/><text x="170" y="215" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="200" y1="197" x2="200" y2="203" stroke="#17332b"/><text x="200" y="215" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="230" y1="197" x2="230" y2="203" stroke="#17332b"/><text x="230" y="215" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="47" y1="230" x2="53" y2="230" stroke="#17332b"/><text x="44" y="234" font-size="11" fill="#17332b" text-anchor="end">-1</text><line x1="47" y1="170" x2="53" y2="170" stroke="#17332b"/><text x="44" y="174" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="47" y1="140" x2="53" y2="140" stroke="#17332b"/><text x="44" y="144" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="47" y1="110" x2="53" y2="110" stroke="#17332b"/><text x="44" y="114" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="47" y1="80" x2="53" y2="80" stroke="#17332b"/><text x="44" y="84" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="47" y1="50" x2="53" y2="50" stroke="#17332b"/><text x="44" y="54" font-size="11" fill="#17332b" text-anchor="end">5</text><line x1="50" y1="50" x2="215" y2="215" stroke="#146c55" stroke-width="2"/><line x1="50" y1="230" x2="230" y2="50" stroke="#3b7ddd" stroke-width="2"/><circle cx="140" cy="140" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="150" y="145" font-size="13" fill="#c0392b" text-anchor="start">(3, 2)</text><text x="64" y="62" font-size="13" fill="#146c55" text-anchor="start">x + y = 5</text><text x="130" y="62" font-size="13" fill="#3b7ddd" text-anchor="start">x − y = 1</text></svg>
+^ 畫 x + 2y = 4：找兩軸交點 (0, 2)、(4, 0) 連線，再用 (2, 1) 驗算｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230"><defs><marker id="m7bar4-u115" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="2" y1="190" x2="254" y2="190" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar4-u115)"/><line x1="50" y1="238" x2="50" y2="46" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar4-u115)"/><text x="250" y="206" font-size="13" fill="#17332b">x</text><text x="56" y="52" font-size="13" fill="#17332b">y</text><text x="38" y="204" font-size="12" fill="#17332b">O</text><line x1="20" y1="187" x2="20" y2="193" stroke="#17332b"/><text x="20" y="205" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="80" y1="187" x2="80" y2="193" stroke="#17332b"/><text x="80" y="205" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="110" y1="187" x2="110" y2="193" stroke="#17332b"/><text x="110" y="205" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="140" y1="187" x2="140" y2="193" stroke="#17332b"/><text x="140" y="205" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="170" y1="187" x2="170" y2="193" stroke="#17332b"/><text x="170" y="205" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="200" y1="187" x2="200" y2="193" stroke="#17332b"/><text x="200" y="205" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="230" y1="187" x2="230" y2="193" stroke="#17332b"/><text x="230" y="205" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="47" y1="220" x2="53" y2="220" stroke="#17332b"/><text x="44" y="224" font-size="11" fill="#17332b" text-anchor="end">-1</text><line x1="47" y1="160" x2="53" y2="160" stroke="#17332b"/><text x="44" y="164" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="47" y1="130" x2="53" y2="130" stroke="#17332b"/><text x="44" y="134" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="47" y1="100" x2="53" y2="100" stroke="#17332b"/><text x="44" y="104" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="47" y1="70" x2="53" y2="70" stroke="#17332b"/><text x="44" y="74" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="20" y1="115" x2="230" y2="220" stroke="#146c55" stroke-width="2"/><circle cx="50" cy="130" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><circle cx="170" cy="190" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><circle cx="110" cy="160" r="4" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1.5"/><text x="56" y="122" font-size="13" fill="#c0392b" text-anchor="start">(0, 2)</text><text x="166" y="180" font-size="13" fill="#c0392b" text-anchor="start">(4, 0)</text><text x="116" y="152" font-size="13" fill="#3b7ddd" text-anchor="start">(2, 1) 驗算</text><text x="158" y="91" font-size="13" fill="#146c55" text-anchor="start">x + 2y = 4</text></svg>
+^ x + y = 5 與 x − y = 1 交於 (3, 2)，交點就是聯立解｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240"><defs><marker id="m7bar5-u116" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="2" y1="200" x2="254" y2="200" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar5-u116)"/><line x1="50" y1="248" x2="50" y2="26" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar5-u116)"/><text x="250" y="216" font-size="13" fill="#17332b">x</text><text x="56" y="32" font-size="13" fill="#17332b">y</text><text x="38" y="214" font-size="12" fill="#17332b">O</text><line x1="20" y1="197" x2="20" y2="203" stroke="#17332b"/><text x="20" y="215" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="80" y1="197" x2="80" y2="203" stroke="#17332b"/><text x="80" y="215" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="110" y1="197" x2="110" y2="203" stroke="#17332b"/><text x="110" y="215" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="140" y1="197" x2="140" y2="203" stroke="#17332b"/><text x="140" y="215" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="170" y1="197" x2="170" y2="203" stroke="#17332b"/><text x="170" y="215" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="200" y1="197" x2="200" y2="203" stroke="#17332b"/><text x="200" y="215" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="230" y1="197" x2="230" y2="203" stroke="#17332b"/><text x="230" y="215" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="47" y1="230" x2="53" y2="230" stroke="#17332b"/><text x="44" y="234" font-size="11" fill="#17332b" text-anchor="end">-1</text><line x1="47" y1="170" x2="53" y2="170" stroke="#17332b"/><text x="44" y="174" font-size="11" fill="#17332b" text-anchor="end">1</text><line x1="47" y1="140" x2="53" y2="140" stroke="#17332b"/><text x="44" y="144" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="47" y1="110" x2="53" y2="110" stroke="#17332b"/><text x="44" y="114" font-size="11" fill="#17332b" text-anchor="end">3</text><line x1="47" y1="80" x2="53" y2="80" stroke="#17332b"/><text x="44" y="84" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="47" y1="50" x2="53" y2="50" stroke="#17332b"/><text x="44" y="54" font-size="11" fill="#17332b" text-anchor="end">5</text><line x1="50" y1="50" x2="215" y2="215" stroke="#146c55" stroke-width="2"/><line x1="50" y1="230" x2="230" y2="50" stroke="#3b7ddd" stroke-width="2"/><circle cx="140" cy="140" r="4" fill="#c0392b" stroke="#c0392b" stroke-width="1.5"/><text x="150" y="145" font-size="13" fill="#c0392b" text-anchor="start">(3, 2)</text><text x="64" y="62" font-size="13" fill="#146c55" text-anchor="start">x + y = 5</text><text x="130" y="62" font-size="13" fill="#3b7ddd" text-anchor="start">x − y = 1</text></svg>
 ! 畫 3x − 2y = 6 的圖形，並寫出它和兩軸的交點。
 + 令 x = 0：−2y = 6，y = −3，和 y 軸交於 (0, −3)。
 + 令 y = 0：3x = 6，x = 2，和 x 軸交於 (2, 0)。
@@ -808,6 +826,8 @@ LESSONS.push(`
 + 底邊在 x 軸上，長 4 − 1 = 3；高是 P 的 y 坐標 2。
 + 面積 = 3 × 2 ÷ 2 = 3。
 * 交點靠聯立求，和 x 軸的交點靠令 y = 0；三角形的底放在 x 軸上，高就是頂點 P 離 x 軸的距離。
+< 七年級/數學/直角坐標平面
+< 七年級/數學/二元一次方程式
 ## 比例式 | 康軒七下 3-1｜翰林（114學年度）七下3-1
 - a：b 的比值是 a ÷ b（b 不為 0）。
 - 比的前後項同乘除非零數，比值不變。
@@ -858,6 +878,8 @@ LESSONS.push(`
 + 3k = 6，k = 2，甲 = 6、乙 = 10。
 + 驗算：6：10 = 3：5，12：16 = 3：4。
 * 比 3：5 不代表兩數就是 3 和 5，而是 3 份和 5 份；設成 3k、5k 才能表示所有可能，再用新條件求出 k。
+< 七年級/數學/分數的四則運算
+< 七年級/數學/一元一次方程式
 ## 正比與反比 | 康軒七下 3-2｜翰林（114學年度）七下3-2
 - 正比：y = kx（k 不為 0），y／x 固定。
 - 反比：xy = k，乘積固定。
@@ -894,7 +916,7 @@ LESSONS.push(`
 > 若 x × y 的值永遠固定（k ≠ 0），就說 y 與 x 成反比，寫成 xy = k 或 y = k/x。例如路程 120 公里固定，速率 × 時間 = 120：速率變 2 倍，時間就變一半。反比的關鍵是「乘積不變」，先求出乘積再去除。
 > 常見錯誤：以為「一個增加、另一個也增加」就是正比，「一增一減」就是反比。像年齡和身高都會增加，但比值不固定，所以不是正比；y = 10 − x 雖然一增一減，乘積卻不固定，也不是反比。判斷時一定要檢查比值或乘積是否固定。
 > 正比的圖形是一條通過原點的直線，k 越大直線越陡，k 為負時直線往右下方。反比的圖形（x、y 都取正數時）是一條曲線，x 越大 y 越小，但永遠不會碰到兩軸，也不會通過原點。看到圖形也能判斷是正比還是反比。
-^ 正比 y = 2x 是過原點的直線；反比 xy = 12 是不碰兩軸的曲線｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240"><defs><marker id="m7bar7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="31" y1="210" x2="232" y2="210" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar7)"/><line x1="40" y1="219" x2="40" y2="18" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar7)"/><text x="228" y="226" font-size="13" fill="#17332b">x</text><text x="46" y="24" font-size="13" fill="#17332b">y</text><text x="28" y="224" font-size="12" fill="#17332b">O</text><line x1="70" y1="207" x2="70" y2="213" stroke="#17332b"/><text x="70" y="225" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="100" y1="207" x2="100" y2="213" stroke="#17332b"/><text x="100" y="225" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="130" y1="207" x2="130" y2="213" stroke="#17332b"/><text x="130" y="225" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="160" y1="207" x2="160" y2="213" stroke="#17332b"/><text x="160" y="225" font-size="11" fill="#17332b" text-anchor="middle">8</text><line x1="190" y1="207" x2="190" y2="213" stroke="#17332b"/><text x="190" y="225" font-size="11" fill="#17332b" text-anchor="middle">10</text><line x1="220" y1="207" x2="220" y2="213" stroke="#17332b"/><text x="220" y="225" font-size="11" fill="#17332b" text-anchor="middle">12</text><line x1="37" y1="180" x2="43" y2="180" stroke="#17332b"/><text x="34" y="184" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="37" y1="150" x2="43" y2="150" stroke="#17332b"/><text x="34" y="154" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="37" y1="120" x2="43" y2="120" stroke="#17332b"/><text x="34" y="124" font-size="11" fill="#17332b" text-anchor="end">6</text><line x1="37" y1="90" x2="43" y2="90" stroke="#17332b"/><text x="34" y="94" font-size="11" fill="#17332b" text-anchor="end">8</text><line x1="37" y1="60" x2="43" y2="60" stroke="#17332b"/><text x="34" y="64" font-size="11" fill="#17332b" text-anchor="end">10</text><line x1="37" y1="30" x2="43" y2="30" stroke="#17332b"/><text x="34" y="34" font-size="11" fill="#17332b" text-anchor="end">12</text><line x1="40" y1="210" x2="130" y2="30" stroke="#146c55" stroke-width="2"/><polyline points="55,30 58.8,66 62.5,90 66.2,107.1 70,120 73.8,130 77.5,138 81.2,144.5 85,150 88.8,154.6 92.5,158.6 96.2,162 100,165 103.8,167.6 107.5,170 111.2,172.1 115,174 118.8,175.7 122.5,177.3 126.2,178.7 130,180 133.8,181.2 137.5,182.3 141.2,183.3 145,184.3 148.8,185.2 152.5,186 156.2,186.8 160,187.5 163.8,188.2 167.5,188.8 171.2,189.4 175,190 178.8,190.5 182.5,191.1 186.2,191.5 190,192 193.8,192.4 197.5,192.9 201.2,193.3 205,193.6 208.8,194 212.5,194.3 216.2,194.7 220,195" fill="none" stroke="#3b7ddd" stroke-width="2"/><circle cx="70" cy="150" r="4" fill="#146c55" stroke="#146c55" stroke-width="1.5"/><circle cx="85" cy="150" r="4" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1.5"/><circle cx="130" cy="180" r="4" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1.5"/><text x="138" y="40" font-size="12" fill="#146c55" text-anchor="start">正比 y = 2x</text><text x="160" y="173.5" font-size="12" fill="#3b7ddd" text-anchor="start">反比 xy = 12</text><text x="93" y="146" font-size="12" fill="#3b7ddd" text-anchor="start">(3, 4)</text><text x="122" y="198" font-size="12" fill="#3b7ddd" text-anchor="start">(6, 2)</text><text x="64" y="140" font-size="12" fill="#146c55" text-anchor="end">(2, 4)</text></svg>
+^ 正比 y = 2x 是過原點的直線；反比 xy = 12 是不碰兩軸的曲線｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240"><defs><marker id="m7bar7-u117" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="31" y1="210" x2="232" y2="210" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar7-u117)"/><line x1="40" y1="219" x2="40" y2="18" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar7-u117)"/><text x="228" y="226" font-size="13" fill="#17332b">x</text><text x="46" y="24" font-size="13" fill="#17332b">y</text><text x="28" y="224" font-size="12" fill="#17332b">O</text><line x1="70" y1="207" x2="70" y2="213" stroke="#17332b"/><text x="70" y="225" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="100" y1="207" x2="100" y2="213" stroke="#17332b"/><text x="100" y="225" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="130" y1="207" x2="130" y2="213" stroke="#17332b"/><text x="130" y="225" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="160" y1="207" x2="160" y2="213" stroke="#17332b"/><text x="160" y="225" font-size="11" fill="#17332b" text-anchor="middle">8</text><line x1="190" y1="207" x2="190" y2="213" stroke="#17332b"/><text x="190" y="225" font-size="11" fill="#17332b" text-anchor="middle">10</text><line x1="220" y1="207" x2="220" y2="213" stroke="#17332b"/><text x="220" y="225" font-size="11" fill="#17332b" text-anchor="middle">12</text><line x1="37" y1="180" x2="43" y2="180" stroke="#17332b"/><text x="34" y="184" font-size="11" fill="#17332b" text-anchor="end">2</text><line x1="37" y1="150" x2="43" y2="150" stroke="#17332b"/><text x="34" y="154" font-size="11" fill="#17332b" text-anchor="end">4</text><line x1="37" y1="120" x2="43" y2="120" stroke="#17332b"/><text x="34" y="124" font-size="11" fill="#17332b" text-anchor="end">6</text><line x1="37" y1="90" x2="43" y2="90" stroke="#17332b"/><text x="34" y="94" font-size="11" fill="#17332b" text-anchor="end">8</text><line x1="37" y1="60" x2="43" y2="60" stroke="#17332b"/><text x="34" y="64" font-size="11" fill="#17332b" text-anchor="end">10</text><line x1="37" y1="30" x2="43" y2="30" stroke="#17332b"/><text x="34" y="34" font-size="11" fill="#17332b" text-anchor="end">12</text><line x1="40" y1="210" x2="130" y2="30" stroke="#146c55" stroke-width="2"/><polyline points="55,30 58.8,66 62.5,90 66.2,107.1 70,120 73.8,130 77.5,138 81.2,144.5 85,150 88.8,154.6 92.5,158.6 96.2,162 100,165 103.8,167.6 107.5,170 111.2,172.1 115,174 118.8,175.7 122.5,177.3 126.2,178.7 130,180 133.8,181.2 137.5,182.3 141.2,183.3 145,184.3 148.8,185.2 152.5,186 156.2,186.8 160,187.5 163.8,188.2 167.5,188.8 171.2,189.4 175,190 178.8,190.5 182.5,191.1 186.2,191.5 190,192 193.8,192.4 197.5,192.9 201.2,193.3 205,193.6 208.8,194 212.5,194.3 216.2,194.7 220,195" fill="none" stroke="#3b7ddd" stroke-width="2"/><circle cx="70" cy="150" r="4" fill="#146c55" stroke="#146c55" stroke-width="1.5"/><circle cx="85" cy="150" r="4" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1.5"/><circle cx="130" cy="180" r="4" fill="#3b7ddd" stroke="#3b7ddd" stroke-width="1.5"/><text x="138" y="40" font-size="12" fill="#146c55" text-anchor="start">正比 y = 2x</text><text x="160" y="173.5" font-size="12" fill="#3b7ddd" text-anchor="start">反比 xy = 12</text><text x="93" y="146" font-size="12" fill="#3b7ddd" text-anchor="start">(3, 4)</text><text x="122" y="198" font-size="12" fill="#3b7ddd" text-anchor="start">(6, 2)</text><text x="64" y="140" font-size="12" fill="#146c55" text-anchor="end">(2, 4)</text></svg>
 ! 水管每分鐘流出的水量固定，4 分鐘流出 60 公升。寫出水量 y（公升）與時間 x（分鐘）的關係式，並求 10 分鐘的水量、裝滿 225 公升要幾分鐘。
 + 每分鐘流量固定，y 與 x 成正比，設 y = kx。
 + 60 = 4k，k = 15，所以 y = 15x。
@@ -907,6 +929,8 @@ LESSONS.push(`
 + y = 36 ÷ 6 = 6。
 + y 由 9 變成 6，減少 3，3 ÷ 9 = 1/3 ≈ 33.3%。
 * 反比是「乘積不變」，x 變成 1.5 倍時 y 變成 1/1.5 = 2/3 倍，所以減少約 33.3%，不是減少 50%。
+< 七年級/數學/比例式
+< 七年級/數學/直角坐標平面
 ## 認識一元一次不等式 | 康軒七下 4-1｜翰林（114學年度）七下4-1
 - 不等號：>、<、≥、≤。
 - 「至少」是 ≥，「不超過」是 ≤。
@@ -943,7 +967,7 @@ LESSONS.push(`
 > 把文字翻成不等號最容易出錯：「至少」「不少於」「以上」用 ≥；「最多」「不超過」「以下」用 ≤；「超過」「大於」用 >；「未滿」「少於」「低於」用 <。判斷技巧是問自己「剛好等於那個數行不行」，行就要加等號。
 > 一元一次方程式通常只有一個解，但不等式的解是一整段範圍：所有能讓不等式成立的數都是解。例如 x > 3，3.1、4、100 都是解，但 3 本身不是。要檢查某數是不是解，就把它代入，看不等式是否成立。
 > 在數線上表示解：先找出端點，含端點（≥、≤）畫實心點，不含端點（>、<）畫空心點；再看方向，「大於」往右畫，「小於」往左畫。常見錯誤是把 ≤ 畫成空心點，或方向畫反。
-^ 數線上的解：含等號畫實心點，不含等號畫空心點｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="m7bar8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="56" y1="66" x2="56" y2="74" stroke="#17332b"/><text x="56" y="88" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="92" y1="66" x2="92" y2="74" stroke="#17332b"/><text x="92" y="88" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="128" y1="66" x2="128" y2="74" stroke="#17332b"/><text x="128" y="88" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="164" y1="66" x2="164" y2="74" stroke="#17332b"/><text x="164" y="88" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="200" y1="66" x2="200" y2="74" stroke="#17332b"/><text x="200" y="88" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="236" y1="66" x2="236" y2="74" stroke="#17332b"/><text x="236" y="88" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="272" y1="66" x2="272" y2="74" stroke="#17332b"/><text x="272" y="88" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="308" y1="66" x2="308" y2="74" stroke="#17332b"/><text x="308" y="88" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="344" y1="66" x2="344" y2="74" stroke="#17332b"/><text x="344" y="88" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="42" y1="70" x2="362" y2="70" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar8)"/><line x1="56" y1="166" x2="56" y2="174" stroke="#17332b"/><text x="56" y="188" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="92" y1="166" x2="92" y2="174" stroke="#17332b"/><text x="92" y="188" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="128" y1="166" x2="128" y2="174" stroke="#17332b"/><text x="128" y="188" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="164" y1="166" x2="164" y2="174" stroke="#17332b"/><text x="164" y="188" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="200" y1="166" x2="200" y2="174" stroke="#17332b"/><text x="200" y="188" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="236" y1="166" x2="236" y2="174" stroke="#17332b"/><text x="236" y="188" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="272" y1="166" x2="272" y2="174" stroke="#17332b"/><text x="272" y="188" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="308" y1="166" x2="308" y2="174" stroke="#17332b"/><text x="308" y="188" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="344" y1="166" x2="344" y2="174" stroke="#17332b"/><text x="344" y="188" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="42" y1="170" x2="362" y2="170" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar8)"/><line x1="272" y1="56" x2="360" y2="56" stroke="#146c55" stroke-width="3"/><path d="M356,50 L366,56 L356,62 z" fill="#146c55"/><circle cx="272" cy="56" r="5" fill="#146c55" stroke="#146c55" stroke-width="2"/><line x1="272" y1="56" x2="272" y2="70" stroke="#146c55" stroke-dasharray="3 3"/><text x="20" y="30" font-size="13" fill="#146c55">x ≥ 2：含 2，畫實心點，往右</text><line x1="159" y1="156" x2="40" y2="156" stroke="#c0392b" stroke-width="3"/><path d="M44,150 L34,156 L44,162 z" fill="#c0392b"/><circle cx="164" cy="156" r="5" fill="#ffffff" stroke="#c0392b" stroke-width="2"/><line x1="164" y1="161" x2="164" y2="170" stroke="#c0392b" stroke-dasharray="3 3"/><text x="20" y="130" font-size="13" fill="#c0392b">x &lt; −1：不含 −1，畫空心點，往左</text></svg>
+^ 數線上的解：含等號畫實心點，不含等號畫空心點｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><defs><marker id="m7bar8-u118" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="56" y1="66" x2="56" y2="74" stroke="#17332b"/><text x="56" y="88" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="92" y1="66" x2="92" y2="74" stroke="#17332b"/><text x="92" y="88" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="128" y1="66" x2="128" y2="74" stroke="#17332b"/><text x="128" y="88" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="164" y1="66" x2="164" y2="74" stroke="#17332b"/><text x="164" y="88" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="200" y1="66" x2="200" y2="74" stroke="#17332b"/><text x="200" y="88" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="236" y1="66" x2="236" y2="74" stroke="#17332b"/><text x="236" y="88" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="272" y1="66" x2="272" y2="74" stroke="#17332b"/><text x="272" y="88" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="308" y1="66" x2="308" y2="74" stroke="#17332b"/><text x="308" y="88" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="344" y1="66" x2="344" y2="74" stroke="#17332b"/><text x="344" y="88" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="42" y1="70" x2="362" y2="70" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar8-u118)"/><line x1="56" y1="166" x2="56" y2="174" stroke="#17332b"/><text x="56" y="188" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="92" y1="166" x2="92" y2="174" stroke="#17332b"/><text x="92" y="188" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="128" y1="166" x2="128" y2="174" stroke="#17332b"/><text x="128" y="188" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="164" y1="166" x2="164" y2="174" stroke="#17332b"/><text x="164" y="188" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="200" y1="166" x2="200" y2="174" stroke="#17332b"/><text x="200" y="188" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="236" y1="166" x2="236" y2="174" stroke="#17332b"/><text x="236" y="188" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="272" y1="166" x2="272" y2="174" stroke="#17332b"/><text x="272" y="188" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="308" y1="166" x2="308" y2="174" stroke="#17332b"/><text x="308" y="188" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="344" y1="166" x2="344" y2="174" stroke="#17332b"/><text x="344" y="188" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="42" y1="170" x2="362" y2="170" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar8-u118)"/><line x1="272" y1="56" x2="360" y2="56" stroke="#146c55" stroke-width="3"/><path d="M356,50 L366,56 L356,62 z" fill="#146c55"/><circle cx="272" cy="56" r="5" fill="#146c55" stroke="#146c55" stroke-width="2"/><line x1="272" y1="56" x2="272" y2="70" stroke="#146c55" stroke-dasharray="3 3"/><text x="20" y="30" font-size="13" fill="#146c55">x ≥ 2：含 2，畫實心點，往右</text><line x1="159" y1="156" x2="40" y2="156" stroke="#c0392b" stroke-width="3"/><path d="M44,150 L34,156 L44,162 z" fill="#c0392b"/><circle cx="164" cy="156" r="5" fill="#ffffff" stroke="#c0392b" stroke-width="2"/><line x1="164" y1="161" x2="164" y2="170" stroke="#c0392b" stroke-dasharray="3 3"/><text x="20" y="130" font-size="13" fill="#c0392b">x &lt; −1：不含 −1，畫空心點，往左</text></svg>
 ! 每人入場費 80 元，帶 500 元讓 x 人入場，錢要夠用。列出不等式，並判斷 x = 6、x = 7 是不是解。
 + 總費用 80x 元，「錢要夠」表示最多花 500 元。
 + 剛好 500 元也可以，所以列成 80x ≤ 500。
@@ -957,6 +981,8 @@ LESSONS.push(`
 + 試 x = 7：30 + 120 = 150 ≤ 150，成立。
 + 試 x = 8：30 + 140 = 170 > 150，不成立，所以最多停 7 小時。
 * 分段收費要先把「第 1 小時」和「之後」分開算；剛好 150 元也符合「不超過」，所以 7 小時可以。
+< 七年級/數學/一元一次方程式
+< 七年級/數學/負數與數線
 ## 解一元一次不等式 | 康軒七下 4-2｜翰林（114學年度）七下4-2
 - 兩邊加減同數，方向不變。
 - 乘除正數方向不變。
@@ -993,7 +1019,7 @@ LESSONS.push(`
 > 兩邊同乘或同除以正數，不等號方向不變；但同乘或同除以負數，不等號方向一定要反轉。原因是乘負數會把數線左右翻過來：2 < 5，乘 −1 後變成 −2 和 −5，而 −2 > −5。這是解不等式最容易漏掉的一步。
 > 一個好用的技巧：不想除以負數，就把含 x 的項移到另一邊，讓 x 的係數變成正數。例如 5 − x > 2 移項成 5 − 2 > x，也就是 x < 3，就不用煩惱變號。解完再代一個範圍內的數檢查，確認方向沒有錯。
 > 應用題的解常要配合情境取整數，例如 35x ≤ 200 得 x ≤ 5.71…，「最多買幾個」要取不超過它的最大整數 5，不能四捨五入成 6。也要注意等號：x ≤ 5 的最大整數是 5，x < 5 的最大整數只能是 4。
-^ 乘以 −1 時，數線左右翻轉，所以不等號方向要反過來｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220"><defs><marker id="m7bar9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="20" y1="106" x2="20" y2="114" stroke="#17332b"/><text x="20" y="128" font-size="11" fill="#17332b" text-anchor="middle">-6</text><line x1="50" y1="106" x2="50" y2="114" stroke="#17332b"/><text x="50" y="128" font-size="11" fill="#17332b" text-anchor="middle">-5</text><line x1="80" y1="106" x2="80" y2="114" stroke="#17332b"/><text x="80" y="128" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="110" y1="106" x2="110" y2="114" stroke="#17332b"/><text x="110" y="128" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="140" y1="106" x2="140" y2="114" stroke="#17332b"/><text x="140" y="128" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="170" y1="106" x2="170" y2="114" stroke="#17332b"/><text x="170" y="128" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="200" y1="106" x2="200" y2="114" stroke="#17332b"/><text x="200" y="128" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="230" y1="106" x2="230" y2="114" stroke="#17332b"/><text x="230" y="128" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="260" y1="106" x2="260" y2="114" stroke="#17332b"/><text x="260" y="128" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="290" y1="106" x2="290" y2="114" stroke="#17332b"/><text x="290" y="128" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="320" y1="106" x2="320" y2="114" stroke="#17332b"/><text x="320" y="128" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="350" y1="106" x2="350" y2="114" stroke="#17332b"/><text x="350" y="128" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="380" y1="106" x2="380" y2="114" stroke="#17332b"/><text x="380" y="128" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="6" y1="110" x2="398" y2="110" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar9)"/><circle cx="260" cy="110" r="5" fill="#146c55"/><circle cx="350" cy="110" r="5" fill="#146c55"/><circle cx="140" cy="110" r="5" fill="#c0392b"/><circle cx="50" cy="110" r="5" fill="#c0392b"/><text x="305" y="80" font-size="13" fill="#146c55" text-anchor="middle">2 &lt; 5（5 在右邊）</text><text x="95" y="80" font-size="13" fill="#c0392b" text-anchor="middle">−2 &gt; −5（−2 在右邊）</text><path d="M260,150 Q200,190 140,150" fill="none" stroke="#17332b" stroke-dasharray="4 3" marker-end="url(#m7bar9)"/><path d="M350,150 Q200,215 50,150" fill="none" stroke="#17332b" stroke-dasharray="4 3" marker-end="url(#m7bar9)"/><text x="200" y="40" font-size="13" fill="#17332b" text-anchor="middle">乘以 −1：數線左右翻過來，大小順序相反</text></svg>
+^ 乘以 −1 時，數線左右翻轉，所以不等號方向要反過來｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220"><defs><marker id="m7bar9-u119" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17332b"/></marker></defs><line x1="20" y1="106" x2="20" y2="114" stroke="#17332b"/><text x="20" y="128" font-size="11" fill="#17332b" text-anchor="middle">-6</text><line x1="50" y1="106" x2="50" y2="114" stroke="#17332b"/><text x="50" y="128" font-size="11" fill="#17332b" text-anchor="middle">-5</text><line x1="80" y1="106" x2="80" y2="114" stroke="#17332b"/><text x="80" y="128" font-size="11" fill="#17332b" text-anchor="middle">-4</text><line x1="110" y1="106" x2="110" y2="114" stroke="#17332b"/><text x="110" y="128" font-size="11" fill="#17332b" text-anchor="middle">-3</text><line x1="140" y1="106" x2="140" y2="114" stroke="#17332b"/><text x="140" y="128" font-size="11" fill="#17332b" text-anchor="middle">-2</text><line x1="170" y1="106" x2="170" y2="114" stroke="#17332b"/><text x="170" y="128" font-size="11" fill="#17332b" text-anchor="middle">-1</text><line x1="200" y1="106" x2="200" y2="114" stroke="#17332b"/><text x="200" y="128" font-size="11" fill="#17332b" text-anchor="middle">0</text><line x1="230" y1="106" x2="230" y2="114" stroke="#17332b"/><text x="230" y="128" font-size="11" fill="#17332b" text-anchor="middle">1</text><line x1="260" y1="106" x2="260" y2="114" stroke="#17332b"/><text x="260" y="128" font-size="11" fill="#17332b" text-anchor="middle">2</text><line x1="290" y1="106" x2="290" y2="114" stroke="#17332b"/><text x="290" y="128" font-size="11" fill="#17332b" text-anchor="middle">3</text><line x1="320" y1="106" x2="320" y2="114" stroke="#17332b"/><text x="320" y="128" font-size="11" fill="#17332b" text-anchor="middle">4</text><line x1="350" y1="106" x2="350" y2="114" stroke="#17332b"/><text x="350" y="128" font-size="11" fill="#17332b" text-anchor="middle">5</text><line x1="380" y1="106" x2="380" y2="114" stroke="#17332b"/><text x="380" y="128" font-size="11" fill="#17332b" text-anchor="middle">6</text><line x1="6" y1="110" x2="398" y2="110" stroke="#17332b" stroke-width="1.5" marker-end="url(#m7bar9-u119)"/><circle cx="260" cy="110" r="5" fill="#146c55"/><circle cx="350" cy="110" r="5" fill="#146c55"/><circle cx="140" cy="110" r="5" fill="#c0392b"/><circle cx="50" cy="110" r="5" fill="#c0392b"/><text x="305" y="80" font-size="13" fill="#146c55" text-anchor="middle">2 &lt; 5（5 在右邊）</text><text x="95" y="80" font-size="13" fill="#c0392b" text-anchor="middle">−2 &gt; −5（−2 在右邊）</text><path d="M260,150 Q200,190 140,150" fill="none" stroke="#17332b" stroke-dasharray="4 3" marker-end="url(#m7bar9-u119)"/><path d="M350,150 Q200,215 50,150" fill="none" stroke="#17332b" stroke-dasharray="4 3" marker-end="url(#m7bar9-u119)"/><text x="200" y="40" font-size="13" fill="#17332b" text-anchor="middle">乘以 −1：數線左右翻過來，大小順序相反</text></svg>
 ! 解 4x − 7 ≥ 2x + 5。
 + 移項：4x − 2x ≥ 5 + 7。
 + 2x ≥ 12。
@@ -1007,6 +1033,7 @@ LESSONS.push(`
 + 最小的整數解是 −11。
 + 驗算 x = −11：−12/2 − (−21)/3 = −6 + 7 = 1 ≤ 1，成立。
 * 去分母時要把分子加括號，減號後面的每一項都要變號；最後乘 −1 時記得把 ≤ 翻成 ≥。
+< 七年級/數學/認識一元一次不等式
 ## 統計圖表與資料分析 | 康軒七下 5-1｜翰林（114學年度）七下第5章
 - 長條圖比多少、折線圖看變化、圓形圖看比例。
 - 次數分配表把資料分組。
@@ -1057,6 +1084,7 @@ LESSONS.push(`
 + 羽球人數 = 40 × 25% = 10 人（圓心角 90°）。
 + 籃球比羽球多 14 − 10 = 4 人。
 * 圓形圖的圓心角和人數成正比：先用「圓心角 ÷ 360°」換成比例，再乘總人數。
+< 七年級/數學/分數的四則運算
 ## 垂直、線對稱與三視圖 | 康軒七下 6-1｜翰林（114學年度）七下第6章
 - 兩線相交成 90 度稱垂直。
 - 中垂線：垂直並平分線段。
@@ -1160,6 +1188,8 @@ LESSONS.push(`
 + (a + b)² = a² + b² + 2ab = 29 + 20 = 49。
 + 答：a² + b² = 29，(a + b)² = 49。
 * 兩個平方公式只差在中間項 ±2ab，把 a² + b² 當作橋樑就能互相轉換。
+< 七年級/數學/代數式的化簡
+< 七年級/數學/指數律
 ## 多項式與加減運算 | 康軒八上 1-2｜翰林（114學年度）八上1-2
 - 多項式由項組成，有係數和次數。
 - 多項式的次數是最高次項次數。
@@ -1211,6 +1241,7 @@ LESSONS.push(`
 + 2A − 3B = 4x² − 6x + 2 − 3x² − 3x + 6。
 + 合併同類項：x² − 9x + 8。
 * 先把 3B 整個算出來，再整個括號變號，比一邊乘一邊減更不容易漏掉符號。
+< 七年級/數學/代數式的化簡
 ## 多項式的乘除運算 | 康軒八上 1-3｜翰林（114學年度）八上1-3
 - 單項式相乘：係數乘、指數加。
 - 多項式乘法用分配律。
@@ -1262,6 +1293,8 @@ LESSONS.push(`
 + 商 +5，減去 5(x − 2) = 5x − 10，剩 15。
 + 商式 2x² + 4x + 5，餘式 15；驗算 (x − 2)(2x² + 4x + 5) + 15 = 2x³ − 3x + 5。
 * 不補 0 的話同次項會對錯位置；餘式 15 是常數，次數比除式低，才算除完。
+< 八年級/數學/多項式與加減運算
+< 八年級/數學/乘法公式
 ## 平方根與近似值 | 康軒八上 2-1｜翰林（114學年度）八上2-1
 - x² = a，x 是 a 的平方根。
 - 正數有兩個平方根。
@@ -1312,6 +1345,8 @@ LESSONS.push(`
 + 得 20.25 < n < 25。
 + n 是正整數：n = 21、22、23、24，共 4 個。
 * 平方根的大小順序和原數一樣，所以可以把不等式全部平方後再比較。
+< 七年級/數學/指數律
+< 七年級/數學/因數與倍數
 ## 根式的運算 | 康軒八上 2-2｜翰林（114學年度）八上2-2
 - √a × √b = √(ab)（a、b ≥ 0）。
 - √a ÷ √b = √(a／b)。
@@ -1361,6 +1396,8 @@ LESSONS.push(`
 + 分子：6(√5 + √2)。
 + 6(√5 + √2) ÷ 3 = 2(√5 + √2) = 2√5 + 2√2。
 * 同乘「中間符號相反」的式子，用平方差公式讓根號平方後消失。
+< 八年級/數學/平方根與近似值
+< 八年級/數學/乘法公式
 ## 畢氏定理 | 康軒八上 2-3｜翰林（114學年度）八上2-3
 - 直角三角形：a² + b² = c²。
 - c 是斜邊，最長。
@@ -1412,6 +1449,8 @@ LESSONS.push(`
 + AB² = 6² + 8² = 36 + 64 = 100。
 + AB = √100 = 10。
 * 兩點的水平差和鉛直差是直角三角形的兩股；減負數要變成加，符號最容易錯。
+< 八年級/數學/平方根與近似值
+< 七年級/數學/直角坐標平面
 ## 提公因式與乘法公式做因式分解 | 康軒八上 3-1｜翰林（114學年度）八上3-1
 - 因式分解：化成乘積。
 - 先提公因式。
@@ -1463,6 +1502,8 @@ LESSONS.push(`
 + 原式 = (3x − 2)(x + 4)。
 + 驗算：兩邊展開都是 3x² + 10x − 8。
 * 公式裡的 a、b 可以是一整個式子；算 a − b 時，b 要整個括號變號。
+< 八年級/數學/乘法公式
+< 八年級/數學/多項式的乘除運算
 ## 十字交乘法 | 康軒八上 3-2｜翰林（114學年度）八上3-2
 - x² + (p + q)x + pq = (x + p)(x + q)。
 - 找兩數：積為常數項、和為一次項係數。
@@ -1514,6 +1555,7 @@ LESSONS.push(`
 + 6x² + x − 12 = (3x − 4)(2x + 3)。
 + 驗算：(3x − 4)(2x + 3) = 6x² + 9x − 8x − 12 = 6x² + x − 12。
 * 首項和常數都有多種拆法時要有耐心逐組試，交叉相乘的和等於中間項才算找到。
+< 八年級/數學/提公因式與乘法公式做因式分解
 ## 因式分解解一元二次方程式 | 康軒八上 4-1｜翰林（114學年度）八上4-1
 - 形如 ax² + bx + c = 0（a 不為 0）。
 - AB = 0 則 A = 0 或 B = 0。
@@ -1565,6 +1607,8 @@ LESSONS.push(`
 + (x + 4)(x − 3) = 0，x = −4 或 3。
 + 代回：(−5) × (−2) = 10，2 × 5 = 10，都成立。
 * 零積性質只在「乘積等於 0」時成立，所以一定要先整理成右邊為 0。
+< 八年級/數學/十字交乘法
+< 七年級/數學/一元一次方程式
 ## 配方法與公式解 | 康軒八上 4-2｜翰林（114學年度）八上4-2
 - 配方：加上一次項係數一半的平方。
 - (x + p)² = q 則 x = −p ± √q。
@@ -1616,6 +1660,8 @@ LESSONS.push(`
 + k = 5 時：x² + 4x + 4 = (x + 2)² = 0，重根 −2。
 + k = −3 時：x² − 4x + 4 = (x − 2)² = 0，重根 2。
 * 判別式等於 0 時，方程式左邊恰好是完全平方式；(k − 1)² = 16 開平方別漏掉負的那一個。
+< 八年級/數學/因式分解解一元二次方程式
+< 八年級/數學/根式的運算
 ## 一元二次方程式的應用 | 康軒八上 4-3｜翰林（114學年度）八上4-3
 - 設未知數、依面積或乘積列式。
 - 解出後檢查是否合理。
@@ -1668,6 +1714,8 @@ LESSONS.push(`
 + (x − 3)(x − 22) = 0，x = 3 或 22。
 + 寬 20 − 2x 要大於 0，所以 x < 10，22 不合；答：剪去邊長 3 公分。
 * 長、寬兩端各剪掉一個 x，所以都要減 2x；用「邊長必須是正的」來判斷哪個解不合。
+< 八年級/數學/配方法與公式解
+< 七年級/數學/一元一次方程式的應用
 ## 資料整理與統計圖表 | 康軒八上 5-1｜翰林（114學年度）八上第5章
 - 相對次數 = 次數 ÷ 總數。
 - 累積次數是逐組相加。
@@ -1719,6 +1767,7 @@ LESSONS.push(`
 + 150～160 公分占 80% − 35% = 45%，人數 200 × 45% = 90 人。
 + 160 公分以上占 100% − 80% = 20%，人數 200 × 20% = 40 人。
 * 累積相對次數表示「小於該點」的比例，兩點相減就是中間那一段的比例。
+< 七年級/數學/統計圖表與資料分析
 @八年級/數學/下
 ## 等差數列 | 康軒八下 1-1｜翰林（114學年度）八下1-1
 - 後項減前項固定，稱公差 d。
@@ -1770,6 +1819,8 @@ LESSONS.push(`
 + (n − 1) × 3 = 98，n − 1 = 98 ÷ 3，不是整數。
 + 所以 100 不是這個數列的項。
 * 項數 n 一定是正整數，算出小數或分數，就代表那個數不在數列裡。
+< 七年級/數學/一元一次方程式
+< 七年級/數學/解二元一次聯立方程式
 ## 等差級數 | 康軒八下 1-2｜翰林（114學年度）八下1-2
 - 級數是數列各項的和。
 - Sₙ = n(a₁ + aₙ) ÷ 2。
@@ -1820,6 +1871,7 @@ LESSONS.push(`
 + (n − 11)(n + 30) = 0，n = 11 或 n = −30。
 + 排數不能是負的，所以共 11 排。
 * 不知道末項時用第二個公式，最後要用「排數是正整數」檢查答案。
+< 八年級/數學/等差數列
 ## 等比數列 | 康軒八下 1-3｜翰林（114學年度）八下1-3
 - 後項除以前項固定，稱公比 r。
 - aₙ = a₁ × rⁿ⁻¹。
@@ -1869,6 +1921,8 @@ LESSONS.push(`
 + 第 4 次：40 × (1/2)³ = 40 × 1/8。
 + = 5 公尺。
 * 要先分清楚首項是「第 1 次彈起」的 40，而不是落下的 80，項數才不會差一個。
+< 七年級/數學/指數律
+< 八年級/數學/等差數列
 ## 函數與函數圖形 | 康軒八下 2-1｜翰林（114學年度）八下第2章
 - 每個 x 恰好對應一個 y，y 是 x 的函數。
 - 一次函數 y = ax + b（a 不為 0）。
@@ -1920,6 +1974,8 @@ LESSONS.push(`
 + 取 x = 300 檢查：甲 800 元、乙 650 元，乙較便宜。
 + 所以超過 200 分鐘時選乙方案較划算。
 * 兩條直線的交點就是費用相同的地方；交點之後，每分鐘較便宜（a 較小）的乙方案增加得比較慢。
+< 七年級/數學/二元一次方程式的圖形
+< 七年級/數學/正比與反比
 ## 三角形與多邊形的內角與外角 | 康軒八下 3-1｜翰林（114學年度）八下3-1
 - 三角形內角和 180 度。
 - 外角等於不相鄰兩內角和。
@@ -1970,6 +2026,7 @@ LESSONS.push(`
 + 在 △PBC 中，∠BPC = 180 − 65 = 115 度。
 + 整理可得規律：∠BPC = 90 + ∠A ÷ 2 = 90 + 25 = 115 度。
 * 不知道 ∠B、∠C 各是多少也沒關係，題目只需要兩角的「和」，這是段考常見的整體代換技巧。
+< 七年級/數學/一元一次方程式
 ## 尺規作圖 | 康軒八下 3-2｜翰林（114學年度）八下3-2
 - 只用無刻度直尺和圓規。
 - 可作等線段、等角。
@@ -2019,6 +2076,7 @@ LESSONS.push(`
 + 連 OP，則 OP 垂直 L，∠POB = 90 度。
 + 再作 ∠POB 的角平分線 OQ，∠QOB 就是 45 度。
 * 過直線上一點作垂線是平分 180 度得到 90 度，再平分一次就得到 45 度；每一步都只用了圓規和無刻度直尺。
+< 七年級/數學/垂直、線對稱與三視圖
 ## 三角形的全等性質 | 康軒八下 3-3｜翰林（114學年度）八下3-3
 - 全等：形狀大小完全相同。
 - 判別：SSS、SAS、ASA、AAS、RHS。
@@ -2069,6 +2127,8 @@ LESSONS.push(`
 + 由 SSS，△ABC ≅ △ADC，對應頂點 B 對 D。
 + 對應角相等：∠D = ∠B = 100 度。
 * 圖形裡沒有現成的三角形時，自己連一條線造出兩個三角形；找出「共用邊」是全等證明最常用的技巧。
+< 八年級/數學/尺規作圖
+< 八年級/數學/三角形與多邊形的內角與外角
 ## 中垂線與角平分線的性質 | 康軒八下 3-4｜翰林（114學年度）八下3-4
 - 中垂線上點到兩端等距。
 - 到兩端等距的點在中垂線上。
@@ -2119,6 +2179,8 @@ LESSONS.push(`
 + △ABD 面積 = 9 × 4 ÷ 2 = 18，△ACD 面積 = 6 × 4 ÷ 2 = 12。
 + △ABC 面積 = 18 + 12 = 30。
 * 沿角平分線把大三角形切成兩塊，兩塊的高都等於 D 到兩邊的距離，面積就容易算了。
+< 八年級/數學/三角形的全等性質
+< 七年級/數學/垂直、線對稱與三視圖
 ## 三角形的邊角關係 | 康軒八下 3-5｜翰林（114學年度）八下3-5
 - 兩邊和大於第三邊。
 - 兩邊差小於第三邊。
@@ -2168,6 +2230,8 @@ LESSONS.push(`
 + x 是正整數，最小是 5，三邊是 5、7、10。
 + 檢查：5 + 7 = 12 > 10，可以圍成三角形。
 * 只要兩條較短邊的和大於最長邊就成立，所以關鍵是先想清楚哪一條是最長邊。
+< 八年級/數學/三角形的全等性質
+< 七年級/數學/解一元一次不等式
 ## 平行 | 康軒八下 4-1｜翰林（114學年度）八下4-1
 - 同平面不相交的兩直線平行。
 - 平行線的同位角、內錯角相等。
@@ -2219,6 +2283,7 @@ LESSONS.push(`
 + 下面的角和 PB 與 L₂ 的夾角是內錯角（截線 PB），等於 50 度。
 + ∠APB = 35 + 50 = 85 度。
 * 圖中沒有現成的截線關係時，自己補一條平行線，就能把角「搬」到同一個頂點。
+< 八年級/數學/三角形與多邊形的內角與外角
 ## 平行四邊形 | 康軒八下 4-2｜翰林（114學年度）八下4-2
 - 兩組對邊平行。
 - 對邊相等、對角相等。
@@ -2267,6 +2332,8 @@ LESSONS.push(`
 + 得 ∠BAE = ∠AEB，△ABE 是等腰三角形，BE = AB = 6。
 + BC = AD = 10（對邊相等），EC = 10 − 6 = 4。
 * 「平行線＋角平分線」一定會產生等腰三角形，這是段考和會考常見的組合。
+< 八年級/數學/平行
+< 八年級/數學/三角形的全等性質
 ## 特殊四邊形的性質 | 康軒八下 4-3｜翰林（114學年度）八下4-3
 - 長方形：四直角、對角線等長。
 - 菱形：四邊等長、對角線垂直平分。
@@ -2316,6 +2383,8 @@ LESSONS.push(`
 + ∠ABE = (180 − 45) ÷ 2 = 67.5 度。
 + ∠EBC = 90 − 67.5 = 22.5 度。
 * 正方形也是菱形，對角線會平分內角；再配合等腰三角形兩底角相等，就能一步步求出角度。
+< 八年級/數學/平行四邊形
+< 八年級/數學/畢氏定理
 @九年級/數學/上
 ## 連比例 | 康軒九上 1-1｜翰林（114學年度）九上1-1
 - 三個量以上的比稱連比。
@@ -2367,6 +2436,7 @@ LESSONS.push(`
 + 乙 = 12 × 40 = 480，丙 = 10 × 40 = 400。
 + 乙比丙多 480 − 400 = 80。
 * 先把共同項統一再合併成連比，才能用「總份數」來分配。
+< 七年級/數學/比例式
 ## 比例線段 | 康軒九上 1-2｜翰林（114學年度）九上1-2
 - 同高三角形面積比等於底邊比。
 - 平行一邊的直線截另兩邊成比例。
@@ -2418,6 +2488,8 @@ LESSONS.push(`
 + x = 4 或 x = −6，長度不能是負數，所以 x = 4。
 + AB = AD + DB = 4 + 6 = 10。
 * 比例式可以化成一元二次方程式，解出來之後要檢查長度是否為正數。
+< 九年級/數學/連比例
+< 八年級/數學/平行
 ## 縮放與相似 | 康軒九上 1-3｜翰林（114學年度）九上1-3
 - 以一點為中心按倍率放大縮小。
 - 相似：對應角相等、對應邊成比例。
@@ -2468,6 +2540,8 @@ LESSONS.push(`
 + 對應關係是 A 對 A、D 對 C、E 對 B，寫成 △ADE ∼ △ACB。
 + 相似比 1：2，DE 對應 CB，所以 DE = 12 × 1/2 = 6。
 * 對應邊不一定是「看起來在同一個位置」的邊，要用比例找出誰對誰。
+< 九年級/數學/比例線段
+< 八年級/數學/三角形的全等性質
 ## 相似三角形的應用 | 康軒九上 1-4｜翰林（114學年度）九上1-4
 - 用相似測高和距離。
 - 影長法：同時刻太陽光平行。
@@ -2518,6 +2592,8 @@ LESSONS.push(`
 + 身高：影長 = 燈高：（9 + s），即 1.5：s = 6：(9 + s)。
 + 6s = 1.5(9 + s)，6s = 13.5 + 1.5s，4.5s = 13.5，s = 3。
 * 路燈光從一點發出，大三角形的底要包含人到燈柱的距離加上影子。
+< 九年級/數學/縮放與相似
+< 八年級/數學/畢氏定理
 ## 點、直線與圓的位置關係 | 康軒九上 2-1｜翰林（114學年度）九上2-1
 - 點到圓心距離和半徑比較：內、上、外。
 - 直線與圓：相割、相切、相離。
@@ -2568,6 +2644,8 @@ LESSONS.push(`
 + AB 平行 CD，所以 O、M、N 在同一條直線上。
 + 兩弦在圓心同側，距離 = ON − OM = 12 − 5 = 7。
 * 弦越長越靠近圓心；若兩弦在圓心兩側，距離就要相加，變成 17。
+< 八年級/數學/畢氏定理
+< 八年級/數學/中垂線與角平分線的性質
 ## 圓心角、圓周角與弧的關係 | 康軒九上 2-2｜翰林（114學年度）九上2-2
 - 弧的度數等於圓心角。
 - 圓周角是所對弧度數的一半。
@@ -2618,6 +2696,8 @@ LESSONS.push(`
 + D 在劣弧上，∠ADB 對的是優弧 AB：230 ÷ 2 = 115 度。
 + 驗算：A、D、B、C 是圓內接四邊形，65 + 115 = 180，對角互補。
 * 圓周角要看「頂點對面那一段弧」，頂點在不同側，對的弧就不同。
+< 九年級/數學/點、直線與圓的位置關係
+< 八年級/數學/三角形與多邊形的內角與外角
 ## 證明與推理 | 康軒九上 3-1｜翰林（114學年度）九上3-1
 - 證明由已知推到求證。
 - 每一步要有理由。
@@ -2668,6 +2748,8 @@ LESSONS.push(`
 + 4n(n + 1) = 4 × 2m = 8m，是 8 的倍數。
 + 檢查：3² − 1 = 8、5² − 1 = 24、7² − 1 = 48，都是 8 的倍數。
 * 化成 4 × 整數只能說明是 4 的倍數，再用「連續兩整數必有一個偶數」多找出一個 2。
+< 八年級/數學/三角形的全等性質
+< 八年級/數學/平行
 ## 三角形的外心、內心與重心 | 康軒九上 3-2｜翰林（114學年度）九上3-2
 - 外心：中垂線交點，到三頂點等距。
 - 內心：角平分線交點，到三邊等距。
@@ -2718,6 +2800,8 @@ LESSONS.push(`
 + 外心 O 在 AD 上，設 OA = OB = R，則 OD = 8 − R。
 + 直角 △OBD 中：R² = 6² + (8 − R)²，化簡得 16R = 100，R = 6.25。
 * 等腰三角形的三心都在底邊的高上，再用「內心到三邊等距」「外心到三頂點等距」列式。
+< 八年級/數學/中垂線與角平分線的性質
+< 九年級/數學/縮放與相似
 @九年級/數學/下
 ## 二次函數的圖形與最大最小值 | 康軒九下 1-1｜翰林（114學年度）九下1-1、1-2
 - y = a(x − h)² + k 頂點 (h, k)。
@@ -2768,6 +2852,8 @@ LESSONS.push(`
 + 配方：y = −2(x² − 20x + 100) + 200 = −2(x − 10)² + 200。
 + a = −2 < 0 開口向下，x = 10 時面積最大，為 200 平方公尺，此時平行於牆的邊長 20 公尺。
 * 應用題要先找出變數的合理範圍，x = 10 在 0 到 20 之間，這個最大值才有意義。
+< 八年級/數學/函數與函數圖形
+< 八年級/數學/配方法與公式解
 ## 資料的分析 | 康軒九下 2-1｜翰林（114學年度）九下2-1
 - 四分位數把資料分四等份。
 - 四分位距 = Q3 − Q1。
@@ -2817,6 +2903,7 @@ LESSONS.push(`
 + 後半是 12、15、18、20，Q3 = (15 + 18) ÷ 2 = 16.5。
 + 四分位距 = 16.5 − 7 = 9.5。
 * 偶數筆資料時，前半和後半各有 4 筆，四分位數是中間兩個數的平均。
+< 八年級/數學/資料整理與統計圖表
 ## 機率 | 康軒九下 2-2｜翰林（114學年度）九下2-2
 - 機率 = 事件結果數 ÷ 全部結果數（機會均等）。
 - 介於 0 和 1。
@@ -2843,7 +2930,7 @@ LESSONS.push(`
 ~ 不可能事件沒有任何結果符合，機率 = 0 ÷ 全部 = 0。機率最小是 0，不可能是負數，選 −1 錯。
 ? 袋中 3 紅 2 白，抽到白球機率？ => 2/5 || 3/5 || 2/3 || 1/2
 ~ 共 3 + 2 = 5 顆球，白球 2 顆，機率 2/5。選 3/5 是紅球的機率；選 2/3 是拿白球比紅球，分母應該用全部的球數。
-? 擲兩硬幣兩次都正面的機率？ => 1/4 || 1/2 || 1/3 || 1/8
+? 同時擲兩枚公正硬幣，兩枚都是正面的機率？ => 1/4 || 1/2 || 1/3 || 1/8
 ~ 兩枚硬幣都要正面，每枚正面機率 1/2，1/2 × 1/2 = 1/4；列舉也是 4 種中只有「正正」1 種。選 1/2 是只算一枚；選 1/3 是以為只有 3 種結果。
 ? 同時擲兩顆公正骰子，點數和為 7 的機率？ => 1/6 || 7/36 || 1/12 || 1/2
 ~ 共 36 種結果，和為 7 有 (1,6)(2,5)(3,4)(4,3)(5,2)(6,1) 6 種，6/36 = 1/6。選 1/12 是把 (1,6)、(6,1) 當同一種。
@@ -2866,6 +2953,7 @@ LESSONS.push(`
 + 兩種情形不會同時發生，機率相加：6/20 + 6/20 = 12/20 = 3/5。
 + 驗算：兩紅 = 3/5 × 2/4 = 6/20，兩白 = 2/5 × 1/4 = 2/20，6 + 2 + 12 = 20，合起來剛好是 1。
 * 「一紅一白」有先紅後白、先白後紅兩種順序，漏掉其中一種是最常見的錯誤。
+< 七年級/數學/分數的四則運算
 ## 空間中的線、平面與形體 | 康軒九下 3-1｜翰林（114學年度）九下3-1、3-2
 - 兩直線：相交、平行、歪斜。
 - 線垂直平面要垂直面內過垂足的兩相交線。
@@ -2917,4 +3005,6 @@ LESSONS.push(`
 + 洞的內壁多出圓柱側面：2π × 1 × 5 = 10π。
 + 表面積 = 148 − 2π + 10π = 148 + 8π 平方公分。
 * 挖洞讓體積變小，表面積卻可能變大，因為多了洞內的側面。
+< 七年級/數學/垂直、線對稱與三視圖
+< 八年級/數學/平行
 `);
