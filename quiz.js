@@ -40,7 +40,7 @@ const Quiz = (() => {
   function item(d, answered){
     const q = el('div', 'q');
     if (d.from) q.append(el('div', 'from', d.from));
-    q.append(el('div', '', (/^第 \d+ 題/.test(d.q) ? d.q : '練習：' + d.q)));
+    q.append(el('div', '', (d.bare || /^第 \d+ 題/.test(d.q) ? d.q : '練習：' + d.q)));
     const why = d.why ? el('div', '', '💡 為什麼：' + d.why) : null;
     if (!d.others.length){
       const a = el('details');
@@ -104,11 +104,11 @@ const Quiz = (() => {
     const due = list.filter(([, d]) => isDue(d)).sort((x, y) => (y[1].n || 1) - (x[1].n || 1));
     const later = list.filter(([, d]) => !isDue(d)).sort((x, y) => x[1].due - y[1].due);
     box.append(el('h3', '', `今天要複習（${due.length} 題）`));
-    if (!due.length) box.append(el('p', '', '今天的複習都做完了。'));
+    if (!due.length) box.append(el('p', '', '今天沒有要複習的題目。'));
     for (const [id, d] of due) box.append(item({...d, id, from: id.split('|')[0].split('/').join('｜') + label(d)}));
     if (later.length){
       const more = el('details');
-      more.append(el('summary', '', `還沒到複習時間（${later.length} 題）`));
+      more.append(el('summary', '', `還沒到複習時間（${later.length} 題）`), el('p', '', '可以先看看，但現在答對不算，要到標示的日期再答對才算一次。'));
       for (const [id, d] of later) more.append(item({...d, id, from: `${dateText(d.due)}複習｜` + id.split('|')[0].split('/').join('｜') + label(d)}));
       box.append(more);
     }

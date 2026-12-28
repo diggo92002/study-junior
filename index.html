@@ -75,7 +75,7 @@ details .eg ol li{display:list-item;border:0;background:none;padding:0;margin-to
 </main>
 <script src="notes.js?v=6"></script>
 <script src="examples.js?v=1"></script>
-<script src="quiz.js?v=3"></script>
+<script src="quiz.js?v=4"></script>
 <script>const LESSONS = [];</script>
 <script src="lessons-social-7.js?v=5"></script>
 <script src="lessons-social-8.js?v=5"></script>
@@ -268,7 +268,7 @@ function diagnose(subject, box){
   const result = el('div');
   picked.forEach(({u, q: [[q, answer], why]}, i) => {
     const [a, ...others] = answer.split(' || ');
-    box.append(Quiz.item({id: `國中/${u.key}|${q}`, q, a, others, why, from: `第 ${i + 1} 題｜${u.unit}`}, ok => {
+    box.append(Quiz.item({id: `國中/${u.key}|${q}`, q, a, others, why, bare: true, from: `第 ${i + 1} 題｜${u.unit}`}, ok => {
       done++; if (!ok) missed.push(u);
       if (done === picked.length) finish();
     }));
