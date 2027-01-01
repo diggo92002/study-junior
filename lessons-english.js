@@ -826,8 +826,8 @@ $ In the evening, Grandma smiled at him. "Thank you, Andy. You helped me a lot,"
 ~ take 的過去式是不規則的 took。taked 是誤加 ed；taken 是過去分詞；takes 是現在式。
 ? They ___ up the beach yesterday. => cleaned || clean || cleans || cleaning
 ~ yesterday 是過去，clean 是規則動詞，加 ed：cleaned up。clean、cleans 是現在式；cleaning 前面缺 be 動詞。
-? I met him three days ___.（三天前） => ago || before now on || later || since
-~ 「三天前」是 three days ago，ago 放在一段時間後面，表示從現在往回算。later 是「之後」；since 要和完成式一起用，之後才會學。
+? I met him three days ___.（三天前） => ago || next || later || since
+~ 「三天前」是 three days ago，ago 放在一段時間後面，表示從現在往回算。later 是「之後」，next 是「下一個」，都不表示過去；since 要和完成式一起用，之後才會學。
 $ Two weeks ago, Ming and his classmates went to a beach in Keelung. They saw a lot of trash on the sand. There were plastic bottles, bags, and even old shoes. "Let's clean up this beach!" said their teacher, Ms. Huang.
 $ Last Saturday, they got many people together. Ming's parents came, and some people from the town came, too. Everyone took a big bag. They picked up trash for three hours. Ming's older sister made sandwiches for everyone, and his father bought some drinks.
 $ At the end of the day, the beach was clean again. Did they feel tired? Yes, they did. But they felt proud, too. Ming took a lot of photos and put them on the class website.
