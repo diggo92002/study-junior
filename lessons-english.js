@@ -1966,7 +1966,7 @@ $ I have learned a lot from Aiko, too. She taught me how to fold paper cranes, a
 ~ 關代 that 代替 the cats，cats 是複數，子句動詞用 are。is 錯在把主詞看成單數；am 只配 I。
 ? 關係代名詞 that 可指？ => 人或物 || 只能指人 || 只能指物 || 只能指時間
 ~ that 可以指人也可以指物，例如 the boy that sings、the dog that barks。所以「只能指人」「只能指物」都錯。
-? the girl who ___ glasses => wears || wear || wearing || are wearing of
+? the girl who ___ glasses => wears || wear || wearing || are wearing
 ~ 先行詞 the girl 是單數，who 當主詞，動詞用第三人稱單數 wears。wear 是複數主詞用的，wearing 前面少了 be 動詞。
 $ Do you know a boy who never wants to brush his teeth? My cousin Henry is that kind of boy. He loves candy that is full of sugar, and he hates the toothbrush which sits next to the sink. Last year, he had three teeth that needed a dentist's help.
 $ One day, Henry saw an ad on TV. It showed a candy which "cleans your teeth while you eat it." The man in the ad smiled with very white teeth. "This is the candy that I need!" Henry shouted.
@@ -2294,7 +2294,7 @@ $ AI has made many things easier, but we should still think for ourselves. Befor
 ~ let 是使役動詞，後面接受詞＋原形動詞：let us choose。to choose 是 get 才用的句型，choosing、chose 都不能接在 let us 後。
 ? I'll miss ___（play） with you. => playing || to play || play || played
 ~ miss 後面只能接動名詞 V-ing：I'll miss playing with you. to play 錯在 miss 不接不定詞，play、played 形式不對。
-? The school was ___（build） in 1960. => built || building || built by to || builds
+? The school was ___（build） in 1960. => built || building || build || builds
 ~ 學校是被建造的，用被動 was＋過去分詞，build 三態是 build-built-built，填 built。building 是主動進行，意思不合。
 ? I remember ___ him before.（見過） => seeing || to see || see || saw
 ~ 「記得以前見過他」是已經做過的事，用 remember＋V-ing：seeing。to see 是「記得要去見」，意思不同。
