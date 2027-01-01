@@ -7,6 +7,9 @@ LESSONS.push(`
 - 主格：I, you, he, she, it, we, they。
 - 所有格：my, your, his, her, its, our, their。
 - 問年齡：How old are you? I'm twelve.
+- 13～19 字尾是 -teen、幾十字尾是 -ty：thirteen 是 13，thirty 是 30，聽力常考。
+- 姓名：first name 是名、last name 是姓，英文先寫名再寫姓，例如 Amy Chen。
+- 代名詞選擇：一個男生用 he、一個女生用 she、一個東西用 it，兩個以上都用 they。
 ! 介紹朋友：他叫 Ben，十三歲。
 + 說名字：This is my friend. His name is Ben.
 + 男生所有格用 his。
@@ -72,6 +75,9 @@ $ This is my friend Yu-ting. "Good morning, Kevin!" she says. "Good morning! How
 - Who is...? 詢問人。
 - 家人：father, mother, uncle, aunt, cousin。
 - 形容詞放 be 動詞後或名詞前。
+- 介紹別人常用 This is…，例如 This is my cousin, Amy.
+- 說一個人的職業要加 a 或 an：He is a cook.、She is an artist.
+- 名詞加 's 表示「…的」：Jason's uncle；字尾已有 s 的複數名詞只加 '，例如 my parents' room。
 ! 把 He is a doctor. 改成問句。
 + 找 be 動詞 is。
 + 移到主詞 He 前面。
@@ -138,6 +144,9 @@ $ And who is the short boy in the front? It's me! I am Jason, and I am thirteen.
 - 不規則：mouse→mice、sheep→sheep。
 - this/that 單數，these/those 複數。
 - 複數回答用 They're...。
+- 字尾 f、fe 多半改成 ves：leaf→leaves、knife→knives。
+- 字尾 o 要分開背：tomato→tomatoes、potato→potatoes，但 photo→photos、piano→pianos。
+- 形容詞不跟著名詞變複數：two red boxes，不能寫成 two reds boxes。
 ! 指著遠處兩隻狐狸發問。
 + 遠處多個用 those。
 + 複數用 are：What are those?
@@ -206,6 +215,9 @@ $ "And what is this?" "It's a fish tank. Look at the fish in it. They're goldfis
 - 祈使句用原形動詞開頭。
 - 禁止：Don't + 原形。
 - 禮貌可加 please。
+- 貼在表面上也用 on：The clock is on the wall.（時鐘在牆上）。
+- at 說的是在某個地點：at home、at school；in 強調在空間裡面：in the room。
+- 第一次提到用 a／an，再次提到或雙方都知道的用 the：There is a cat. The cat is black.
 ! 說「書在桌子和椅子之間」。
 + 主詞 The book 是單數用 is。
 + 「之間」用 between A and B。
@@ -271,6 +283,9 @@ $ Ivy works hard for an hour. Now her bed is between the window and the closet. 
 - 問句 Can + 主詞 + 原形?
 - can 不隨主詞變化。
 - 回答 Yes, I can. / No, I can't.
+- 樂器前面要加 the：play the piano；球類運動不加：play basketball。
+- well 是副詞，修飾動詞：She can sing well.；good 是形容詞，修飾名詞：She is a good singer.
+- listen 後面要先加 to 才能接聽的東西：listen to music；請人幫忙可說 Can you help me?
 ! 改錯 She cans swims.
 + can 不加 s。
 + 後面接原形 swim。
@@ -336,6 +351,9 @@ $ What can I do? I can't sing, and I can't dance, but I can draw. I can draw pic
 - run→running、make→making、lie→lying。
 - What time is it? 問時間。
 - What day is it today? 問星期。
+- 否定句在 be 動詞後面加 not：He isn't sleeping.、They aren't talking.
+- know、like、want 這類表示「狀態」的動詞通常不用進行式：I know him.，不說 I am knowing him.
+- 時間的另一種說法：half past seven 是 7:30、a quarter past seven 是 7:15、a quarter to eight 是 7:45。
 ! Tom / write a letter / now 組成句子。
 + Tom 單數用 is。
 + write 去 e 加 ing。
@@ -403,6 +421,9 @@ $ Then the phone rings. It's Grandma. "What are you doing, Nina?" she asks. "I'm
 - 問句 Is there...? Are there...?
 - 不可數名詞用 There is。
 - some 多用肯定，any 多用否定和疑問。
+- There is 說「某處有」，have 說「某人擁有」：There is a book on the desk.／I have a book.
+- There is 可縮寫成 There's；但簡答要寫完整的 Yes, there is.，不能寫 Yes, there's.
+- 問不可數名詞的量用 How much：How much water is there in the bottle?
 ! 說「書架上有三本書」。
 + three books 是複數。
 + 用 There are。
@@ -471,6 +492,9 @@ $ Our classroom is small, but it is clean and bright. There isn't any trash on t
 - 否定 don't/doesn't + 原形。
 - 問句 Do/Does + 主詞 + 原形?
 - have 的第三人稱單數是 has。
+- 問時間、地點時把疑問詞放最前面：What time does he get up?、Where do they live?
+- 字尾 s 的讀音：無聲子音後讀 [s]（works）、字尾加 es 的 watches 讀 [ɪz]，其他多讀 [z]（plays）。
+- 常搭配的時間片語：in the morning、at night、on Sundays、after school。
 ! 改否定 He likes milk.
 + 主詞第三人稱單數。
 + 用 doesn't。
@@ -537,6 +561,9 @@ $ Does Danny watch TV? Yes, he does. He watches baseball games on Sundays. Do We
 - How often...? 問頻率。
 - once/twice/three times a week。
 - every day 等放句尾。
+- 問句裡，頻率副詞放在主詞後面：Do you usually get up early?、Is he always busy?
+- sometimes 的位置比較自由，也可以放句首：Sometimes I cook dinner.
+- every 後面接單數名詞：every day、every week；every two days 是「每兩天一次」。
 ! She is late.（加 never）
 + 這句是 be 動詞。
 + 副詞放 be 後。
@@ -603,6 +630,9 @@ $ Our mother is never angry. She always says, "Clean rooms make happy people." S
 - 特定日期用 on，月份用 in。
 - Whose...? 問所有者。
 - 所有格代名詞：mine, yours, his, hers, ours, theirs。
+- 星期和月份的第一個字母一定大寫：Monday、October。
+- Whose 是「誰的」，Who's 是 Who is 的縮寫；兩個字發音相同，要看後面接的是什麼。
+- 年份通常兩位兩位讀：1998 讀作 nineteen ninety-eight，2026 可讀作 twenty twenty-six。
 ! Whose bag is this? It's my bag.（改用代名詞）
 + my bag 合併。
 + 用 mine。
@@ -672,6 +702,9 @@ $ Tommy's birthday is in October. It's on October 12th. "Your party is next!" Je
 - 不可數用容器單位：a cup of、two slices of。
 - many 修飾可數、much 修飾不可數。
 - a lot of 兩者皆可。
+- 有些名詞兩種都可以：a cake 是一整個蛋糕（可數），some cake 是一些蛋糕（不可數）。
+- a few 接可數名詞、a little 接不可數名詞，都是「一些」：a few eggs、a little milk。
+- 問價錢看主詞單複數：How much is the shirt?、How much are the shoes?；超過一元，dollar 要加 s。
 ! 說「兩杯牛奶」。
 + milk 不可數。
 + 單位用 glass。
@@ -739,6 +772,9 @@ $ At home, Grace's friends eat a lot of cookies, but they don't eat much cake. "
 - 否定 didn't + 原形。
 - 問句 Did + 主詞 + 原形?
 - What did you do yesterday?
+- 「過去某處有」用 There was／There were：There were ten people at the party.
+- 字尾是「母音＋y」直接加 ed（play→played）；字尾 w、x 不重複字尾（show→showed、fix→fixed）。
+- 過去時間詞放句尾最常見；放句首時後面常加逗號：Last night, I watched TV.
 ! 改問句 They visited Taipei.
 + 過去式用 Did。
 + 動詞回原形 visit。
@@ -806,6 +842,9 @@ $ In the evening, Grandma smiled at him. "Thank you, Andy. You helped me a lot,"
 - 否定與問句仍用原形。
 - clean up 是清理。
 - 時間詞 last week、two days ago。
+- 有些動詞過去式和原形一樣：put→put、cut→cut；read→read 拼法相同，但過去式讀音像 red。
+- 除了 be 動詞，過去式不分人稱，第三人稱單數也不加 s：He went.、They went.
+- do 當一般動詞時過去式是 did：I did my homework.；否定是 I didn't do my homework.，兩個 do 都要有。
 ! He went to the beach.（改否定）
 + 過去式否定用 didn't。
 + went 回原形 go。
