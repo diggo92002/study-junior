@@ -911,6 +911,9 @@ $ At the end of the day, the beach was clean again. Did they feel tired? Yes, th
 - rain、snow 可當名詞或動詞。
 - It 當天氣的主詞。
 - 過去天氣用 was 或動詞過去式。
+- 「雨下得大」說 rain hard 或 heavy rain：hard 修飾動詞 rain，heavy 修飾名詞 rain。
+- There is a lot of rain in May. 的 rain 是不可數名詞，用 is，不用 are。
+- 季節和月份用 in：in summer、in May；特定日期用 on：on May 5。
 ! 「昨天雨很大」兩種說法。
 + 動詞：It rained a lot yesterday.
 + 形容詞：It was very rainy yesterday.
@@ -977,6 +980,9 @@ $ This morning, I called my cousin in Canada. "How's the weather there?" I asked
 - Why...? Because...。
 - because 接原因、so 接結果。
 - 不可同時用 because 和 so。
+- 物是代名詞（it、them）時，要放在人前面：Give it to me.，不說 Give me it.
+- Why don't you＋原形動詞？是提出建議：Why don't you take a rest?
+- because 後面接句子，because of 後面接名詞：because it rained／because of the rain。
 ! 改寫 Mom gave me some medicine.
 + 物放前：some medicine。
 + 人前加 to。
@@ -1047,6 +1053,9 @@ $ On Monday, Joyce went back to school. She felt much better, and she thanked he
 - while 常接持續動作。
 - before 在…之前、after 在…之後。
 - 表過去某時刻正在做。
+- 兩個長動作同時進行，while 前後都可用過去進行式：I was reading while he was sleeping.
+- when、while 子句放句首要加逗號，放句尾通常不加。
+- 問過去某時正在做什麼：What were you doing at nine last night?
 ! 電話響時我在洗澡。
 + 長動作用過去進行：I was taking a shower。
 + 短動作用過去式：the phone rang。
@@ -1113,6 +1122,9 @@ $ After they drank the water, they felt much better. Before they left, Zoe thank
 - like 兩者皆可。
 - 動名詞可當主詞。
 - 職業：engineer, designer, nurse。
+- 不定詞的否定是 not to＋原形：She decided not to go.
+- 介系詞後面接動名詞：He is good at cooking.、Thank you for helping me.
+- stop＋V-ing 是停止做那件事；stop＋to V 是停下來，改去做另一件事。
 ! 改錯 I enjoy to swim.
 + enjoy 後接動名詞。
 + swim 變 swimming。
@@ -1179,6 +1191,9 @@ $ Kelly's parents are both engineers. They want her to do well in school, too, s
 - 否定 won't。
 - It takes (人) + 時間 + to V。
 - 人 + spend + 時間或錢 + V-ing。
+- 人＋pay＋錢＋for＋物；物＋cost＋人＋錢：I paid 100 dollars for it.／It cost me 100 dollars.
+- in two days 是「再過兩天」；for two days 是「持續兩天」。
+- How long 問多久、How soon 問再過多久、How far 問多遠、How often 問多久一次。
 ! 我花兩小時做功課。
 + 用 It takes：It took me two hours to do my homework.
 + 用 spend：I spent two hours doing my homework.
@@ -1244,6 +1259,9 @@ $ The family will spend about 60,000 dollars on this trip. It is not cheap, but 
 - across from、next to、on the corner of。
 - by bus、by train（不加冠詞）。
 - take the MRT、ride a bike、drive a car。
+- get on／off 用於公車、火車、捷運；get in／out of 用於汽車、計程車。
+- 問路線也可說 Which bus should I take?；轉車可說 change trains，change to the Red Line 是轉乘紅線。
+- here、there、home 是副詞，前面不加 to：get there、go home。
 ! 「我搭公車上學」兩種說法。
 + I go to school by bus.
 + I take a bus to school.
@@ -1311,6 +1329,9 @@ $ "Can I go there by bus?" asks Marco. "Yes, but the bus is slow. The MRT is fas
 - 短字加 er、長字用 more。
 - good→better、bad→worse。
 - one/ones 代替前面的名詞；it 指同一個。
+- much、a lot、even、a little 可修飾比較級：much bigger；very 不能修飾比較級。
+- 比較的對象要一致：My bag is bigger than yours.，不能寫成 bigger than you。
+- 問兩者哪個較…：Which is cheaper, the coat or the jacket?
 ! 兩件外套比輕重。
 + 原級 light。
 + 短字加 er：lighter。
@@ -1378,6 +1399,9 @@ $ Then Cindy sees some gloves. "These blue ones are nicer than those gray ones,"
 - good→best、many→most。
 - used to + 原形：過去常常。
 - one of the + 最高級 + 複數名詞。
+- 最高級前面有所有格時不加 the：my best friend，不說 my the best friend。
+- 同一個意思可用比較級表達：He is taller than any other boy in his class. 等於他是班上最高的男生。
+- used to 的否定是 didn't use to，問句是 Did＋主詞＋use to…?
 ! 「她是班上最高的」。
 + tall 加 est。
 + 前面加 the。
@@ -1444,6 +1468,9 @@ $ When Grandpa sang his song, everyone was quiet. His voice was the most beautif
 - look like + 名詞。
 - 使役：make/let/have + 受詞 + 原形。
 - make + 受詞 + 形容詞。
+- 連綴動詞還有 become、get、turn、seem：The leaves turn red.、He got angry.
+- help＋人＋原形或 to V 都可以：Help me carry it.、Help me to carry it.
+- 同一個字也可當一般動詞：He looked at me carefully. 的 look 是「注視」，所以用副詞。
 ! 改錯 The soup tastes well.
 + taste 是連綴動詞。
 + 要接形容詞。
@@ -1512,6 +1539,9 @@ $ At the end of the day, I felt tired but happy. Cooking together made our class
 - fast、hard 形副同形。
 - 修飾一般動詞。
 - 比較：more carefully、faster。
+- 字尾 ly 不一定是副詞：friendly、lovely、lonely 是形容詞。
+- 片語動詞的受詞是代名詞時要放中間：put it up、turn it off，不說 put up it。
+- 副詞的最高級：He runs (the) fastest of all.、She drives the most carefully.
 ! 「他小心地開車」。
 + careful 加 ly。
 + 放動詞後。
@@ -1579,6 +1609,9 @@ $ The next morning, the rain stopped, and the sun shone brightly. Max got up ear
 - 反身代名詞：myself, yourself, himself, ourselves。
 - not only A but also B。
 - 連接的 A、B 詞性要相同。
+- by oneself 是「獨自、靠自己」：I did it by myself.
+- 不但…而且連接兩個主詞時，動詞跟靠近的主詞一致：Not only you but also he is right.
+- both A and B 當主詞用複數動詞：Both Tom and Amy are here.
 ! 「我聽到有人在唱歌」。
 + 動詞 heard。
 + 受詞 someone。
@@ -1646,6 +1679,9 @@ $ Today, our teacher asked us to share our stories. I learned that we should not
 - although / though 表雖然，不與 but 連用。
 - 不定代名詞：some, others, another, the other。
 - 兩者：one... the other...。
+- unless 是「除非」，等於 if…not：Unless it rains, we will go.
+- if 條件句的主要子句也能用助動詞或祈使句：If you are tired, take a rest.
+- each other 是「互相」；every other day 是「每隔一天」，也就是每兩天一次。
 ! 如果下雨，我們就待在家。
 + if 子句用現在式 rains。
 + 主句用 will stay。
