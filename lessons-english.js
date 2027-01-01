@@ -1751,6 +1751,9 @@ $ Small changes can make a big difference. If you start today, the ocean will th
 - ever、never 表經驗。
 - since 接起點、for 接一段時間。
 - 有明確過去時間（yesterday）用過去式。
+- already（已經）多用在肯定句，yet 用在否定句（還沒）和問句（了嗎）：I haven't finished it yet.
+- 問「多久了」用 How long have you…?：How long have you lived here? 回答用 for 或 since。
+- 買、借、死亡這類瞬間動作不能直接接 for 一段時間：說「書買了兩年」用 I have had the book for two years.
 ! 「我住這裡三年了」。
 + 持續到現在。
 + 用 have lived。
@@ -1819,6 +1822,9 @@ $ Since that night, Lucas has eaten stinky tofu four times. Yesterday, he even h
 - 名詞子句用 that 引導。
 - I think (that)...、I'm sure that...。
 - 子句語序是主詞 + 動詞。
+- 動名詞當主詞視為單數：Ordering food online is easy.
+- 動詞後直接接 V-ing 的有 enjoy、finish、mind、keep、practice：Do you mind opening the window?
+- 同組形容詞一起記：tired／tiring、relaxed／relaxing、confused／confusing，前者是人的感受，後者形容事物。
 ! bored 和 boring 怎麼選？
 + 說人的感受用 bored。
 + 說事物性質用 boring。
@@ -1887,6 +1893,9 @@ $ I think that delivery apps are useful when we are busy. But I'm sure that home
 - 時態看 be 動詞。
 - 附加問句：肯定接否定、否定接肯定。
 - 附加問句用代名詞。
+- 被動的否定在 be 動詞後加 not，問句把 be 動詞移到主詞前：Was the cake made by you?
+- 有助動詞的被動是「助動詞＋be＋過去分詞」：The job can be done by anyone.
+- 附加問句的回答看事實：事實是肯定就答 Yes、否定就答 No，不受問句形式影響。
 ! 改被動 Tom wrote the letter.
 + 受詞 the letter 變主詞。
 + 過去式用 was。
@@ -1954,6 +1963,9 @@ $ After that talk, my classmate Peggy decided to become an engineer, and my frie
 - 疑問詞問句保留疑問詞。
 - 可簡化成 疑問詞 + to V。
 - 主句是問句才用問號。
+- 疑問詞本身當主詞時語序不變：Who broke the window? 變成 I know who broke the window.
+- Could you tell me…? 比直接問更有禮貌，適合向陌生人問路或詢問。
+- 主要動詞是過去式時，子句的時態通常也跟著改成過去：I didn't know where he lived.
 ! Where does he live? 改間接問句。
 + 前面加 Do you know。
 + 去掉 does。
@@ -2021,6 +2033,9 @@ $ I have learned a lot from Aiko, too. She taught me how to fold paper cranes, a
 - 物用 which/that。
 - 關代當主詞時，動詞看先行詞。
 - 介系詞片語也可修飾名詞。
+- 地點可以用 where 帶出子句：This is the shop where I bought the candy.
+- 關係子句插在主詞後面時，主要動詞要看先行詞：The boys who live next door are noisy.
+- 閱讀長句時，先把關係子句用括號框起來，找出主詞和主要動詞，句意就清楚了。
 ! 合併 I have a friend. She sings well.
 + 找共同的人 friend。
 + She 換成 who。
@@ -2088,6 +2103,9 @@ $ Now Henry brushes his teeth twice a day. He still eats the candy that he saw o
 - whose 表所有格。
 - 子句內不再重複受詞。
 - 論述文：主張、理由、例子。
+- 介系詞可留在子句句尾：the man whom I talked to，不能漏掉 to。
+- one of 後面接複數名詞；one of the customers who… 的子句動詞通常用複數：one of the students who like math。
+- 看廣告時注意 free、only today、up to 50% off 這類字眼；up to 是「最多」，不是每件都打五折。
 ! 合併 This is the bag. I bought it.
 + it 指 the bag。
 + 換成 which 移到前面。
@@ -2156,6 +2174,9 @@ $ In conclusion, we should think carefully about the things we buy. Ask yourself
 - when 當…時、while 在…期間。
 - 副詞子句用現在式代替未來。
 - 分享前查來源和日期。
+- until 表示「直到…為止」：Wait here until I come back.；not…until 是「直到…才」：He didn't sleep until midnight.
+- before、after 也能帶出時間子句，表示未來時同樣用現在式：Check it before you share it.
+- although 和 but 不能同時使用，because 和 so 也不能同時使用，一句只留一個連接詞。
 ! 「我一到家就打給你」。
 + 用 as soon as。
 + 子句用現在式 get。
@@ -2224,6 +2245,9 @@ $ Now my grandma has a new rule. "As soon as I get a strange message, I'll call 
 - too... to...：太…以致不能。
 - so... that...：如此…以致。
 - either...or、neither...nor 動詞看最近主詞。
+- 口語的「我也是」：肯定用 Me, too.，否定用 Me neither.；too 放肯定句尾，either 放否定句尾。
+- so 後面接形容詞或副詞，such 後面接名詞：so hot that…、such a hot day that…。
+- 足夠…可以…用「形容詞＋enough to V」：He is old enough to drive.，enough 放在形容詞後面。
 ! He is too young to drive. 用 so...that 改寫。
 + so young。
 + 後接 that 子句。
@@ -2292,6 +2316,9 @@ $ That night, I didn't stay up late, and neither did Jenny. I slept for eight ho
 - 生活物品和樂器詞彙。
 - play the + 樂器。
 - 評估工具的優缺點並查證。
+- 表示「不再」可用 not…anymore 或 no longer：I don't use it anymore.
+- instead of 後面接名詞或 V-ing：Use AI to learn instead of copying its answers.
+- 現在完成進行式 have been＋V-ing 強調動作一直持續到現在：I have been studying for two hours.
 ! 談 AI 的利弊。
 + 開頭用 I think。
 + 優點 It helps us save time.
@@ -2359,6 +2386,9 @@ $ AI has made many things easier, but we should still think for ourselves. Befor
 - 連綴動詞 + 形容詞。
 - 被動：be + p.p.。
 - 畢業留言：Thank you for... / I'll miss...。
+- 說願望可用 I hope＋子句：I hope you have a great future.；I hope 後面常用現在式談未來。
+- 完成式、過去式、未來式常在回顧文章一起出現，先找時間詞（ago、since、next）再決定時態。
+- 回憶往事時用 when 帶出當時，主要子句用過去式：When I was in seventh grade, I was very shy.
 ! 寫一句畢業感謝。
 + 開頭 Thank you for。
 + 接 V-ing：helping me。
