@@ -1359,7 +1359,7 @@ $ Then Cindy sees some gloves. "These blue ones are nicer than those gray ones,"
 ~ of the three 表示三人之中，三者以上選第一名用最高級，前面已有 the，所以是 youngest。younger 是比較級，只用在兩者比較。
 ? far 的比較級可用？ => farther || farer || farrest || more farrer
 ~ far 的比較級是不規則的 farther，最高級是 farthest。farer、farrest 是照規則硬加，more farrer 則把兩種方式疊在一起。
-? one of 後面的名詞用？ => 複數 || 單數 || 不可數一定 || 原形動詞
+? one of 後面的名詞用？ => 複數 || 單數 || 不可數名詞 || 原形動詞
 ~ one of 表示「其中之一」，既然是從一群裡挑一個，後面的名詞一定是複數，例如 one of my friends。選單數是最常見的錯誤。
 $ My grandpa used to be a singer when he was young. He used to sing in a small restaurant every night. Now he is seventy, and he is the oldest person in our family. But he is still one of the best singers in our town.
 $ Last month, our town had a singing contest. Twelve people joined it. Grandpa was the oldest of all the singers, and he was also the most nervous. "I used to sing every day, but now I don't," he told me.
