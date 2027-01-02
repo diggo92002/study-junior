@@ -10,6 +10,12 @@ LESSONS.push(`
 - 13～19 字尾是 -teen、幾十字尾是 -ty：thirteen 是 13，thirty 是 30，聽力常考。
 - 姓名：first name 是名、last name 是姓，英文先寫名再寫姓，例如 Amy Chen。
 - 代名詞選擇：一個男生用 he、一個女生用 she、一個東西用 it，兩個以上都用 they。
+- 母音字母是 a, e, i, o, u。
+- 道別可說 Goodbye. / See you.
+- 問好可說 How are you? I'm fine, thank you.
+- 問名字：What's your name? My name is ...
+- I 永遠大寫。
+- 數字 1～20 要會讀會拼。
 ! 介紹朋友：他叫 Ben，十三歲。
 + 說名字：This is my friend. His name is Ben.
 + 男生所有格用 his。
@@ -78,6 +84,12 @@ $ This is my friend Yu-ting. "Good morning, Kevin!" she says. "Good morning! How
 - 介紹別人常用 This is…，例如 This is my cousin, Amy.
 - 說一個人的職業要加 a 或 an：He is a cook.、She is an artist.
 - 名詞加 's 表示「…的」：Jason's uncle；字尾已有 s 的複數名詞只加 '，例如 my parents' room。
+- you are 可指一人或多人。
+- we, you, they 用 are。
+- be 動詞否定在後面加 not。
+- isn't = is not、aren't = are not。
+- 簡答 Yes, he is. / No, he isn't.
+- Who 問句回答要說明身分。
 ! 把 He is a doctor. 改成問句。
 + 找 be 動詞 is。
 + 移到主詞 He 前面。
@@ -147,6 +159,12 @@ $ And who is the short boy in the front? It's me! I am Jason, and I am thirteen.
 - 字尾 f、fe 多半改成 ves：leaf→leaves、knife→knives。
 - 字尾 o 要分開背：tomato→tomatoes、potato→potatoes，但 photo→photos、piano→pianos。
 - 形容詞不跟著名詞變複數：two red boxes，不能寫成 two reds boxes。
+- 這些、那些的問句用 are。
+- 問單數回答用 It's...
+- 母音開頭的單數名詞用 an。
+- 字尾 s, x, ch, sh 加 es。
+- 子音加 y 改 y 為 ies。
+- 複數前不加 a 或 an。
 ! 指著遠處兩隻狐狸發問。
 + 遠處多個用 those。
 + 複數用 are：What are those?
@@ -218,6 +236,12 @@ $ "And what is this?" "It's a fish tank. Look at the fish in it. They're goldfis
 - 貼在表面上也用 on：The clock is on the wall.（時鐘在牆上）。
 - at 說的是在某個地點：at home、at school；in 強調在空間裡面：in the room。
 - 第一次提到用 a／an，再次提到或雙方都知道的用 the：There is a cat. The cat is black.
+- Where's 是 Where is 的縮寫。
+- 回答位置用代名詞 It 或 They。
+- between A and B 表示在兩者之間。
+- in front of 和 behind 相反。
+- 祈使句省略主詞 you。
+- Let's + 原形用來提議。
 ! 說「書在桌子和椅子之間」。
 + 主詞 The book 是單數用 is。
 + 「之間」用 between A and B。
@@ -286,6 +310,12 @@ $ Ivy works hard for an hour. Now her bed is between the window and the closet. 
 - 樂器前面要加 the：play the piano；球類運動不加：play basketball。
 - well 是副詞，修飾動詞：She can sing well.；good 是形容詞，修飾名詞：She is a good singer.
 - listen 後面要先加 to 才能接聽的東西：listen to music；請人幫忙可說 Can you help me?
+- can 後面不加 to。
+- cannot 可縮寫成 can't。
+- May I...? 也可請求許可。
+- 問能力可用 What can you do?
+- 副詞 fast 和形容詞同形。
+- and 連接肯定、but 連接轉折。
 ! 改錯 She cans swims.
 + can 不加 s。
 + 後面接原形 swim。
@@ -354,6 +384,12 @@ $ What can I do? I can't sing, and I can't dance, but I can draw. I can draw pic
 - 否定句在 be 動詞後面加 not：He isn't sleeping.、They aren't talking.
 - know、like、want 這類表示「狀態」的動詞通常不用進行式：I know him.，不說 I am knowing him.
 - 時間的另一種說法：half past seven 是 7:30、a quarter past seven 是 7:15、a quarter to eight 是 7:45。
+- V-ing 字尾不發音的 e 要去掉。
+- 短母音加單子音常重複字尾。
+- 問句把 be 動詞移到主詞前。
+- What are you doing? 回答用進行式。
+- look、listen 常提示正在進行。
+- 問時間回答用 It's...
 ! Tom / write a letter / now 組成句子。
 + Tom 單數用 is。
 + write 去 e 加 ing。
@@ -424,6 +460,12 @@ $ Then the phone rings. It's Grandma. "What are you doing, Nina?" she asks. "I'm
 - There is 說「某處有」，have 說「某人擁有」：There is a book on the desk.／I have a book.
 - There is 可縮寫成 There's；但簡答要寫完整的 Yes, there is.，不能寫 Yes, there's.
 - 問不可數名詞的量用 How much：How much water is there in the bottle?
+- 問有幾個用 How many ... are there?
+- 回答數量可只說數字加名詞。
+- 兩個以上名詞時 be 動詞看最靠近的名詞。
+- There aren't any 接複數名詞。
+- 簡答用 there，不換成代名詞。
+- outside 是在外面、inside 是在裡面。
 ! 說「書架上有三本書」。
 + three books 是複數。
 + 用 There are。
@@ -495,6 +537,12 @@ $ Our classroom is small, but it is clean and bright. There isn't any trash on t
 - 問時間、地點時把疑問詞放最前面：What time does he get up?、Where do they live?
 - 字尾 s 的讀音：無聲子音後讀 [s]（works）、字尾加 es 的 watches 讀 [ɪz]，其他多讀 [z]（plays）。
 - 常搭配的時間片語：in the morning、at night、on Sundays、after school。
+- 主詞是 I、you、we、they 時用原形。
+- 主詞第三人稱單數問句用 Does。
+- 子音加 y 的動詞改 ies，如 studies。
+- go、do 加 es。
+- 用了 does 後面動詞回原形。
+- play 後接運動、球類不加冠詞。
 ! 改否定 He likes milk.
 + 主詞第三人稱單數。
 + 用 doesn't。
@@ -564,6 +612,12 @@ $ Does Danny watch TV? Yes, he does. He watches baseball games on Sundays. Do We
 - 問句裡，頻率副詞放在主詞後面：Do you usually get up early?、Is he always busy?
 - sometimes 的位置比較自由，也可以放句首：Sometimes I cook dinner.
 - every 後面接單數名詞：every day、every week；every two days 是「每兩天一次」。
+- always 表示總是、never 表示從不。
+- never 本身有否定意思，不再加 not。
+- 回答次數可用 Twice a week.
+- 三次以上用 times。
+- How often 和 How many times 意思相近。
+- 家事常用 do the dishes、take out the trash。
 ! She is late.（加 never）
 + 這句是 be 動詞。
 + 副詞放 be 後。
@@ -633,6 +687,12 @@ $ Our mother is never angry. She always says, "Clean rooms make happy people." S
 - 星期和月份的第一個字母一定大寫：Monday、October。
 - Whose 是「誰的」，Who's 是 Who is 的縮寫；兩個字發音相同，要看後面接的是什麼。
 - 年份通常兩位兩位讀：1998 讀作 nineteen ninety-eight，2026 可讀作 twenty twenty-six。
+- 月份要會拼寫，如 January、February。
+- 日期讀序數。
+- 問星期用 What day，問日期用 What date。
+- my 後接名詞，mine 單獨使用。
+- on 用於星期和日期。
+- first、second、third 的縮寫是 1st、2nd、3rd。
 ! Whose bag is this? It's my bag.（改用代名詞）
 + my bag 合併。
 + 用 mine。
@@ -705,6 +765,12 @@ $ Tommy's birthday is in October. It's on October 12th. "Your party is next!" Je
 - 有些名詞兩種都可以：a cake 是一整個蛋糕（可數），some cake 是一些蛋糕（不可數）。
 - a few 接可數名詞、a little 接不可數名詞，都是「一些」：a few eggs、a little milk。
 - 問價錢看主詞單複數：How much is the shirt?、How much are the shoes?；超過一元，dollar 要加 s。
+- 不可數名詞沒有複數形。
+- water、rice、bread、money 常作不可數。
+- 容器單位複數加在單位上：two cups of tea。
+- any 用於否定和一般疑問句。
+- 請人吃喝的問句可用 some。
+- Would you like...? 是客氣的詢問。
 ! 說「兩杯牛奶」。
 + milk 不可數。
 + 單位用 glass。
@@ -775,6 +841,12 @@ $ At home, Grace's friends eat a lot of cookies, but they don't eat much cake. "
 - 「過去某處有」用 There was／There were：There were ten people at the party.
 - 字尾是「母音＋y」直接加 ed（play→played）；字尾 w、x 不重複字尾（show→showed、fix→fixed）。
 - 過去時間詞放句尾最常見；放句首時後面常加逗號：Last night, I watched TV.
+- I、he、she、it 用 was。
+- you、we、they 用 were。
+- wasn't、weren't 是否定縮寫。
+- 字尾 e 只加 d。
+- 子音加 y 改 ied。
+- 短母音加單子音重複字尾再加 ed。
 ! 改問句 They visited Taipei.
 + 過去式用 Did。
 + 動詞回原形 visit。
@@ -845,6 +917,12 @@ $ In the evening, Grandma smiled at him. "Thank you, Andy. You helped me a lot,"
 - 有些動詞過去式和原形一樣：put→put、cut→cut；read→read 拼法相同，但過去式讀音像 red。
 - 除了 be 動詞，過去式不分人稱，第三人稱單數也不加 s：He went.、They went.
 - do 當一般動詞時過去式是 did：I did my homework.；否定是 I didn't do my homework.，兩個 do 都要有。
+- 問過去用疑問詞 + did + 主詞 + 原形。
+- come→came、give→gave。
+- eat→ate、drink→drank。
+- make 和 do 的用法要分清楚。
+- lots of 等於 a lot of。
+- together 表示一起。
 ! He went to the beach.（改否定）
 + 過去式否定用 didn't。
 + went 回原形 go。
@@ -914,6 +992,11 @@ $ At the end of the day, the beach was clean again. Did they feel tired? Yes, th
 - 「雨下得大」說 rain hard 或 heavy rain：hard 修飾動詞 rain，heavy 修飾名詞 rain。
 - There is a lot of rain in May. 的 rain 是不可數名詞，用 is，不用 are。
 - 季節和月份用 in：in summer、in May；特定日期用 on：on May 5。
+- 過去式描述過去的事。
+- 不規則動詞要背。
+- yesterday、last night 是提示詞。
+- 天氣動詞可作過去式。
+- a lot 修飾動詞。
 ! 「昨天雨很大」兩種說法。
 + 動詞：It rained a lot yesterday.
 + 形容詞：It was very rainy yesterday.
@@ -983,6 +1066,11 @@ $ This morning, I called my cousin in Canada. "How's the weather there?" I asked
 - 物是代名詞（it、them）時，要放在人前面：Give it to me.，不說 Give me it.
 - Why don't you＋原形動詞？是提出建議：Why don't you take a rest?
 - because 後面接句子，because of 後面接名詞：because it rained／because of the rain。
+- Why 問句用 because 回答。
+- didn't 後接原形。
+- should 表示建議。
+- see a doctor 表示看醫生。
+- 身體不適常用 have a + 症狀。
 ! 改寫 Mom gave me some medicine.
 + 物放前：some medicine。
 + 人前加 to。
@@ -1056,6 +1144,11 @@ $ On Monday, Joyce went back to school. She felt much better, and she thanked he
 - 兩個長動作同時進行，while 前後都可用過去進行式：I was reading while he was sleeping.
 - when、while 子句放句首要加逗號，放句尾通常不加。
 - 問過去某時正在做什麼：What were you doing at nine last night?
+- 過去進行式 was/were + V-ing。
+- look for 表示尋找。
+- when 接短暫動作。
+- while 接持續動作。
+- 否定在 be 後加 not。
 ! 電話響時我在洗澡。
 + 長動作用過去進行：I was taking a shower。
 + 短動作用過去式：the phone rang。
@@ -1125,6 +1218,11 @@ $ After they drank the water, they felt much better. Before they left, Zoe thank
 - 不定詞的否定是 not to＋原形：She decided not to go.
 - 介系詞後面接動名詞：He is good at cooking.、Thank you for helping me.
 - stop＋V-ing 是停止做那件事；stop＋to V 是停下來，改去做另一件事。
+- want to + 原形。
+- 不定詞可作受詞。
+- 未來可用 be going to。
+- will + 原形。
+- like 後可接 to V 或 V-ing。
 ! 改錯 I enjoy to swim.
 + enjoy 後接動名詞。
 + swim 變 swimming。
@@ -1194,6 +1292,11 @@ $ Kelly's parents are both engineers. They want her to do well in school, too, s
 - 人＋pay＋錢＋for＋物；物＋cost＋人＋錢：I paid 100 dollars for it.／It cost me 100 dollars.
 - in two days 是「再過兩天」；for two days 是「持續兩天」。
 - How long 問多久、How soon 問再過多久、How far 問多遠、How often 問多久一次。
+- How long 問多久。
+- for 接一段時間。
+- will 否定是 won't。
+- How soon 問多快之後。
+- 地點副詞放句尾。
 ! 我花兩小時做功課。
 + 用 It takes：It took me two hours to do my homework.
 + 用 spend：I spent two hours doing my homework.
@@ -1262,6 +1365,11 @@ $ The family will spend about 60,000 dollars on this trip. It is not cheap, but 
 - get on／off 用於公車、火車、捷運；get in／out of 用於汽車、計程車。
 - 問路線也可說 Which bus should I take?；轉車可說 change trains，change to the Red Line 是轉乘紅線。
 - here、there、home 是副詞，前面不加 to：get there、go home。
+- How do we get to...? 問路。
+- turn left、go straight 指方向。
+- 祈使句用原形。
+- by + 交通工具。
+- take 可表示搭乘。
 ! 「我搭公車上學」兩種說法。
 + I go to school by bus.
 + I take a bus to school.
@@ -1332,6 +1440,9 @@ $ "Can I go there by bus?" asks Marco. "Yes, but the bus is slow. The MRT is fas
 - much、a lot、even、a little 可修飾比較級：much bigger；very 不能修飾比較級。
 - 比較的對象要一致：My bag is bigger than yours.，不能寫成 bigger than you。
 - 問兩者哪個較…：Which is cheaper, the coat or the jacket?
+- 短形容詞加 er。
+- 長形容詞用 more。
+- as ... as 表示一樣。
 ! 兩件外套比輕重。
 + 原級 light。
 + 短字加 er：lighter。
@@ -1402,6 +1513,10 @@ $ Then Cindy sees some gloves. "These blue ones are nicer than those gray ones,"
 - 最高級前面有所有格時不加 the：my best friend，不說 my the best friend。
 - 同一個意思可用比較級表達：He is taller than any other boy in his class. 等於他是班上最高的男生。
 - used to 的否定是 didn't use to，問句是 Did＋主詞＋use to…?
+- 最高級前加 the。
+- 短形容詞加 est。
+- 長形容詞用 most。
+- in 接範圍、of 接同類。
 ! 「她是班上最高的」。
 + tall 加 est。
 + 前面加 the。
@@ -1471,6 +1586,11 @@ $ When Grandpa sang his song, everyone was quiet. His voice was the most beautif
 - 連綴動詞還有 become、get、turn、seem：The leaves turn red.、He got angry.
 - help＋人＋原形或 to V 都可以：Help me carry it.、Help me to carry it.
 - 同一個字也可當一般動詞：He looked at me carefully. 的 look 是「注視」，所以用副詞。
+- 連綴動詞後接形容詞。
+- look、smell、taste、sound、feel。
+- look like 後接名詞。
+- smell good 不用副詞。
+- feel 可指感覺和摸起來。
 ! 改錯 The soup tastes well.
 + taste 是連綴動詞。
 + 要接形容詞。
@@ -1542,6 +1662,10 @@ $ At the end of the day, I felt tired but happy. Cooking together made our class
 - 字尾 ly 不一定是副詞：friendly、lovely、lonely 是形容詞。
 - 片語動詞的受詞是代名詞時要放中間：put it up、turn it off，不說 put up it。
 - 副詞的最高級：He runs (the) fastest of all.、She drives the most carefully.
+- 副詞修飾動詞。
+- 形容詞加 ly 成副詞。
+- 祈使句可用 Let's 提議。
+- set up 表示架設。
 ! 「他小心地開車」。
 + careful 加 ly。
 + 放動詞後。
@@ -1612,6 +1736,11 @@ $ The next morning, the rain stopped, and the sun shone brightly. Max got up ear
 - by oneself 是「獨自、靠自己」：I did it by myself.
 - 不但…而且連接兩個主詞時，動詞跟靠近的主詞一致：Not only you but also he is right.
 - both A and B 當主詞用複數動詞：Both Tom and Amy are here.
+- 感官動詞 + 受詞 + V-ing。
+- 也可接原形表示全程。
+- felt 是 feel 過去式。
+- see、hear、watch 屬感官動詞。
+- 過去進行式可描述當時情境。
 ! 「我聽到有人在唱歌」。
 + 動詞 heard。
 + 受詞 someone。
@@ -1682,6 +1811,10 @@ $ Today, our teacher asked us to share our stories. I learned that we should not
 - unless 是「除非」，等於 if…not：Unless it rains, we will go.
 - if 條件句的主要子句也能用助動詞或祈使句：If you are tired, take a rest.
 - each other 是「互相」；every other day 是「每隔一天」，也就是每兩天一次。
+- if 子句用現在式代替未來。
+- there will be 不接 have。
+- if 在句首時後面加逗號。
+- more 可接可數和不可數名詞。
 ! 如果下雨，我們就待在家。
 + if 子句用現在式 rains。
 + 主句用 will stay。
@@ -1754,6 +1887,11 @@ $ Small changes can make a big difference. If you start today, the ocean will th
 - already（已經）多用在肯定句，yet 用在否定句（還沒）和問句（了嗎）：I haven't finished it yet.
 - 問「多久了」用 How long have you…?：How long have you lived here? 回答用 for 或 since。
 - 買、借、死亡這類瞬間動作不能直接接 for 一段時間：說「書買了兩年」用 I have had the book for two years.
+- 現在完成式：have/has + p.p.
+- ever 用於問經驗。
+- never 表示從未。
+- have been to 表示去過。
+- for 接一段時間、since 接起點。
 ! 「我住這裡三年了」。
 + 持續到現在。
 + 用 have lived。
@@ -1825,6 +1963,11 @@ $ Since that night, Lucas has eaten stinky tofu four times. Yesterday, he even h
 - 動名詞當主詞視為單數：Ordering food online is easy.
 - 動詞後直接接 V-ing 的有 enjoy、finish、mind、keep、practice：Do you mind opening the window?
 - 同組形容詞一起記：tired／tiring、relaxed／relaxing、confused／confusing，前者是人的感受，後者形容事物。
+- 情緒形容詞 -ed 形容人的感受。
+- -ing 形容事物令人如何。
+- be interested in 後接名詞或 V-ing。
+- if 子句可表示條件。
+- apps 是 applications 的簡稱。
 ! bored 和 boring 怎麼選？
 + 說人的感受用 bored。
 + 說事物性質用 boring。
@@ -1896,6 +2039,11 @@ $ I think that delivery apps are useful when we are busy. But I'm sure that home
 - 被動的否定在 be 動詞後加 not，問句把 be 動詞移到主詞前：Was the cake made by you?
 - 有助動詞的被動是「助動詞＋be＋過去分詞」：The job can be done by anyone.
 - 附加問句的回答看事實：事實是肯定就答 Yes、否定就答 No，不受問句形式影響。
+- 附加問句前肯定後否定。
+- 前否定後肯定。
+- 附加問句的主詞用代名詞。
+- be、助動詞依主句決定。
+- 回答依事實用 Yes 或 No。
 ! 改被動 Tom wrote the letter.
 + 受詞 the letter 變主詞。
 + 過去式用 was。
@@ -1966,6 +2114,11 @@ $ After that talk, my classmate Peggy decided to become an engineer, and my frie
 - 疑問詞本身當主詞時語序不變：Who broke the window? 變成 I know who broke the window.
 - Could you tell me…? 比直接問更有禮貌，適合向陌生人問路或詢問。
 - 主要動詞是過去式時，子句的時態通常也跟著改成過去：I didn't know where he lived.
+- 間接問句用直述句語序。
+- 疑問詞 + to + V 可作受詞。
+- whether/if 引導是否問句。
+- 動詞片語可查字典確認。
+- 可從上下文推測字義。
 ! Where does he live? 改間接問句。
 + 前面加 Do you know。
 + 去掉 does。
@@ -2036,6 +2189,11 @@ $ I have learned a lot from Aiko, too. She taught me how to fold paper cranes, a
 - 地點可以用 where 帶出子句：This is the shop where I bought the candy.
 - 關係子句插在主詞後面時，主要動詞要看先行詞：The boys who live next door are noisy.
 - 閱讀長句時，先把關係子句用括號框起來，找出主詞和主要動詞，句意就清楚了。
+- 關係代名詞 that 可指人或物。
+- which 指物。
+- 關係子句放在先行詞後。
+- 受格關係代名詞常可省略。
+- 主格關係代名詞後的動詞依先行詞變化。
 ! 合併 I have a friend. She sings well.
 + 找共同的人 friend。
 + She 換成 who。
@@ -2106,6 +2264,11 @@ $ Now Henry brushes his teeth twice a day. He still eats the candy that he saw o
 - 介系詞可留在子句句尾：the man whom I talked to，不能漏掉 to。
 - one of 後面接複數名詞；one of the customers who… 的子句動詞通常用複數：one of the students who like math。
 - 看廣告時注意 free、only today、up to 50% off 這類字眼；up to 是「最多」，不是每件都打五折。
+- who 指人作主詞。
+- whom 指人作受詞。
+- 關係子句用來限定是哪一個。
+- 兩句有共同名詞時可合併。
+- 先行詞有最高級時常用 that。
 ! 合併 This is the bag. I bought it.
 + it 指 the bag。
 + 換成 which 移到前面。
@@ -2177,6 +2340,11 @@ $ In conclusion, we should think carefully about the things we buy. Ask yourself
 - until 表示「直到…為止」：Wait here until I come back.；not…until 是「直到…才」：He didn't sleep until midnight.
 - before、after 也能帶出時間子句，表示未來時同樣用現在式：Check it before you share it.
 - although 和 but 不能同時使用，because 和 so 也不能同時使用，一句只留一個連接詞。
+- as long as 表示只要。
+- if 與 unless 意思相對。
+- 條件子句用現在式表未來。
+- check 後接查證的內容。
+- 分享前要確認來源。
 ! 「我一到家就打給你」。
 + 用 as soon as。
 + 子句用現在式 get。
@@ -2248,6 +2416,11 @@ $ Now my grandma has a new rule. "As soon as I get a strange message, I'll call 
 - 口語的「我也是」：肯定用 Me, too.，否定用 Me neither.；too 放肯定句尾，either 放否定句尾。
 - so 後面接形容詞或副詞，such 後面接名詞：so hot that…、such a hot day that…。
 - 足夠…可以…用「形容詞＋enough to V」：He is old enough to drive.，enough 放在形容詞後面。
+- so + 助動詞 + 主詞表示「也」。
+- neither + 助動詞 + 主詞用於否定。
+- 助動詞要和前句時態一致。
+- too 用於肯定、either 用於否定。
+- fight 在此表示對抗。
 ! He is too young to drive. 用 so...that 改寫。
 + so young。
 + 後接 that 子句。
@@ -2319,6 +2492,11 @@ $ That night, I didn't stay up late, and neither did Jenny. I slept for eight ho
 - 表示「不再」可用 not…anymore 或 no longer：I don't use it anymore.
 - instead of 後面接名詞或 V-ing：Use AI to learn instead of copying its answers.
 - 現在完成進行式 have been＋V-ing 強調動作一直持續到現在：I have been studying for two hours.
+- 被動語態 be + p.p.
+- by 引出動作者。
+- 現在完成式可表示已經開始或完成。
+- 未來被動 will be + p.p.
+- AI 是 artificial intelligence 的縮寫。
 ! 談 AI 的利弊。
 + 開頭用 I think。
 + 優點 It helps us save time.
@@ -2389,6 +2567,11 @@ $ AI has made many things easier, but we should still think for ourselves. Befor
 - 說願望可用 I hope＋子句：I hope you have a great future.；I hope 後面常用現在式談未來。
 - 完成式、過去式、未來式常在回顧文章一起出現，先找時間詞（ago、since、next）再決定時態。
 - 回憶往事時用 when 帶出當時，主要子句用過去式：When I was in seventh grade, I was very shy.
+- used to + 原形表示過去習慣。
+- be used to + V-ing 表示習慣於。
+- 過去完成式 had + p.p.
+- look back on 表示回顧。
+- when、while 可引導過去的時間子句。
 ! 寫一句畢業感謝。
 + 開頭 Thank you for。
 + 接 V-ing：helping me。

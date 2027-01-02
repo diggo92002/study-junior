@@ -15,6 +15,10 @@ LESSONS.push(`
 - 不同文化對同一句話、同一個動作的感受可能不同。
 - 尊重文化差異：先了解對方的習慣，再開口或行動。
 - 延伸寫作：採訪要先擬題，整理後寫成報導。
+- 事例要具體才有說服力。
+- 好意和結果不一定一致。
+- 說話做事要多為別人想。
+- 犯錯後要誠實面對。
 ^ 藉事說理的結構｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">藉事說理</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">事例</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">無心的</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">一句話</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">後果</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">傷害了</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">別人</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">反省</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">原來影響</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">這麼大</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">道理</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">謹言慎行</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">先有具體的事，道理才有說服力</text></svg>
 > 劉墉是作家也是畫家，文章多半從自己或孩子的生活經驗寫起，語氣像在和讀者聊天，最後再點出道理。這種寫法叫「藉事說理」：事情具體，讀者容易進入情境；道理由事情帶出來，不會像說教。
 > 「無心」是沒有惡意，「錯誤」卻真的發生了。讀這一課要分清楚「動機」和「結果」：動機沒有惡意，可以被諒解；但結果傷到別人，還是要負責。所以課文的重點不是責備犯錯的人，而是提醒大家事前多想一步。
@@ -70,6 +74,10 @@ LESSONS.push(`
 - 「娘（涼）什麼」事件：諧音雙關的輕薄話，讓他受到重罰。
 - 母親用舌頭舔兒子的病眼，用行動表現深切的愛。
 - 結尾把自己的好脾氣和待人態度，歸功於慈母。
+- 記敘文常以事件表現人物。
+- 由嚴格管教看見母愛。
+- 回憶的敘述帶有感恩。
+- 白話文語言接近口語。
 ^ 母親的兩種角色｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">嚴父與慈母</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">嚴</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">清晨叫醒</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">要他反省</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">嚴</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">重話重罰</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">不讓人聽見</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">慈</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">舔病眼</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">日夜照顧</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">影響</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">待人和氣</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">體諒別人</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">嚴格是愛，照顧也是愛</text></svg>
 > 胡適（1891～1962）是現代學者，主張「我手寫我口」，用白話寫文章，對新文學影響很大。他三歲多父親就過世，母親二十三歲守寡。本文選自他的自傳《四十自述》，用第一人稱回憶母親。
 > 文章用幾件生活小事寫母親：每天清晨叫醒他，要他想想昨天的過錯，再催他去上學；他犯了錯，母親只用嚴厲的眼光看他，等夜深人靜才處罰。這樣做是保住孩子的自尊，也表示管教是為了讓他變好，不是要讓別人看。
@@ -130,6 +138,10 @@ LESSONS.push(`
 - 「是謂能養」的「養」指供養父母，讀ㄧㄤˋ。
 - 「三省」的「省」讀ㄒㄧㄥˇ，是反省，不是節省。
 - 讀法：先翻成白話，再用一句話說出那一章的重點。
+- 弟子指學生。
+- 自省是檢查自己的言行。
+- 學習和思考要並重。
+- 孝順重視態度與心意。
 % 子游問孝。子曰：「今之孝者，是謂能養。｜子游請教怎樣才是孝。孔子說：「現在一般人所說的孝，是指能夠供養父母。
 % 至於犬馬，皆能有養；不敬，何以別乎？」｜可是連狗和馬，也都有人飼養；如果對父母沒有敬意，那和飼養動物有什麼分別呢？」
 % 子曰：「譬如為山，未成一簣，止，吾止也。｜孔子說：「好比用土堆山，只差一筐土就完成了，這時停下來，是我自己停下來的。
@@ -201,6 +213,10 @@ LESSONS.push(`
 - 寫法二：正反對比，比較肯突破和不肯突破的人。
 - 杏林子的人生觀：每個生命都有尊嚴和價值。
 - 應用：找出自己能改變的部分，訂下小目標去突破。
+- 譬喻把抽象處境變具體。
+- 身體限制不等於心靈限制。
+- 正向態度能幫助走出困境。
+- 關懷他人使生命有意義。
 ^ 身體的限制與心的限制｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">心囚的對比</text><rect x="6" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="66" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">反面</text><text x="66" y="78" font-size="13" fill="#17332b" text-anchor="middle">身體自由</text><text x="66" y="99" font-size="13" fill="#17332b" text-anchor="middle">心被困住</text><rect x="140" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="200" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">關鍵</text><text x="200" y="78" font-size="13" fill="#17332b" text-anchor="middle">怎麼看</text><text x="200" y="99" font-size="13" fill="#17332b" text-anchor="middle">自己</text><rect x="274" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="334" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">正面</text><text x="334" y="78" font-size="13" fill="#17332b" text-anchor="middle">身體受限</text><text x="334" y="99" font-size="13" fill="#17332b" text-anchor="middle">心很自由</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">困住人的常常是自己的想法</text></svg>
 > 杏林子十二歲時罹患類風濕性關節炎，關節逐漸損壞，行動要靠別人協助，卻寫出許多鼓勵人心的作品，並在一九八二年和朋友創辦伊甸基金會。她的故事本身就是「身體受限，心不受限」的例子。
 > 題目「心囚」是濃縮的比喻：把「心」比作囚犯，把自卑、恐懼、怨恨比作監牢。監牢的門往往是自己關上的，所以也只有自己能打開。讀題目時先想：誰被關？被什麼關？怎麼出來？
@@ -265,6 +281,10 @@ LESSONS.push(`
 - 後兩句以景寫情：船走遠了，人還站著看。
 - 益友：正直、誠信、見聞多的朋友；損友則相反。
 - 交友要謹慎選擇，也要反省自己是不是好朋友。
+- 引言可增加說服力。
+- 交友要看品格。
+- 朋友之間要互相尊重。
+- 分清泛泛之交和知心朋友。
 % 故人西辭黃鶴樓，煙花三月下揚州。｜老朋友在西邊的黃鶴樓向我告別，在繁花如煙的三月，坐船往東到揚州去。
 % 孤帆遠影碧空盡，惟見長江天際流。｜那孤單的船影越來越遠，消失在藍天盡頭，只看見長江的水向天邊流去。
 ^ 朋友相交的重點｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">交友之道</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">選擇</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">正直</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">誠信</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">相處</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">真誠</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">守信</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">分別</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">仍然</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">掛念</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">自省</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">我是</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">好朋友嗎</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">先做好自己，才交得到好朋友</text></svg>
@@ -329,6 +349,10 @@ LESSONS.push(`
 - 伏筆：前面出現的小線索，後面才知道意義。
 - 敘述者不說出自己幫忙，是為了保護男孩的感受。
 - 主題：同理心，以及有些東西不能用價錢衡量。
+- 短篇小說常聚焦一個事件。
+- 對話透露人物心情。
+- 伏筆讓結局合理。
+- 善行可以不讓對方察覺。
 ^ 小說的情節推進｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">〈玫瑰淚〉的情節</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">相遇</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">男孩抱著</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">洋娃娃</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">幫助</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">悄悄</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">加錢</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">發現</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">和新聞的</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">悲劇有關</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">結局</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">帶白玫瑰</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">去追思</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">線索一個接一個，最後才拼出真相</text></svg>
 > 小說是虛構的故事，要有人物、情節和場景。長篇小說人物多，像這樣的短篇通常只寫一件事，把力量集中在結尾。讀的時候先問：誰？在哪裡？發生什麼事？後來怎麼了？
 > 這篇故事用第一人稱「我」來說，讀者知道的和「我」一樣多，所以「我」發現真相的時候，讀者也同時受到衝擊。這就是限制觀點的效果。
@@ -390,6 +414,10 @@ LESSONS.push(`
 - 寫法是「藉事抒懷」：敘述事件，帶出感受。
 - 主旨：把失去親人的痛，化成幫助別人的大愛。
 - 鐘聲象徵思念，也象徵愛繼續流傳。
+- 記敘要交代人、事、時、地。
+- 紀念物承載思念。
+- 化悲傷為助人的行動。
+- 器官捐贈需依法辦理。
 ^ 從小愛到大愛｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">小愛化為大愛</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">悲劇</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">孩子</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">遇害</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">抉擇</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">捐出</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">器官</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">影響</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">七人</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">獲得幫助</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">紀念</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">鐘聲</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">傳遞愛</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">悲傷沒有消失，但有了新的意義</text></svg>
 > 一九九四年，七歲的尼可拉斯和家人到義大利旅行，途中遭歹徒開槍，不幸過世。父母決定把他的器官捐給義大利病人，共有七個人受惠。消息傳開後，義大利人深受感動，願意捐贈器官的人明顯增加，這就是「尼可拉斯效應」。
 > 後來人們在美國加州替孩子們建了鐘塔，許多鐘來自義大利各地。風一吹，大大小小的鐘就響起來。鐘塔是具體的東西，它承載的是抽象的思念和感謝，這就是用具體寫抽象。
@@ -454,6 +482,10 @@ LESSONS.push(`
 - 〈風箏〉藉放風箏寫人對理想的追求。
 - 兩首都是「藉事物抒發情懷」：表面寫活動，實際寫人生。
 - 讀法：先看寫什麼活動，再想它像人生的哪一件事。
+- 小詩重視意象精煉。
+- 留白給讀者想像空間。
+- 分行影響節奏。
+- 色彩詞能增加畫面感。
 ^ 從活動讀到人生｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">兩首小詩的讀法</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">表面</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">跳水</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">放風箏</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">特點</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">顏色</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">動作</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">聯想</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">像人生</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">哪件事</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">寄託</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">積極</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">追求理想</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">先看畫面，再找寄託</text></svg>
 > 新詩分行書寫，句子在哪裡斷開，會影響節奏和重點。小詩只有幾行，所以每個字都要精準。讀的時候放慢速度，在換行的地方停一下，想想為什麼停在這裡。
 > 〈跳水〉寫運動員從高處躍下的一瞬間。詩人用色彩對比讓畫面鮮明，用動詞讓身體動起來，寫的是跳水，也寫出人勇敢投入目標時的美。計畫中提到的心態是「樂在其中」：喜歡自己追求的事，過程本身就很美好。
@@ -510,6 +542,10 @@ LESSONS.push(`
 - 〈過華清宮〉杜牧，七言絕句，諷刺唐玄宗為楊貴妃送荔枝。
 - 律詩中間兩聯（頷聯、頸聯）要對仗。
 - 詠史詩藉歷史事件，批評或提醒當代的人。
+- 〈聞官軍收河南河北〉作者杜甫，是七言律詩。
+- 〈過華清宮〉作者杜牧，是七言絕句。
+- 王之渙是唐代詩人。
+- 對仗要求詞性相對。
 % 白日依山盡，黃河入海流。｜太陽靠著山慢慢落下，黃河朝著大海奔流而去。
 % 欲窮千里目，更上一層樓。｜想要看盡千里遠的風景，就要再登上一層樓。
 % 劍外忽傳收薊北，初聞涕淚滿衣裳。｜在劍門關外忽然傳來收復薊北的消息，剛聽到時，眼淚沾滿了衣裳。
@@ -579,6 +615,10 @@ LESSONS.push(`
 - 題目把石虎比作龍貓：牠是山林守護者，也能成為大家的象徵。
 - 寫法：發現問題、分析原因、提出建議。
 - 主旨：保護石虎就是保護我們和自然共存的環境。
+- 說明文重視資料正確。
+- 棲地開發和路殺是石虎的威脅。
+- 保育需要兼顧居民生計。
+- 友善農業有助保育。
 ^ 問題解決三步驟｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">石虎保育的思路</text><rect x="6" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="66" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">發現問題</text><text x="66" y="78" font-size="13" fill="#17332b" text-anchor="middle">石虎</text><text x="66" y="99" font-size="13" fill="#17332b" text-anchor="middle">越來越少</text><line x1="128" y1="74" x2="133" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="138,74 132,70 132,78" fill="#17332b"/><rect x="140" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="200" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">分析原因</text><text x="200" y="78" font-size="13" fill="#17332b" text-anchor="middle">開發、路殺</text><text x="200" y="99" font-size="13" fill="#17332b" text-anchor="middle">獸夾</text><line x1="262" y1="74" x2="267" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="272,74 266,70 266,78" fill="#17332b"/><rect x="274" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="334" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">提出建議</text><text x="334" y="78" font-size="13" fill="#17332b" text-anchor="middle">友善耕作</text><text x="334" y="99" font-size="13" fill="#17332b" text-anchor="middle">生態通道</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">有問題、有原因、有做法，才算完整</text></svg>
 > 龍貓是日本動畫裡住在森林的角色，受到大家喜愛，也讓人重視鄉村山林。作者說石虎是「我們的」龍貓，意思是臺灣其實有自己的山林精靈，就在我們身邊，卻快要消失了。題目用了比喻，也拉近讀者和石虎的距離。
 > 石虎在淺山吃鼠類、鳥類等小動物，站在食物鏈的上層。石虎能活得好，表示那裡的環境健康，所以牠可以當作環境的指標。淺山離人近，最容易蓋路、蓋房子，石虎的家就被切成一塊一塊。
@@ -644,6 +684,10 @@ LESSONS.push(`
 - 飲食描寫：用視覺、味覺、嗅覺、觸覺摹寫。
 - 主旨：傳統與現代可以並存，尊重不同的選擇。
 - 說明文要寫清楚特性，也可以加入自己的感悟。
+- 散文可結合個人經驗和社會觀察。
+- 味覺記憶連結家族情感。
+- 產品包裝也反映時代。
+- 傳統可以透過創新延續。
 ^ 傳統與現代的鳳梨酥｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">鳳梨酥的兩種面貌</text><rect x="6" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="66" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">傳統</text><text x="66" y="78" font-size="13" fill="#17332b" text-anchor="middle">冬瓜加鳳梨</text><text x="66" y="99" font-size="13" fill="#17332b" text-anchor="middle">柔細香甜</text><rect x="140" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="200" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">現代</text><text x="200" y="78" font-size="13" fill="#17332b" text-anchor="middle">土鳳梨</text><text x="200" y="99" font-size="13" fill="#17332b" text-anchor="middle">酸、有纖維</text><rect x="274" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="334" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">態度</text><text x="334" y="78" font-size="13" fill="#17332b" text-anchor="middle">各有所好</text><text x="334" y="99" font-size="13" fill="#17332b" text-anchor="middle">彼此尊重</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">新的不一定取代舊的，可以並存</text></svg>
 > 「土產」讓人想到傳統，「摩登」讓人想到時髦，兩個看起來相反的詞放在一起，題目就有趣味，也點出文章要談的正是「傳統如何變得現代」。
 > 鳳梨酥原本是臺灣的糕餅，早期內餡多加冬瓜，讓口感細、不會太酸。後來出現強調原味的土鳳梨酥，味道偏酸、纖維明顯，外形和包裝也更講究，成為代表臺灣的伴手禮。兩種口味各有人喜歡，沒有誰對誰錯。
@@ -704,6 +748,10 @@ LESSONS.push(`
 - 結局：主角選擇回家，老貓選擇自由。
 - 主題：不同的人對「幸福」有不同的答案。
 - 人物形象靠動作和對話呈現，不靠作者直接說明。
+- 第一人稱敘述有限知視角。
+- 動物視角能凸顯人的生活。
+- 自由和安逸常需取捨。
+- 結局呼應主題。
 ^ 兩種生活的對比｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">兩隻貓的選擇</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">家貓</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">溫飽安全</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">沒有自由</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">出走</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">飢餓寒冷</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">無法適應</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">回家</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">安全與食物</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">受管束</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">老貓</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">自由自在</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">生活艱苦</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">沒有標準答案，但要為選擇負責</text></svg>
 > 左拉是十九世紀法國小說家。這篇小說讓貓自己說故事，讀來有趣，卻是在談人的問題：安全和自由，你比較想要哪一個？用動物來說人的道理，有寓言的味道。
 > 故事開頭，主角過得太舒服，覺得無聊，羨慕屋頂上的貓；有一天牠跑出去，起初興奮，後來又餓又冷又怕。老貓有經驗，教牠怎麼在外面活下去，牠卻受不了，請老貓送牠回家。回家後被主人教訓一頓，也得到一塊肉，牠覺得這就是天堂。老貓則轉身離開。
@@ -766,6 +814,10 @@ LESSONS.push(`
 - 這首詩用烏鴉思念母親，勸人及時行孝。
 - 用典：吳起不奔母喪，曾參以孝順聞名，一反一正。
 - 諷喻詩：藉事物寄託道理，達到勸戒的目的。
+- 〈迢迢牽牛星〉出自古詩十九首。
+- 借牛郎織女寫相思。
+- 〈慈烏夜啼〉作者白居易。
+- 以慈烏喻孝道。
 % 迢迢牽牛星，皎皎河漢女。｜遙遠的牽牛星，明亮的織女星。
 % 纖纖擢素手，札札弄機杼。｜織女擺動細長潔白的手，織布機札札地響著。
 % 終日不成章，泣涕零如雨。｜一整天也織不出花紋，眼淚像雨一樣落下。
@@ -859,6 +911,10 @@ LESSONS.push(`
 - 零碎時間：等車、排隊、下課十分鐘、睡前片刻。
 - 做法：事先準備好能在短時間完成的小事。
 - 累積的力量：每天十五分鐘，一年超過九十小時。
+- 回憶由零碎片段組成。
+- 譬喻使記憶具體。
+- 由小事見情感。
+- 讀時找出主旨句。
 ^ 碎珠變項鍊｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">零碎時間的累積</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">一顆</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">十分鐘</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">不起眼</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">線</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">計畫</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">和毅力</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">一串</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">每天累積</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">不間斷</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">項鍊</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">學會</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">一件事</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">珠子要有線串起來，時間要有目標</text></svg>
 > 這篇文章把看不見的時間，比成看得見的珠子。一顆碎珠容易被忽略，甚至掉了也不心疼；可是把它們一顆一顆撿起來串好，就是一條項鍊。比喻讓抽象的道理變得好懂，也讓人印象深刻。
 > 議論文先要有論點（作者主張什麼），再拿論據支持。論據有兩種：言例是引用名人說的話，事例是舉出真實的人或事。最後用論證把兩者連起來，說明為什麼論據能支持論點。
@@ -928,6 +984,10 @@ LESSONS.push(`
 - 大自然不是人類的財產，人是其中的一分子。
 - 寫法：用親身經驗和對話帶出生活哲學。
 - 主旨：尊重自然，與自然共存共榮。
+- 水源關係生活與生態。
+- 探尋過程依序記敘。
+- 保護集水區很重要。
+- 反思人類對自然的利用。
 ^ 水源的兩層意義｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">「水源」的意義</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">表面</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">山中的</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">水源</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">原因</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">過度開發</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">不懂珍惜</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">深層</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">文化和</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">智慧</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">行動</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">謙卑、分享</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">取用有節</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">找水，也是在找回和土地的關係</text></svg>
 > 撒可努是臺東的排灣族人，當過森林警察，也投入部落文化工作。他的文字常把動物和山林寫得像家人、朋友，幽默又有溫度。讀這類作品，不要把它當成「奇怪的故事」，而要看見背後的世界觀。
 > 課文標題有「失落」兩個字，表示本來有、後來不見了。水源會消失，往往因為人們過度使用、破壞山林。從另一層看，年輕人離開部落，傳統的山林知識也跟著消失，所以「找尋」也是找回文化的根。
@@ -989,6 +1049,10 @@ LESSONS.push(`
 - 結局：多年後得知志村早已病逝，岡本在野外落淚。
 - 寫法：第一人稱獨白，用對比凸顯人物。
 - 主旨：欣賞別人的長處，珍惜身邊的朋友。
+- 畫作可傳達情感。
+- 由觀畫引發聯想。
+- 理解作品要看背景。
+- 感受敘述中的情緒轉折。
 ^ 從對手到朋友｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">岡本與志村</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">對手</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">展覽會</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">比畫</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">嫉妒</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">輸了</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">不服氣</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">和解</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">河邊寫生</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">成為朋友</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">失去</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">志村早逝</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">只剩回憶</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">「哀傷」來自來不及珍惜</text></svg>
 > 故事裡的「我」數學和繪畫都好，卻因為脾氣不好，總覺得大家偏心志村。展覽會前兩人都保密題目。「我」用心畫了一匹馬，到了會場，看到志村用粉筆畫的哥倫布像，題材新、畫法也特別，知道自己輸了，心裡很難受，跑了出去。
 > 「我」也買了粉筆到河邊學畫水車，卻看見志村早就坐在那裡畫。「我」看著他專注的樣子，忌妒慢慢消失，反而提筆畫起志村。兩人從此成為朋友，常一起寫生。這裡的轉變自然，因為他們都真心喜歡畫畫。
@@ -1055,6 +1119,10 @@ LESSONS.push(`
 - 說話前三問：是真的嗎？是善意的嗎？有必要說嗎？
 - 「存好心，說好話」：內心善良，說話才會得體。
 - 相關成語：三寸不爛之舌、禍從口出、口若懸河。
+- 言語可助人也可傷人。
+- 說話前先思考。
+- 事例支持論點。
+- 謹言是修養。
 ^ 正反論述｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">一條舌頭，兩種結果</text><rect x="6" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="66" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">正面</text><text x="66" y="78" font-size="13" fill="#17332b" text-anchor="middle">鼓勵、安慰</text><text x="66" y="99" font-size="13" fill="#17332b" text-anchor="middle">幫助別人</text><rect x="140" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="200" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">關鍵</text><text x="200" y="78" font-size="13" fill="#17332b" text-anchor="middle">先想</text><text x="200" y="99" font-size="13" fill="#17332b" text-anchor="middle">再說</text><rect x="274" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="334" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">反面</text><text x="334" y="78" font-size="13" fill="#17332b" text-anchor="middle">謠言、譏笑</text><text x="334" y="99" font-size="13" fill="#17332b" text-anchor="middle">傷害別人</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">舌頭沒有對錯，看你怎麼用</text></svg>
 > 「管好舌頭」不是要人不說話，而是要先思考再說話。本文是議論文，題目就是論點。作者從正反兩面來談：舌頭可以說出安慰、鼓勵的話，也可以說出謠言、刻薄的話，同一條舌頭，結果完全不同。
 > 課程計畫提到蘇秦、張儀、范雎等人，都是戰國時代靠口才得到重用的人物。他們的故事可以說明說話技巧的力量。不過口才好不等於有道德，說得動聽還要說得真誠。
@@ -1123,6 +1191,10 @@ LESSONS.push(`
 - 記敘中融入情感，也就是情景交融。
 - 臺灣森林因海拔不同，有闊葉林、針闊葉混合林、針葉林。
 - 走進森林的態度：安靜觀察，不採、不餵、不留垃圾。
+- 依時間鋪陳一天。
+- 摹寫呈現自然之美。
+- 擬人增添趣味。
+- 培養愛護環境的心。
 ^ 用感官走進森林｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">森林的感官描寫</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">看</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">光影</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">顏色</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">聽</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">鳥鳴</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">流水</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">聞</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">樹木</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">泥土</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">摸</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">樹皮</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">露水</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">每一種感官都寫到，讀者就像在現場</text></svg>
 > 徐仁修長年在野外觀察和拍攝，一九九五年和朋友創立荒野保護協會，希望保留一些讓自然自己生長的地方。他的文章結合知識和感情，讀起來既長見識又感動。
 > 寫景文不能只用「美麗」「漂亮」，要寫出「怎麼美」。方法是分感官寫：看見什麼顏色和光影，聽見什麼聲音，聞到什麼氣味，摸起來的感覺如何。再加上譬喻和擬人，靜態的森林就會動起來。
@@ -1183,6 +1255,10 @@ LESSONS.push(`
 - 修辭：譬喻、設問、視覺摹寫、聽覺摹寫。
 - 飛魚是達悟族重要的文化象徵，捕撈有季節和規矩。
 - 主旨：親近海洋、欣賞生命，並反省人和自然的關係。
+- 飛魚和蘭嶼達悟族文化密切相關。
+- 達悟族有飛魚季禮俗。
+- 傳統含永續觀念。
+- 尊重族群文化。
 ^ 〈飛魚〉的四個部分｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">〈飛魚〉的結構</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">前言</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">引出</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">飛魚</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">觀察</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">飛躍</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">姿態</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">感觸</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">生命的</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">掙扎</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">尾聲</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">留下</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">餘味</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">由看見到感動，層層深入</text></svg>
 > 廖鴻基三十多歲才上漁船捕魚，後來投入鯨豚調查，創立黑潮海洋文教基金會。他的作品如《討海人》，寫的是第一手的海上經驗，所以海的顏色、聲音和危險都寫得很真切。
 > 飛魚其實不是像鳥一樣拍翅飛行，而是用尾鰭快速擺動衝出水面，再張開胸鰭滑翔。從人的眼睛看很美，對飛魚來說卻常是在逃命。美麗和危險放在一起，正是這篇文章值得思考的地方。
@@ -1244,6 +1320,10 @@ LESSONS.push(`
 - 稱「神」表示敬仰：肉體雖死，精神永遠存在。
 - 延伸思考：遇到挫折要求助，生命可以有別的出路。
 - 「汨羅」的「汨」讀ㄇㄧˋ，右邊是「日」，不是「汩」。
+- 屈原投汨羅江。
+- 端午節常與紀念屈原連結。
+- 屈原作品以〈離騷〉著名。
+- 忠而被謗是常見主題。
 ^ 從人到江神｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">屈原的精神</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">遭遇</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">被讒言</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">放逐</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">選擇</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">堅持</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">不同流</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">紀念</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">端午</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">龍舟粽子</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">意義</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">精神</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">成為江神</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">肉體消失，精神流傳</text></svg>
 > 屈原名平，是楚國大臣，主張革新、聯合齊國對抗秦國，卻受人中傷，被楚王疏遠和放逐。他眼看國家危急，悲憤寫下〈離騷〉等作品，最後投江。後人同情他、敬重他，把端午節的習俗和他連在一起。
 > 余光中多次寫到屈原，把他當作詩人的典範。「江神」和「水鬼」都和水有關，感覺卻完全不同：「鬼」讓人害怕、同情；「神」讓人尊敬、祭拜。詩人選擇「神」，就是肯定他的人格戰勝了死亡。
@@ -1301,6 +1381,10 @@ LESSONS.push(`
 - 共同主題：人類和人工智慧的關係。
 - 讀法：先找出「假設」，再想它帶來什麼問題。
 - 科技是工具，怎麼使用要靠人的判斷和道德。
+- 科幻以科學想像為基礎。
+- 極短篇結局常反轉。
+- 思考科技與人性。
+- 注意設定的合理性。
 ^ 讀科幻小說的方法｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">科幻小說三步驟</text><rect x="6" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="66" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">假設</text><text x="66" y="78" font-size="13" fill="#17332b" text-anchor="middle">如果未來</text><text x="66" y="99" font-size="13" fill="#17332b" text-anchor="middle">有某科技</text><line x1="128" y1="74" x2="133" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="138,74 132,70 132,78" fill="#17332b"/><rect x="140" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="200" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">情節</text><text x="200" y="78" font-size="13" fill="#17332b" text-anchor="middle">帶來</text><text x="200" y="99" font-size="13" fill="#17332b" text-anchor="middle">新問題</text><line x1="262" y1="74" x2="267" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="272,74 266,70 266,78" fill="#17332b"/><rect x="274" y="36" width="120" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="334" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">反省</text><text x="334" y="78" font-size="13" fill="#17332b" text-anchor="middle">對現在</text><text x="334" y="99" font-size="13" fill="#17332b" text-anchor="middle">的提醒</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">寫未來，其實在問現在</text></svg>
 > 科幻小說和奇幻小說不同：科幻以科學知識或合理推想為基礎，例如機器人、太空旅行；奇幻則以魔法、神怪為主。科幻不是要準確預測未來，而是提出「如果……會怎樣」，讓人提早思考。
 > 一九九七年，電腦「深藍」在西洋棋比賽中擊敗世界棋王卡斯帕洛夫，許多人第一次感到機器可能超越人類。「深藍」是藍色，英文的藍色也有憂鬱的意思，題目因此有雙關的趣味。機器會不會有感情？這就是小說要我們想的問題。
@@ -1358,6 +1442,10 @@ LESSONS.push(`
 - 詞性活用：同一個詞在不同地方可以有不同詞性。
 - 語氣平實，不用華麗詞藻，正好配合農人的個性。
 - 延伸：珍惜食物，關心土地和農業。
+- 土地常象徵故鄉和根源。
+- 現代文學重視意象。
+- 由人物和土地的互動看情感。
+- 讀時留意反覆出現的詞。
 ^ 從泥土到人生｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">「土」的三層意義</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">表面</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">田裡的</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">泥土</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">生活</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">耕作</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">流汗</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">精神</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">踏實</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">不誇耀</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">歸屬</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">生命</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">的根</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">越平凡的東西，越有深厚的意義</text></svg>
 > 吳晟長年住在家鄉，一面教書、一面種田，詩集有《吾鄉印象》等。他寫的農村不是美麗的度假風景，而是有汗水、有疲累的真實生活，所以讀來特別有力量。
 > 鄉土詩的特色是用當地人熟悉的事物和口吻。農具、泥土、汗水都是具體的意象，讀者不必靠解釋就能感受農人的辛勞。對比則讓形象更清楚，例如默默耕作的人和只會說大話的人。
@@ -1414,6 +1502,10 @@ LESSONS.push(`
 - 〈南鄉子〉三問三答，讚美孫權，感嘆南宋無人抗敵。
 - 風格：李煜婉約深沉，辛棄疾豪放悲壯。
 - 詞分上、下片（闋），換片處常有情感轉折。
+- 〈虞美人〉作者李煜。
+- 〈南鄉子〉常借登臨抒懷。
+- 李煜後期詞多寫亡國之痛。
+- 用譬喻寫愁使情感具體。
 % 春花秋月何時了？往事知多少。｜春花秋月這樣的美景，什麼時候才會結束？過去的事還記得多少呢？
 % 小樓昨夜又東風，故國不堪回首月明中。｜昨夜小樓又吹起春風，在明亮的月光下，故國的往事讓人不忍回想。
 % 雕欄玉砌應猶在，只是朱顏改。｜華麗的宮殿應該還在吧，只是人的容貌已經衰老改變。
@@ -1484,6 +1576,10 @@ LESSONS.push(`
 - 寫法：記錄受訪者的話，讓讀者感受真實。
 - 創傷復原需要時間和陪伴，求助並不丟臉。
 - 防震口訣：趴下、掩護、穩住。
+- 921 大地震發生於 1999 年。
+- 紀念是為了記取教訓。
+- 防災需平時準備。
+- 生命經驗帶來成長。
 ^ 從創傷到復原｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">二十年的練習</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">發生</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">地震</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">失去親人</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">受傷</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">害怕</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">睡不著</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">陪伴</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">親友</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">專業協助</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">前進</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">帶著記憶</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">過生活</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">說再見，不是忘記</text></svg>
 > 九二一地震震央在南投集集附近，由車籠埔斷層活動造成，是臺灣戰後傷亡最重的天然災害。許多孩子一夜之間失去父母。二十年後，他們長大成人，文章想知道：這些年他們是怎麼走過來的？
 > 報導文學和一般新聞不同。新聞重視快速、客觀、簡短；報導文學花較長時間採訪，寫出人物的心情、場景和背景，但內容必須真實，不能虛構。直接引用受訪者的話，可以增加可信度和感染力。
@@ -1545,6 +1641,10 @@ LESSONS.push(`
 - 黃州時期名作：〈念奴嬌．赤壁懷古〉、前後〈赤壁賦〉、〈記承天夜遊〉。
 - 主旨：苦難使蘇軾成熟，態度從激動轉為曠達。
 - 文化散文：用歷史人物和古蹟，談文化與人生。
+- 蘇軾因烏臺詩案被貶黃州。
+- 黃州時期有多篇代表作。
+- 逆境促成創作轉變。
+- 作者為余秋雨。
 ^ 蘇軾的突圍｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">蘇軾如何走出困境</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">受困</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">烏臺詩案</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">入獄</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">貶謫</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">黃州</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">孤單貧窮</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">轉變</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">耕種、反省</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">親近自然</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">突圍</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">豁達</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">名作誕生</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">外在困境沒變，內心卻自由了</text></svg>
 > 一○七九年，蘇軾在湖州任官，有人從他的詩文中挑出句子，說他譏諷新政，把他押到京城審問。審理的機構是御史臺，那裡柏樹上常有烏鴉，又叫烏臺，所以稱為烏臺詩案。他在牢裡一百多天，差一點被處死。
 > 貶到黃州後，朋友怕受牽連而不敢寫信，生活也很窮困。他向官府請得一塊荒地，在城東的坡地耕種，自稱東坡居士。白天勞動、晚上讀書，並且反省自己年輕時愛炫耀才華的毛病。
@@ -1606,6 +1706,10 @@ LESSONS.push(`
 - 主旨：發揮同理心，尊重並支持身心障礙者。
 - 「無障礙」不只是設施，也包括態度。
 - 寫法：用真實事例引出道理。
+- 以故事呈現聽障者的就業。
+- 手語是一種完整的語言。
+- 尊重差異、創造平等機會。
+- 社會企業兼顧營運和公益。
 ^ 換位思考｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">體驗帶來改變</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">平常</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">不了解</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">覺得遠</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">體驗</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">用手語</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">點餐</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">感受</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">原來</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">不容易</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">行動</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">尊重</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">給機會</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">先感受，才懂得尊重</text></svg>
 > 在一般餐廳，聽障者是需要適應的人；到了手語餐廳，不會手語的客人變成要適應的人。角色一交換，人們才發現「不方便」常常不是因為身體，而是因為環境只為多數人設計。
 > 這篇文章用餐廳的例子說明「同理心」。同情是站在外面覺得對方可憐，同理是走進對方的處境，感受他的需要。手語餐廳讓聽障者靠專業工作，客人也學會幾句手語，彼此是平等的。
@@ -1663,6 +1767,10 @@ LESSONS.push(`
 - 主旨：覺察飲食背後的問題，培養健康的飲食觀。
 - 閱讀方法：找出論據屬於哪一面向，再歸納論點。
 - 行動：看營養標示、少喝含糖飲料、多吃原型食物。
+- 反思飲食消費習慣。
+- 過度消費造成浪費。
+- 用語「饕餮」指貪食。
+- 食物生產影響環境。
 ^ 從現象到行動｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">飲食問題的思路</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">現象</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">到處是</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">零食速食</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">原因</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">便宜、方便</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">廣告誘人</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">影響</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">肥胖</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">慢性病</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">行動</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">看標示</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">吃原型</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">看見問題，才能改變選擇</text></svg>
 > 饕餮出自古代神話，傳說牠貪吃到連自己的身體都吃掉，古代銅器上常有饕餮紋。作者說「我們的」饕餮時代，把自己也放進去，不是只罵別人，語氣有自我反省，也帶著諷刺。
 > 食品工業讓食物便宜又好保存，但也加入許多糖、油、鹽和添加物。味道重、口感酥脆，讓人停不下來。文章的重點不是要人不吃，而是要人知道自己為什麼想吃。
@@ -1724,6 +1832,10 @@ LESSONS.push(`
 - 人物塑造：用對話和行動表現黃蓉的聰明。
 - 武俠小說特色：武功、俠義、歷史背景和曲折情節。
 - 郭靖和黃蓉互補：一個可靠，一個機靈。
+- 作者金庸。
+- 武俠小說常有鮮明人物。
+- 以智取勝是情節重點。
+- 對話展現機智。
 ^ 闖關求醫的情節｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">求見一燈大師</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">起因</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">黃蓉</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">受重傷</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">阻礙</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">漁樵耕讀</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">四關</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">智鬥</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">書生</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">出題</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">結果</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">黃蓉答對</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">得以通過</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">用智慧而不是武力過關</text></svg>
 > 武俠小說寫俠客行俠仗義的故事。金庸的作品把虛構人物放進真實的歷史，又加入詩詞、對聯、醫藥等知識，所以讀來很有文化趣味。「俠」的精神是幫助弱小、講信用、重情義。
 > 在原著中，書生攔住去路，出題考黃蓉。黃蓉不但一一答出，還反過來用典故取笑他，把嚴肅的關卡變成有趣的文字遊戲。這段沒有刀劍，張力卻不輸武打場面，因為讀者會緊張：答不出來，黃蓉就沒有救了。
@@ -1781,6 +1893,10 @@ LESSONS.push(`
 - 「枯藤老樹昏鴉」連用名詞，叫列錦。
 - 「小橋流水人家」以溫暖反襯遊子的孤單。
 - 元曲四大家：關漢卿、白樸、馬致遠、鄭光祖。
+- 天淨沙常見名篇以名詞並列營造意境。
+- 小令篇幅短小。
+- 寫景中寄託情思。
+- 曲牌決定格式。
 % 黃蘆岸白蘋渡口，綠楊堤紅蓼灘頭。｜黃色蘆葦的岸邊，白色蘋花的渡口；綠楊成排的堤岸，紅蓼盛開的沙灘。
 % 雖無刎頸交，卻有忘機友。｜雖然沒有可以同生共死的朋友，卻有毫無心機的伴侶。
 % 點秋江白鷺沙鷗。｜那就是在秋天江面上點水飛翔的白鷺和沙鷗。
@@ -1853,6 +1969,10 @@ LESSONS.push(`
 - 石滬：身不由己，成為捕魚的工具。
 - 詩中寫到來生的願望，表現兩者都渴望自由。
 - 主旨：換角度看事情，同時提醒人小心美麗的陷阱。
+- 石滬是利用潮汐捕魚的石造陷阱。
+- 澎湖石滬聞名。
+- 展現先民智慧。
+- 需要修護和傳承。
 ^ 兩種角度看石滬｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">同一件事，兩種心聲</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">魚</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">被吸引</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">受困</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">石滬</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">被利用</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">也無奈</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">共同</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">失去</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">自由</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">啟示</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">換位思考</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">提防陷阱</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">加害者也可能有苦衷</text></svg>
 > 石滬的原理是漲潮時海水淹過石堤，魚跟著游進來；退潮時水退了，魚卻被石堤擋住，漁人就能下去撈魚。澎湖人用玄武岩和珊瑚礁石一塊一塊堆成，是先民的智慧。現在雙心石滬成為觀光景點，很多人把它當作愛情的象徵。
 > 遊客看到的是浪漫的愛心，詩人卻想到魚的感受：這麼美的心，對魚來說是死亡陷阱。更特別的是，詩人也替石滬說話：它不是自己想抓魚，是人把它造成這樣。一件事換成不同立場，就有不同的真相。
@@ -1910,6 +2030,10 @@ LESSONS.push(`
 - 文體是議論文，主題明確、層次清楚。
 - 好的癖好不傷身、不害人，也不影響正事。
 - 沉迷和癖好不同：癖好讓人成長，沉迷讓人失控。
+- 張潮《幽夢影》有相關的名言。
+- 癖指特別的愛好。
+- 愛好能表現真性情。
+- 要分清嗜好和沉迷。
 ^ 癖好的意義｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">為什麼要有癖好</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">投入</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">專注</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">用心</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">深情</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">對人事物</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">有感情</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">豐富</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">生活</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">有滋味</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">節制</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">不沉迷</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">不傷人</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">有所愛，也要懂得分寸</text></svg>
 > 「癖」字有「疒」部，本來和病有關，引申為積久成習的偏好。一般人聽到「怪癖」會覺得不好，作者卻主張「人不可以無癖」，用反面的字說正面的道理，引人好奇。
 > 《幽夢影》原文說：「花不可以無蝶，山不可以無泉，石不可以無苔，水不可以無藻，喬木不可以無藤蘿，人不可以無癖。」前面五個是比喻和鋪陳，用排比推出最後一句：沒有癖好的人，就像沒有蝴蝶的花，少了趣味。
@@ -1966,6 +2090,10 @@ LESSONS.push(`
 - 三問三答、三賞、三變，結構整齊而有變化。
 - 結果：各國來朝，不必出兵就勝利，叫「戰勝於朝廷」。
 - 啟示：說話要委婉，也要有接受批評的度量。
+- 出自《戰國策》。
+- 鄒忌以切身經驗設喻勸諫。
+- 齊王接受建言後廣開言路。
+- 委婉說理易被接受。
 % 鄒忌脩八尺有餘，而形貌昳麗。朝服衣冠，窺鏡，謂其妻曰：「我孰與城北徐公美？」｜鄒忌身高八尺多，容貌俊美。一天早晨，他穿戴好衣帽，照著鏡子，對妻子說：「我和城北徐公相比，誰比較美？」
 % 其妻曰：「君美甚，徐公何能及君也！」城北徐公，齊國之美麗者也。｜妻子說：「您美極了，徐公怎麼比得上您呢！」城北的徐公，是齊國的美男子。
 % 忌不自信，而復問其妾曰：「吾孰與徐公美？」妾曰：「徐公何能及君也！」｜鄒忌不相信自己比較美，又問他的妾：「我和徐公誰比較美？」妾說：「徐公怎麼比得上您呢！」
@@ -2043,6 +2171,10 @@ LESSONS.push(`
 - 「永不滿足，長保傻勁」：保持渴望學習，不怕被當傻子。
 - 寫法：用三個親身故事說道理，結構清楚。
 - 演講稿特色：口語、有故事、有重點、結尾有力。
+- 賈伯斯是蘋果公司共同創辦人。
+- 演講以三個故事組織。
+- 內容談串連、得失與死亡。
+- 鼓勵追隨熱情。
 ^ 三堂人生課｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">賈伯斯的三個故事</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">點滴</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">休學</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">學書法</text><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">愛與失去</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">被解雇</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">再創業</text><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">死亡</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">生病後</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">珍惜時間</text><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">結語</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">永不滿足</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">長保傻勁</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">過去、現在、未來都談到了</text></svg>
 > 第一個故事：賈伯斯念大學半年就休學，卻去旁聽有興趣的書法字體課。當時看不出用處，十年後設計麥金塔電腦時，卻把美麗的字體放進去。他說，人只有回頭看，才能看出這些點怎麼連成線，所以要相信現在做的事有意義。
 > 第二個故事：他和朋友創立蘋果，三十歲時卻被公司趕出去。他難過，但發現自己仍然熱愛這份工作，於是重新創業，後來蘋果又把他請回去。他認為要找到自己真正喜愛的事，不要將就。
@@ -2100,6 +2232,10 @@ LESSONS.push(`
 - 劇本要素：角色、臺詞、舞臺指示、分幕分場。
 - 茱麗葉認為名字只是外在，真正重要的是人的本質。
 - 羅密歐把茱麗葉比作太陽，表現熱烈的愛慕。
+- 作者莎士比亞。
+- 屬戲劇，以對白推動。
+- 舞臺指示說明動作。
+- 兩家世仇造成悲劇。
 ^ 劇情位置｜<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150"><text x="200" y="22" font-size="14" fill="#17332b" text-anchor="middle" font-weight="bold">樓臺會在全劇的位置</text><rect x="6" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#c0392b" stroke-width="1.5"/><text x="49.2" y="57" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">相遇</text><text x="49.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">舞會上</text><text x="49.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">一見鍾情</text><line x1="94.5" y1="74" x2="99.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="104.5,74 98.5,70 98.5,78" fill="#17332b"/><rect x="106.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#146c55" stroke-width="1.5"/><text x="149.8" y="57" font-size="14" fill="#146c55" text-anchor="middle" font-weight="bold">樓臺會</text><text x="149.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">互相</text><text x="149.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">表白</text><line x1="195" y1="74" x2="200" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="205,74 199,70 199,78" fill="#17332b"/><rect x="207" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#3b7ddd" stroke-width="1.5"/><text x="250.2" y="57" font-size="14" fill="#3b7ddd" text-anchor="middle" font-weight="bold">阻礙</text><text x="250.2" y="78" font-size="13" fill="#17332b" text-anchor="middle">兩家</text><text x="250.2" y="99" font-size="13" fill="#17332b" text-anchor="middle">世仇</text><line x1="295.5" y1="74" x2="300.5" y2="74" stroke="#17332b" stroke-width="1.8"/><polygon points="305.5,74 299.5,70 299.5,78" fill="#17332b"/><rect x="307.5" y="36" width="86.5" height="76" rx="6" fill="#eef6f2" stroke="#8a6d3b" stroke-width="1.5"/><text x="350.8" y="57" font-size="14" fill="#8a6d3b" text-anchor="middle" font-weight="bold">結局</text><text x="350.8" y="78" font-size="13" fill="#17332b" text-anchor="middle">誤會</text><text x="350.8" y="99" font-size="13" fill="#17332b" text-anchor="middle">雙雙殉情</text><text x="200" y="136" font-size="13" fill="#c0392b" text-anchor="middle">越甜蜜，後面越悲傷</text></svg>
 > 莎士比亞（1564～1616）是英國文藝復興時期的劇作家，作品分悲劇、喜劇、歷史劇。他的臺詞像詩一樣，常用比喻。中國戲曲《梁山伯與祝英臺》也有「樓臺會」，所以有人稱梁祝是東方的羅密歐與茱麗葉。
 > 劇本是給演員演出的文本。小說可以直接寫「他很緊張」，劇本則要靠臺詞和動作表現出來；括號裡的文字叫舞臺指示，說明動作、表情、場景。角色自己說出心裡話叫「獨白」，說給觀眾聽但其他角色聽不見的叫「旁白」。

@@ -88,15 +88,15 @@ li > small{flex-basis:100%;color:#8a5a00}
 <script src="mix.js?v=1"></script>
 <script src="tools.js?v=3"></script>
 <script>const LESSONS = [];</script>
-<script src="lessons-social-7.js?v=8"></script>
-<script src="lessons-social-8.js?v=7"></script>
-<script src="lessons-math.js?v=9"></script>
-<script src="lessons-bio.js?v=7"></script>
-<script src="lessons-science.js?v=9"></script>
-<script src="lessons-english.js?v=11"></script>
-<script src="lessons-social-9.js?v=8"></script>
-<script src="lessons-chinese.js?v=6"></script>
-<script src="lessons-chinese-hanlin.js?v=1"></script>
+<script src="lessons-social-7.js?v=9"></script>
+<script src="lessons-social-8.js?v=8"></script>
+<script src="lessons-math.js?v=12"></script>
+<script src="lessons-bio.js?v=8"></script>
+<script src="lessons-science.js?v=11"></script>
+<script src="lessons-english.js?v=14"></script>
+<script src="lessons-social-9.js?v=9"></script>
+<script src="lessons-chinese.js?v=9"></script>
+<script src="lessons-chinese-hanlin.js?v=4"></script>
 <script>
 // 格式：階段 → 科目 → 年級 → 單元（用 、 分隔）
 const DATA = {
@@ -428,7 +428,7 @@ function openSubject(subject){
     for (const u of units){
       const {unit, ver} = u, key = doneKey(subject, unitKey(grade, subject, u));
       const li = document.createElement('li');
-      li.innerHTML = `<label><input type="checkbox"><span>${unit}${ver ? `<br><small>${ver}</small>` : ''}</span></label>`;
+      li.innerHTML = `<label><input type="checkbox"><span>${unit}${ver ? `<br><small>${ver}</small>` : ''}<br><small>重點未對照課本</small></span></label>`;
       const box = li.querySelector('input'); box.checked = !!done[key];
       box.onchange = () => {
         done[key] = box.checked;
